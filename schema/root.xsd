@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns="https://github.com/verdoga/LL-schema"
+    targetNamespace="https://github.com/verdoga/LL-schema"
+    elementFormDefault="qualified"
+    attributeFormDefault="unqualified"
+    version="2.0">
+
+    <xs:annotation>
+        <xs:documentation>Language Lesson</xs:documentation>
+    </xs:annotation>
+
+</xs:schema>
