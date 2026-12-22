@@ -9,6 +9,10 @@
 
     <xs:element name="lesson">
         <xs:complexType>
+            <xs:sequence>
+                <xs:element name="meta" type="MetaType"/>
+            </xs:sequence>
+
             <xs:attribute
                 name="version"
                 type="xs:string"
