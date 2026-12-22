@@ -12,4 +12,6 @@
         <xs:documentation>Language Lesson</xs:documentation>
     </xs:annotation>
 
+    <xs:include schemaLocation="lesson.xsd"/>
+
 </xs:schema>
