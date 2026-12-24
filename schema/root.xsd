@@ -51,6 +51,8 @@
     <xs:include schemaLocation="pages/page-id.xsd"/>
     <xs:include schemaLocation="pages/page/state.xsd"/>
     <xs:include schemaLocation="types/date-time-timezone.xsd"/>
+    <xs:include schemaLocation="types/text-format.xsd"/>
+    <xs:include schemaLocation="types/formatted-text.xsd"/>
     <xs:include schemaLocation="types/non-blank-string.xsd"/>
     <xs:include schemaLocation="types/non-whitespace-string.xsd"/>
     <xs:include schemaLocation="types/order.xsd"/>
