@@ -13,6 +13,8 @@
 - [lesson-duplicate-resources.xml](lesson-duplicate-resources.xml) — **Отклонить.** Секция `resources` повторяется.
 - [lesson-duplicate-revision-number.xml](lesson-duplicate-revision-number.xml) — **Отклонить.** Две ревизии имеют одинаковый номер.
 - [lesson-duplicate-revisions.xml](lesson-duplicate-revisions.xml) — **Отклонить.** Секция `revisions` повторяется.
+- [lesson-duplicate-settings-revision.xml](lesson-duplicate-settings-revision.xml) — **Отклонить.** Два состояния ссылаются на одну ревизию.
+- [lesson-duplicate-settings.xml](lesson-duplicate-settings.xml) — **Отклонить.** Секция настроек повторяется.
 - [lesson-duplicate-state-revision.xml](lesson-duplicate-state-revision.xml) — **Отклонить.** Для одной ревизии заданы два состояния метаданных.
 - [lesson-empty-version.xml](lesson-empty-version.xml) — **Отклонить.** Значение `version` пустое, требуется `2.0`.
 - [lesson-future-version.xml](lesson-future-version.xml) — **Отклонить.** Версия `2.1` не соответствует фиксированной версии `2.0`.
@@ -26,6 +28,7 @@
 - [lesson-unknown-resource-ref.xml](lesson-unknown-resource-ref.xml) — **Отклонить.** Нет ресурса с указанным `ref`.
 - [lesson-unknown-resource-revision.xml](lesson-unknown-resource-revision.xml) — **Отклонить.** Состояние ссылается на отсутствующую ревизию.
 - [lesson-unknown-restored-from.xml](lesson-unknown-restored-from.xml) — **Отклонить.** `restored-from` ссылается на отсутствующую ревизию.
+- [lesson-unknown-settings-revision.xml](lesson-unknown-settings-revision.xml) — **Отклонить.** Ревизия 2 отсутствует в реестре.
 - [lesson-unknown-state-revision.xml](lesson-unknown-state-revision.xml) — **Отклонить.** Атрибут `revision` у `state` ссылается на отсутствующую ревизию.
 - [lesson-wrong-root.xml](lesson-wrong-root.xml) — **Отклонить.** Корневой элемент `course` не объявлен в схеме.
 - [lesson-wrong-version.xml](lesson-wrong-version.xml) — **Отклонить.** Устаревшая версия `1.0` не соответствует обязательной версии `2.0`.
@@ -48,5 +51,7 @@
 - [resources/](resources/) — Реестр ресурсов и идентификаторы.
 - [revisions-empty.xml](revisions-empty.xml) — **Отклонить.** В реестре нет ни одной ревизии.
 - [revisions/](revisions/) — Проверки полей и номеров ревизий.
+- [settings-empty.xml](settings-empty.xml) — **Отклонить.** Отсутствуют состояния настроек.
+- [settings/](settings/) — Состояния настроек активности.
 - [types/](types/) — Проверки общих типов данных.
 - [README.md](README.md) — Описание содержимого этого каталога.

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns="https://github.com/verdoga/lesson-schema"
+    xmlns:ll="https://github.com/verdoga/lesson-schema"
+    targetNamespace="https://github.com/verdoga/lesson-schema"
+    elementFormDefault="qualified"
+    attributeFormDefault="unqualified">
+
+    <xs:complexType name="SettingsStateType">
+        <xs:all>
+            <xs:element name="grading" type="GradingSettingsType" minOccurs="0"/>
+            <xs:element name="completion" type="CompletionSettingsType" minOccurs="0"/>
+            <xs:element name="tags" type="TagsType" minOccurs="0">
+                <xs:unique name="settingsTag">
+                    <xs:selector xpath="ll:tag"/>
+                    <xs:field xpath="."/>
+                </xs:unique>
+            </xs:element>
+        </xs:all>
+
+        <xs:attribute name="revision" type="RevisionNumberType" use="required"/>
+    </xs:complexType>
+
+</xs:schema>

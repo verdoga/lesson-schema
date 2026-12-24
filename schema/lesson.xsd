@@ -15,6 +15,7 @@
                 <xs:element name="revisions" type="RevisionsType"/>
                 <xs:element name="resources" type="ResourcesType" minOccurs="0"/>
                 <xs:element name="competencies" type="CompetenciesType" minOccurs="0"/>
+                <xs:element name="settings" type="SettingsType" minOccurs="0"/>
             </xs:sequence>
 
             <xs:attribute
@@ -61,6 +62,15 @@
         </xs:key>
         <xs:keyref name="competenciesStateRevisionRef" refer="ll:revisionNumber">
             <xs:selector xpath="ll:competencies/ll:state"/>
+            <xs:field xpath="@revision"/>
+        </xs:keyref>
+
+        <xs:key name="settingsStateRevision">
+            <xs:selector xpath="ll:settings/ll:state"/>
+            <xs:field xpath="@revision"/>
+        </xs:key>
+        <xs:keyref name="settingsStateRevisionRef" refer="ll:revisionNumber">
+            <xs:selector xpath="ll:settings/ll:state"/>
             <xs:field xpath="@revision"/>
         </xs:keyref>
     </xs:element>

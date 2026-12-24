@@ -33,6 +33,13 @@
     <xs:include schemaLocation="competencies/state.xsd"/>
     <xs:include schemaLocation="competencies/state/competency.xsd"/>
     <xs:include schemaLocation="competencies/state/competency-outcome.xsd"/>
+    <xs:include schemaLocation="settings.xsd"/>
+    <xs:include schemaLocation="settings/state.xsd"/>
+    <xs:include schemaLocation="settings/state/grading.xsd"/>
+    <xs:include schemaLocation="settings/state/grading-type.xsd"/>
+    <xs:include schemaLocation="settings/state/completion.xsd"/>
+    <xs:include schemaLocation="settings/state/completion-mode.xsd"/>
+    <xs:include schemaLocation="settings/state/tags.xsd"/>
     <xs:include schemaLocation="types/date-time-timezone.xsd"/>
     <xs:include schemaLocation="types/non-blank-string.xsd"/>
     <xs:include schemaLocation="types/non-whitespace-string.xsd"/>

@@ -1,0 +1,30 @@
+# Ошибки — оценивание, завершение и теги
+
+- [completion-duplicate-mode.xml](completion-duplicate-mode.xml) — **Отклонить.** Поле `mode` повторяется.
+- [completion-duplicate-require-view.xml](completion-duplicate-require-view.xml) — **Отклонить.** Поле `require-view` повторяется.
+- [completion-missing-mode.xml](completion-missing-mode.xml) — **Отклонить.** Отсутствует режим завершения.
+- [completion-mode-unknown.xml](completion-mode-unknown.xml) — **Отклонить.** Режим `auto` не входит в перечень.
+- [completion-numeric-require-end.xml](completion-numeric-require-end.xml) — **Отклонить.** Условие `require-end` не принимает числовую запись `1`.
+- [completion-numeric-require-grade.xml](completion-numeric-require-grade.xml) — **Отклонить.** Условие `require-grade` не принимает числовую запись `1`.
+- [completion-numeric-require-passing-grade.xml](completion-numeric-require-passing-grade.xml) — **Отклонить.** Условие `require-passing-grade` не принимает числовую запись `1`.
+- [completion-numeric-require-view.xml](completion-numeric-require-view.xml) — **Отклонить.** Условие `require-view` не принимает числовую запись `1`.
+- [grading-duplicate-maximum.xml](grading-duplicate-maximum.xml) — **Отклонить.** Поле `maximum` повторяется.
+- [grading-duplicate-passing-grade.xml](grading-duplicate-passing-grade.xml) — **Отклонить.** Поле `passing-grade` повторяется.
+- [grading-duplicate-type.xml](grading-duplicate-type.xml) — **Отклонить.** Поле `type` повторяется.
+- [grading-forbidden-decimals.xml](grading-forbidden-decimals.xml) — **Отклонить.** Поле `decimals` не входит в параметры оценивания.
+- [grading-forbidden-method.xml](grading-forbidden-method.xml) — **Отклонить.** Поле `method` не входит в параметры оценивания.
+- [grading-forbidden-scale.xml](grading-forbidden-scale.xml) — **Отклонить.** Поле `scale` не входит в параметры оценивания.
+- [grading-maximum-empty.xml](grading-maximum-empty.xml) — **Отклонить.** Максимум должен быть положительным целым числом.
+- [grading-maximum-fraction.xml](grading-maximum-fraction.xml) — **Отклонить.** Максимум должен быть положительным целым числом.
+- [grading-maximum-negative.xml](grading-maximum-negative.xml) — **Отклонить.** Максимум должен быть положительным целым числом.
+- [grading-maximum-zero.xml](grading-maximum-zero.xml) — **Отклонить.** Максимум не может быть нулевым.
+- [grading-missing-type.xml](grading-missing-type.xml) — **Отклонить.** Нет обязательного поля `type`.
+- [grading-pass-empty.xml](grading-pass-empty.xml) — **Отклонить.** Проходной балл должен быть целым числом от нуля.
+- [grading-pass-fraction.xml](grading-pass-fraction.xml) — **Отклонить.** Проходной балл должен быть целым числом от нуля.
+- [grading-pass-negative.xml](grading-pass-negative.xml) — **Отклонить.** Проходной балл должен быть целым числом от нуля.
+- [grading-type-scale.xml](grading-type-scale.xml) — **Отклонить.** Оценивание по шкале не поддерживается.
+- [tags-blank.xml](tags-blank.xml) — **Отклонить.** Значение состоит из пробелов.
+- [tags-empty-value.xml](tags-empty-value.xml) — **Отклонить.** Пустой тег.
+- [tags-empty.xml](tags-empty.xml) — **Отклонить.** Нет ни одного тега.
+- [tags-nested.xml](tags-nested.xml) — **Отклонить.** Внутри тега есть вложенный элемент.
+- [README.md](README.md) — Описание содержимого этого каталога.
