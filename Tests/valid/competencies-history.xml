@@ -37,13 +37,18 @@
         </revision>
     </revisions>
     <competencies>
-        <state revision="1">
-            <competency framework="CEFR-2020" ref="A1-LISTENING-001" order="10"/>
-            <competency framework="CEFR-2020" ref="A1-GRAMMAR-001" outcome="complete" override-grade="true" order="20"/>
-        </state>
-        <state revision="3">
-            <competency framework="CEFR-2020" ref="A1-LISTENING-001" deleted="true"/>
-            <competency framework="CEFR-2020" ref="A1-GRAMMAR-001" outcome="complete" override-grade="true" order="20"/>
-        </state>
+        <competency framework="CEFR-2020" ref="A1-LISTENING-001">
+            <state revision="1">
+                <order>10</order>
+            </state>
+            <state revision="3" deleted="true"/>
+        </competency>
+        <competency framework="CEFR-2020" ref="A1-GRAMMAR-001">
+            <state revision="1">
+                <order>20</order>
+                <outcome>complete</outcome>
+                <override-grade>true</override-grade>
+            </state>
+        </competency>
     </competencies>
 </lesson>

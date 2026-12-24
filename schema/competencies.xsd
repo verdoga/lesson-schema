@@ -10,16 +10,11 @@
 
     <xs:complexType name="CompetenciesType">
         <xs:sequence>
-            <xs:element name="state" type="CompetenciesStateType" maxOccurs="unbounded">
-                <xs:unique name="competencyReference">
-                    <xs:selector xpath="ll:competency"/>
-                    <xs:field xpath="@framework"/>
-                    <xs:field xpath="@ref"/>
-                </xs:unique>
-                <xs:unique name="competencyOrder">
-                    <xs:selector xpath="ll:competency"/>
-                    <xs:field xpath="@order"/>
-                </xs:unique>
+            <xs:element name="competency" type="CompetencyType" maxOccurs="unbounded">
+                <xs:key name="competenciesStateRevision">
+                    <xs:selector xpath="ll:state"/>
+                    <xs:field xpath="@revision"/>
+                </xs:key>
             </xs:element>
         </xs:sequence>
     </xs:complexType>

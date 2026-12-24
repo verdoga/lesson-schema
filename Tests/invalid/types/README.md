@@ -32,6 +32,9 @@
 - [non-blank-string-title-whitespace.xml](non-blank-string-title-whitespace.xml) — **Отклонить.** Поле `title` содержит только пробелы.
 - [non-whitespace-string-empty.xml](non-whitespace-string-empty.xml) — **Отклонить.** Версия программы пуста.
 - [non-whitespace-string-space.xml](non-whitespace-string-space.xml) — **Отклонить.** Версия программы содержит пробел.
+- [order-fraction.xml](order-fraction.xml) — **Отклонить.** Позиция должна быть положительным целым числом.
+- [order-negative.xml](order-negative.xml) — **Отклонить.** Позиция должна быть положительным целым числом.
+- [order-zero.xml](order-zero.xml) — **Отклонить.** Позиция должна быть положительным целым числом.
 - [sha256-empty.xml](sha256-empty.xml) — **Отклонить.** Хеш должен содержать ровно 64 символа из диапазона `0–9, a–f`.
 - [sha256-invalid.xml](sha256-invalid.xml) — **Отклонить.** Хеш должен содержать ровно 64 символа из диапазона `0–9, a–f`.
 - [sha256-long.xml](sha256-long.xml) — **Отклонить.** Хеш должен содержать ровно 64 символа из диапазона `0–9, a–f`.

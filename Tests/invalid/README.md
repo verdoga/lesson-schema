@@ -1,12 +1,12 @@
 # Ошибки — структура урока
 
 - [.gitkeep](.gitkeep) — Служебный файл для сохранения каталога в Git. В проверке XML не участвует.
-- [competencies-deleted-duplicate.xml](competencies-deleted-duplicate.xml) — **Отклонить.** Одна и та же привязка одновременно активна и снята.
-- [competencies-duplicate-order.xml](competencies-duplicate-order.xml) — **Отклонить.** У разных привязок одинаковое значение `order`.
-- [competencies-duplicate-reference.xml](competencies-duplicate-reference.xml) — **Отклонить.** Внутри состояния повторяется пара `framework` и `ref`, хотя порядок различается.
-- [competencies-empty.xml](competencies-empty.xml) — **Отклонить.** У секции нет ни одного состояния.
-- [competencies/](competencies/) — Состояния списка компетенций активности.
-- [lesson-duplicate-competencies-revision.xml](lesson-duplicate-competencies-revision.xml) — **Отклонить.** Два состояния списка ссылаются на одну ревизию.
+- [competencies-duplicate-revision.xml](competencies-duplicate-revision.xml) — **Отклонить.** У одной привязки два состояния в одной ревизии.
+- [competencies-empty.xml](competencies-empty.xml) — **Отклонить.** В секции нет ни одной привязки.
+- [competencies/](competencies/) — Привязки компетенций и их независимые истории изменений.
+- [lesson-competencies-deleted-duplicate.xml](lesson-competencies-deleted-duplicate.xml) — **Отклонить.** Одна пара кодов повторяется у активной и снятой привязок.
+- [lesson-competencies-duplicate-order.xml](lesson-competencies-duplicate-order.xml) — **Отклонить.** В одной ревизии две привязки получили одинаковую позицию.
+- [lesson-competencies-duplicate-reference.xml](lesson-competencies-duplicate-reference.xml) — **Отклонить.** В реестре дважды указана одна пара кодов.
 - [lesson-duplicate-competencies.xml](lesson-duplicate-competencies.xml) — **Отклонить.** В уроке повторяется секция `competencies`.
 - [lesson-duplicate-meta.xml](lesson-duplicate-meta.xml) — **Отклонить.** Секция `meta` повторяется, допускается ровно одна.
 - [lesson-duplicate-resource-id.xml](lesson-duplicate-resource-id.xml) — **Отклонить.** Идентификатор ресурса повторяется.

@@ -18,13 +18,17 @@
         </revision>
     </revisions>
     <competencies>
-        <state revision="1">
-            <competency framework="CEFR-2020" ref="A1-LISTENING-001" order="10"/>
-        </state>
+        <competency framework="CEFR-2020" ref="A1-LISTENING-001">
+            <state revision="1">
+                <order>10</order>
+            </state>
+        </competency>
     </competencies>
     <competencies>
-        <state revision="1">
-            <competency framework="CEFR-2020" ref="A1-LISTENING-001" order="10"/>
-        </state>
+        <competency framework="CEFR-2020" ref="A1-LISTENING-001">
+            <state revision="1">
+                <order>10</order>
+            </state>
+        </competency>
     </competencies>
 </lesson>

@@ -12,6 +12,7 @@
 - [non-blank-string-title-unicode.xml](non-blank-string-title-unicode.xml) — **Принять.** Заголовок содержит символы Unicode.
 - [non-whitespace-string-generator-version-prerelease.xml](non-whitespace-string-generator-version-prerelease.xml) — **Принять.** Версия `2.0.0-beta.1` не содержит пробелов.
 - [non-whitespace-string-version.xml](non-whitespace-string-version.xml) — **Принять.** Версия `2.0.0-rc.1` не содержит пробелов.
+- [order-positive.xml](order-positive.xml) — **Принять.** Позиция может быть любым положительным целым числом.
 - [sha256.xml](sha256.xml) — **Принять.** Хеш из 64 строчных шестнадцатеричных символов.
 - [strict-boolean-both.xml](strict-boolean-both.xml) — **Принять.** В разных ревизиях указаны `true` и `false`.
 - [README.md](README.md) — Описание содержимого этого каталога.

@@ -3,7 +3,7 @@
 - [.gitkeep](.gitkeep) — Служебный файл для сохранения каталога в Git. В проверке XML не участвует.
 - [competencies-frameworks.xml](competencies-frameworks.xml) — **Принять.** Одинаковые коды компетенций допустимы в разных справочниках.
 - [competencies-history.xml](competencies-history.xml) — **Принять.** Ревизия 2 наследует обе привязки. В ревизии 3 аудирование снято, грамматика сохранена с прежним порядком.
-- [competencies/](competencies/) — Состояния списка компетенций активности.
+- [competencies/](competencies/) — Привязки компетенций и их независимые истории изменений.
 - [lesson-competencies.xml](lesson-competencies.xml) — **Принять.** Секция `competencies` следует за реестром ресурсов.
 - [lesson-settings.xml](lesson-settings.xml) — **Принять.** Настройки следуют за компетенциями и ресурсами.
 - [lesson.xml](lesson.xml) — **Принять.** Минимальный урок с одной ревизией и обязательными полями.

@@ -56,12 +56,18 @@
             <xs:field xpath="@ref"/>
         </xs:keyref>
 
-        <xs:key name="competenciesStateRevision">
-            <xs:selector xpath="ll:competencies/ll:state"/>
-            <xs:field xpath="@revision"/>
+        <xs:key name="competencyReference">
+            <xs:selector xpath="ll:competencies/ll:competency"/>
+            <xs:field xpath="@framework"/>
+            <xs:field xpath="@ref"/>
         </xs:key>
+        <xs:unique name="competencyOrder">
+            <xs:selector xpath="ll:competencies/ll:competency/ll:state"/>
+            <xs:field xpath="@revision"/>
+            <xs:field xpath="ll:order"/>
+        </xs:unique>
         <xs:keyref name="competenciesStateRevisionRef" refer="ll:revisionNumber">
-            <xs:selector xpath="ll:competencies/ll:state"/>
+            <xs:selector xpath="ll:competencies/ll:competency/ll:state"/>
             <xs:field xpath="@revision"/>
         </xs:keyref>
 

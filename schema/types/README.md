@@ -5,6 +5,7 @@
 - [media-type.xsd](media-type.xsd) — `MediaType` — MIME-тип в формате `тип/подтип` без параметров, например `image/svg+xml`.
 - [non-blank-string.xsd](non-blank-string.xsd) — `NonBlankStringType` — строка хотя бы с одним непробельным символом.
 - [non-whitespace-string.xsd](non-whitespace-string.xsd) — `NonWhitespaceStringType` — непустая строка без пробельных символов.
+- [order.xsd](order.xsd) — `OrderType` — положительное целое число для позиции объекта. Допустимы пропуски между позициями.
 - [sha256.xsd](sha256.xsd) — `Sha256Type` — 64 шестнадцатеричных символа в нижнем регистре.
 - [strict-boolean.xsd](strict-boolean.xsd) — `StrictBooleanType` — только `true` и `false`, числовые записи запрещены.
 - [README.md](README.md) — Описание содержимого этого каталога.

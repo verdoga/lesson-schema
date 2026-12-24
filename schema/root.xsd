@@ -30,9 +30,9 @@
     <xs:include schemaLocation="resources/resource/state/links/link.xsd"/>
     <xs:include schemaLocation="resources/resource/state/links/resource-link-role.xsd"/>
     <xs:include schemaLocation="competencies.xsd"/>
-    <xs:include schemaLocation="competencies/state.xsd"/>
-    <xs:include schemaLocation="competencies/state/competency.xsd"/>
-    <xs:include schemaLocation="competencies/state/competency-outcome.xsd"/>
+    <xs:include schemaLocation="competencies/competency.xsd"/>
+    <xs:include schemaLocation="competencies/competency/state.xsd"/>
+    <xs:include schemaLocation="competencies/competency/competency-outcome.xsd"/>
     <xs:include schemaLocation="settings.xsd"/>
     <xs:include schemaLocation="settings/state.xsd"/>
     <xs:include schemaLocation="settings/state/grading.xsd"/>
@@ -43,6 +43,7 @@
     <xs:include schemaLocation="types/date-time-timezone.xsd"/>
     <xs:include schemaLocation="types/non-blank-string.xsd"/>
     <xs:include schemaLocation="types/non-whitespace-string.xsd"/>
+    <xs:include schemaLocation="types/order.xsd"/>
     <xs:include schemaLocation="types/strict-boolean.xsd"/>
     <xs:include schemaLocation="types/sha256.xsd"/>
     <xs:include schemaLocation="types/file-name.xsd"/>
