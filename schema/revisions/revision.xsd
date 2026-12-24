@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns="https://github.com/verdoga/lesson-schema"
+    targetNamespace="https://github.com/verdoga/lesson-schema"
+    elementFormDefault="qualified"
+    attributeFormDefault="unqualified">
+
+    <xs:complexType name="RevisionType">
+        <xs:all>
+            <xs:element name="created-at" type="DateTimeTimezoneType"/>
+            <xs:element name="updated-at" type="DateTimeTimezoneType"/>
+            <xs:element name="finalized-at" type="DateTimeTimezoneType" minOccurs="0"/>
+            <xs:element name="generator" type="NonBlankStringType"/>
+            <xs:element name="generator-version" type="NonWhitespaceStringType"/>
+            <xs:element name="author" type="NonBlankStringType" minOccurs="0"/>
+            <xs:element name="comment" type="NonBlankStringType" minOccurs="0"/>
+            <xs:element name="restored-from" type="RevisionNumberType" minOccurs="0"/>
+        </xs:all>
+
+        <xs:attribute name="number" type="RevisionNumberType" use="required"/>
+        <xs:attribute name="finalized" type="StrictBooleanType" use="required"/>
+    </xs:complexType>
+
+</xs:schema>

@@ -26,5 +26,12 @@
     <xs:include schemaLocation="meta/resource-dir.xsd"/>
     <xs:include schemaLocation="meta/resource-dir/entry.xsd"/>
     <xs:include schemaLocation="meta/resource-dir/resource-type.xsd"/>
+    <xs:include schemaLocation="revisions.xsd"/>
+    <xs:include schemaLocation="revisions/revision.xsd"/>
+    <xs:include schemaLocation="revisions/revision-number.xsd"/>
+    <xs:include schemaLocation="types/date-time-timezone.xsd"/>
+    <xs:include schemaLocation="types/non-blank-string.xsd"/>
+    <xs:include schemaLocation="types/non-whitespace-string.xsd"/>
+    <xs:include schemaLocation="types/strict-boolean.xsd"/>
 
 </xs:schema>

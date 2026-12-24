@@ -3,6 +3,7 @@
 <xs:schema
     xmlns:xs="http://www.w3.org/2001/XMLSchema"
     xmlns="https://github.com/verdoga/lesson-schema"
+    xmlns:ll="https://github.com/verdoga/lesson-schema"
     targetNamespace="https://github.com/verdoga/lesson-schema"
     elementFormDefault="qualified"
     attributeFormDefault="unqualified">
@@ -11,6 +12,16 @@
         <xs:complexType>
             <xs:sequence>
                 <xs:element name="meta" type="MetaType"/>
+                <xs:element name="revisions" type="RevisionsType">
+                    <xs:key name="revisionNumber">
+                        <xs:selector xpath="ll:revision"/>
+                        <xs:field xpath="@number"/>
+                    </xs:key>
+                    <xs:keyref name="restoredFrom" refer="ll:revisionNumber">
+                        <xs:selector xpath="ll:revision/ll:restored-from"/>
+                        <xs:field xpath="."/>
+                    </xs:keyref>
+                </xs:element>
             </xs:sequence>
 
             <xs:attribute
