@@ -9,6 +9,9 @@
 - [lesson-competencies-duplicate-reference.xml](lesson-competencies-duplicate-reference.xml) — **Отклонить.** В реестре дважды указана одна пара кодов.
 - [lesson-duplicate-competencies.xml](lesson-duplicate-competencies.xml) — **Отклонить.** В уроке повторяется секция `competencies`.
 - [lesson-duplicate-meta.xml](lesson-duplicate-meta.xml) — **Отклонить.** Секция `meta` повторяется, допускается ровно одна.
+- [lesson-duplicate-page-id.xml](lesson-duplicate-page-id.xml) — **Отклонить.** Две страницы имеют одинаковый идентификатор.
+- [lesson-duplicate-page-order.xml](lesson-duplicate-page-order.xml) — **Отклонить.** В одной ревизии две страницы занимают одну позицию.
+- [lesson-duplicate-pages.xml](lesson-duplicate-pages.xml) — **Отклонить.** Секция страниц повторяется.
 - [lesson-duplicate-resource-id.xml](lesson-duplicate-resource-id.xml) — **Отклонить.** Идентификатор ресурса повторяется.
 - [lesson-duplicate-resources.xml](lesson-duplicate-resources.xml) — **Отклонить.** Секция `resources` повторяется.
 - [lesson-duplicate-revision-number.xml](lesson-duplicate-revision-number.xml) — **Отклонить.** Две ревизии имеют одинаковый номер.
@@ -25,6 +28,7 @@
 - [lesson-missing-version.xml](lesson-missing-version.xml) — **Отклонить.** У `lesson` отсутствует обязательный атрибут `version`.
 - [lesson-nested.xml](lesson-nested.xml) — **Отклонить.** Внутри `lesson` вложен второй `lesson`, допустимый только в корне.
 - [lesson-unknown-competencies-revision.xml](lesson-unknown-competencies-revision.xml) — **Отклонить.** Ревизии 2 нет в реестре.
+- [lesson-unknown-page-revision.xml](lesson-unknown-page-revision.xml) — **Отклонить.** Состояние ссылается на отсутствующую ревизию.
 - [lesson-unknown-resource-ref.xml](lesson-unknown-resource-ref.xml) — **Отклонить.** Нет ресурса с указанным `ref`.
 - [lesson-unknown-resource-revision.xml](lesson-unknown-resource-revision.xml) — **Отклонить.** Состояние ссылается на отсутствующую ревизию.
 - [lesson-unknown-restored-from.xml](lesson-unknown-restored-from.xml) — **Отклонить.** `restored-from` ссылается на отсутствующую ревизию.
@@ -46,6 +50,9 @@
 - [meta-title-outside-state.xml](meta-title-outside-state.xml) — **Отклонить.** Заголовок находится непосредственно в `meta`.
 - [meta-unknown-element.xml](meta-unknown-element.xml) — **Отклонить.** Поле `revision` не входит в состав `meta`.
 - [meta/](meta/) — Проверки идентификатора и состава состояния метаданных.
+- [pages-duplicate-revision.xml](pages-duplicate-revision.xml) — **Отклонить.** Для страницы заданы два состояния в одной ревизии.
+- [pages-empty.xml](pages-empty.xml) — **Отклонить.** В реестре нет страниц.
+- [pages/](pages/) — Проверки идентификаторов страниц и истории состояний.
 - [resources-duplicate-revision.xml](resources-duplicate-revision.xml) — **Отклонить.** У одного ресурса два состояния с одинаковой ревизией.
 - [resources-empty.xml](resources-empty.xml) — **Отклонить.** Реестр без ресурсов.
 - [resources/](resources/) — Реестр ресурсов и идентификаторы.

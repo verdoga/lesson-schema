@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns="https://github.com/verdoga/lesson-schema"
+    targetNamespace="https://github.com/verdoga/lesson-schema"
+    elementFormDefault="qualified"
+    attributeFormDefault="unqualified">
+
+    <xs:simpleType name="PageIdType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="p(00[1-9]|0[1-9][0-9]|[1-9][0-9]{2,})"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+</xs:schema>

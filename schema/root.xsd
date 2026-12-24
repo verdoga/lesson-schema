@@ -40,6 +40,10 @@
     <xs:include schemaLocation="settings/state/completion.xsd"/>
     <xs:include schemaLocation="settings/state/completion-mode.xsd"/>
     <xs:include schemaLocation="settings/state/tags.xsd"/>
+    <xs:include schemaLocation="pages.xsd"/>
+    <xs:include schemaLocation="pages/page.xsd"/>
+    <xs:include schemaLocation="pages/page-id.xsd"/>
+    <xs:include schemaLocation="pages/page/state.xsd"/>
     <xs:include schemaLocation="types/date-time-timezone.xsd"/>
     <xs:include schemaLocation="types/non-blank-string.xsd"/>
     <xs:include schemaLocation="types/non-whitespace-string.xsd"/>
