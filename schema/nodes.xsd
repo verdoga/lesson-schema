@@ -28,6 +28,36 @@
                     <xs:field xpath="@revision"/>
                 </xs:key>
             </xs:element>
+            <xs:element name="description" type="DescriptionNodeType">
+                <xs:key name="descriptionStateRevision">
+                    <xs:selector xpath="ll:state"/>
+                    <xs:field xpath="@revision"/>
+                </xs:key>
+            </xs:element>
+            <xs:element name="note" type="NoteNodeType">
+                <xs:key name="noteStateRevision">
+                    <xs:selector xpath="ll:state"/>
+                    <xs:field xpath="@revision"/>
+                </xs:key>
+            </xs:element>
+            <xs:element name="media" type="MediaNodeType">
+                <xs:key name="mediaStateRevision">
+                    <xs:selector xpath="ll:state"/>
+                    <xs:field xpath="@revision"/>
+                </xs:key>
+            </xs:element>
+            <xs:element name="instruction" type="InstructionNodeType">
+                <xs:key name="instructionStateRevision">
+                    <xs:selector xpath="ll:state"/>
+                    <xs:field xpath="@revision"/>
+                </xs:key>
+            </xs:element>
+            <xs:element name="script" type="ScriptNodeType">
+                <xs:key name="scriptStateRevision">
+                    <xs:selector xpath="ll:state"/>
+                    <xs:field xpath="@revision"/>
+                </xs:key>
+            </xs:element>
         </xs:choice>
     </xs:complexType>
 

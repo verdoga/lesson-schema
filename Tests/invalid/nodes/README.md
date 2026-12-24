@@ -1,11 +1,22 @@
 # Ошибки — Ноды урока
 
+- [description-duplicate-source.xml](description-duplicate-source.xml) — **Отклонить.** Пара идентификатора и ревизии источника повторяется.
+- [description-empty-title.xml](description-empty-title.xml) — **Отклонить.** Пустой заголовок запрещён.
+- [description-missing-content.xml](description-missing-content.xml) — **Отклонить.** В состоянии с родителем и позицией отсутствует содержимое.
+- [description-missing-state.xml](description-missing-state.xml) — **Отклонить.** Отсутствует обязательное состояние.
 - [exercise-duplicate-source.xml](exercise-duplicate-source.xml) — **Отклонить.** Одна версия источника указана дважды.
 - [exercise-missing-state.xml](exercise-missing-state.xml) — **Отклонить.** У ноды нет состояния.
 - [exercise/](exercise/) — Состояние ноды «Упражнение».
+- [instruction-duplicate-source.xml](instruction-duplicate-source.xml) — **Отклонить.** Пара идентификатора и ревизии источника повторяется.
+- [instruction-missing-content.xml](instruction-missing-content.xml) — **Отклонить.** В состоянии с родителем и позицией отсутствует содержимое.
+- [instruction-missing-state.xml](instruction-missing-state.xml) — **Отклонить.** Отсутствует обязательное состояние.
+- [instruction-title.xml](instruction-title.xml) — **Отклонить.** У инструкции запрещён заголовок.
 - [material-duplicate-source.xml](material-duplicate-source.xml) — **Отклонить.** Одна версия источника указана дважды.
 - [material-missing-state.xml](material-missing-state.xml) — **Отклонить.** У ноды нет состояния.
 - [material/](material/) — Состояние ноды «Учебный материал».
+- [media-duplicate-source.xml](media-duplicate-source.xml) — **Отклонить.** Пара идентификатора и ревизии источника повторяется.
+- [media-missing-state.xml](media-missing-state.xml) — **Отклонить.** Отсутствует обязательное состояние.
+- [media/](media/) — Состояние медиа.
 - [node-fields-hidden.xml](node-fields-hidden.xml) — **Отклонить.** Видимость задана числом.
 - [node-fields-missing-order.xml](node-fields-missing-order.xml) — **Отклонить.** Отсутствует позиция.
 - [node-fields-missing-parent.xml](node-fields-missing-parent.xml) — **Отклонить.** Отсутствует родитель.
@@ -23,6 +34,14 @@
 - [node-state-deleted-numeric.xml](node-state-deleted-numeric.xml) — **Отклонить.** Флаг удаления записан числом.
 - [node-state-missing-revision.xml](node-state-missing-revision.xml) — **Отклонить.** Не указана ревизия.
 - [node-state-order-attribute.xml](node-state-order-attribute.xml) — **Отклонить.** Атрибут позиции у состояния запрещён.
+- [note-duplicate-source.xml](note-duplicate-source.xml) — **Отклонить.** Пара идентификатора и ревизии источника повторяется.
+- [note-empty-title.xml](note-empty-title.xml) — **Отклонить.** Пустой заголовок запрещён.
+- [note-missing-content.xml](note-missing-content.xml) — **Отклонить.** В состоянии с родителем и позицией отсутствует содержимое.
+- [note-missing-state.xml](note-missing-state.xml) — **Отклонить.** Отсутствует обязательное состояние.
+- [script-duplicate-source.xml](script-duplicate-source.xml) — **Отклонить.** Пара идентификатора и ревизии источника повторяется.
+- [script-empty-title.xml](script-empty-title.xml) — **Отклонить.** Пустой заголовок запрещён.
+- [script-missing-content.xml](script-missing-content.xml) — **Отклонить.** В состоянии с родителем и позицией отсутствует содержимое.
+- [script-missing-state.xml](script-missing-state.xml) — **Отклонить.** Отсутствует обязательное состояние.
 - [text-duplicate-source.xml](text-duplicate-source.xml) — **Отклонить.** Одна версия источника указана дважды.
 - [text-missing-state.xml](text-missing-state.xml) — **Отклонить.** У ноды нет состояния.
 - [text/](text/) — Состояние ноды «Текст вне карточки».

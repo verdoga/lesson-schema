@@ -5,9 +5,16 @@
 - [competencies-history.xml](competencies-history.xml) — **Принять.** Ревизия 2 наследует обе привязки. В ревизии 3 аудирование снято, грамматика сохранена с прежним порядком.
 - [competencies/](competencies/) — Привязки компетенций и их независимые истории изменений.
 - [lesson-competencies.xml](lesson-competencies.xml) — **Принять.** Секция `competencies` следует за реестром ресурсов.
+- [lesson-description-under-exercise.xml](lesson-description-under-exercise.xml) — **Принять.** Описание внутри упражнения.
+- [lesson-instruction-under-exercise.xml](lesson-instruction-under-exercise.xml) — **Принять.** Инструкция внутри упражнения.
+- [lesson-media-exercise.xml](lesson-media-exercise.xml) — **Принять.** В упражнении есть инструкция, медиа и заметка. Описание и расшифровка ссылаются на медиа. Ревизия закреплена только у источника.
+- [lesson-media-forward.xml](lesson-media-forward.xml) — **Принять.** Родитель указан в реестре после расшифровки и описания.
+- [lesson-media-under-exercise.xml](lesson-media-under-exercise.xml) — **Принять.** Медиа внутри упражнения.
 - [lesson-node-forward-parent.xml](lesson-node-forward-parent.xml) — **Принять.** Нода может ссылаться на упражнение ниже в реестре.
-- [lesson-nodes.xml](lesson-nodes.xml) — **Принять.** После страниц перечислены все три типа нод. Позиции на странице и в упражнении независимы.
+- [lesson-nodes.xml](lesson-nodes.xml) — **Принять.** После страниц перечислены текст, материал и упражнение. Позиции на странице и в упражнении независимы.
+- [lesson-note-under-exercise.xml](lesson-note-under-exercise.xml) — **Принять.** Заметка внутри упражнения.
 - [lesson-pages.xml](lesson-pages.xml) — **Принять.** Страницы следуют за компетенциями.
+- [lesson-script-under-exercise.xml](lesson-script-under-exercise.xml) — **Принять.** Расшифровка внутри упражнения.
 - [lesson-settings.xml](lesson-settings.xml) — **Принять.** Настройки следуют за ревизиями перед ресурсами и компетенциями.
 - [lesson-sources.xml](lesson-sources.xml) — **Принять.** Источники следуют за ресурсами перед компетенциями.
 - [lesson.xml](lesson.xml) — **Принять.** Минимальный урок с одной ревизией и обязательными полями.

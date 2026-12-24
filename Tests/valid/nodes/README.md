@@ -1,13 +1,27 @@
 # Корректные примеры — Ноды урока
 
+- [description-history.xml](description-history.xml) — **Принять.** После удаления нода восстановлена в третьей ревизии.
+- [description-page.xml](description-page.xml) — **Принять.** Описание на странице без заголовка.
+- [description-title.xml](description-title.xml) — **Принять.** Указаны непустой заголовок и HTML.
 - [exercise-history.xml](exercise-history.xml) — **Принять.** После удаления нода восстановлена на другой позиции.
 - [exercise/](exercise/) — Состояние ноды «Упражнение».
+- [instruction-history.xml](instruction-history.xml) — **Принять.** После удаления нода восстановлена в третьей ревизии.
+- [instruction-page.xml](instruction-page.xml) — **Принять.** Инструкция на странице без заголовка.
 - [material-history.xml](material-history.xml) — **Принять.** После удаления нода восстановлена на другой позиции.
 - [material/](material/) — Состояние ноды «Учебный материал».
+- [media-history.xml](media-history.xml) — **Принять.** После удаления нода восстановлена в третьей ревизии.
+- [media-page.xml](media-page.xml) — **Принять.** Медиа на странице без заголовка.
+- [media/](media/) — Состояние медиа.
 - [node-fields-hidden.xml](node-fields-hidden.xml) — **Принять.** Скрытая нода сохраняет позицию.
 - [node-id-large.xml](node-id-large.xml) — **Принять.** Номер ноды может превышать 999.
 - [node-source-pinned.xml](node-source-pinned.xml) — **Принять.** Состояние третьей ревизии использует первые ревизии двух источников.
 - [node-source-versions.xml](node-source-versions.xml) — **Принять.** В одной ноде допустимы разные версии одного источника.
+- [note-history.xml](note-history.xml) — **Принять.** После удаления нода восстановлена в третьей ревизии.
+- [note-page.xml](note-page.xml) — **Принять.** Заметка на странице без заголовка.
+- [note-title.xml](note-title.xml) — **Принять.** Указаны непустой заголовок и HTML.
+- [script-history.xml](script-history.xml) — **Принять.** После удаления нода восстановлена в третьей ревизии.
+- [script-page.xml](script-page.xml) — **Принять.** Расшифровка на странице без заголовка.
+- [script-title.xml](script-title.xml) — **Принять.** Указаны непустой заголовок и HTML.
 - [text-history.xml](text-history.xml) — **Принять.** После удаления нода восстановлена на другой позиции.
 - [text/](text/) — Состояние ноды «Текст вне карточки».
 - [README.md](README.md) — Описание содержимого этого каталога.

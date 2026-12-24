@@ -63,6 +63,14 @@
     <xs:include schemaLocation="nodes/material/state.xsd"/>
     <xs:include schemaLocation="nodes/exercise.xsd"/>
     <xs:include schemaLocation="nodes/exercise/state.xsd"/>
+    <xs:include schemaLocation="nodes/description.xsd"/>
+    <xs:include schemaLocation="nodes/note.xsd"/>
+    <xs:include schemaLocation="nodes/media.xsd"/>
+    <xs:include schemaLocation="nodes/instruction.xsd"/>
+    <xs:include schemaLocation="nodes/script.xsd"/>
+    <xs:include schemaLocation="nodes/media/state.xsd"/>
+    <xs:include schemaLocation="nodes/media/state/content.xsd"/>
+    <xs:include schemaLocation="nodes/media/state/content/resource.xsd"/>
     <xs:include schemaLocation="types/date-time-timezone.xsd"/>
     <xs:include schemaLocation="types/text-format.xsd"/>
     <xs:include schemaLocation="types/formatted-text.xsd"/>

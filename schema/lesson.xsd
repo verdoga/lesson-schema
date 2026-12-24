@@ -122,13 +122,27 @@
             <xs:selector xpath="ll:pages/ll:page | ll:nodes/ll:exercise"/>
             <xs:field xpath="@id"/>
         </xs:key>
+        <xs:key name="nodeContainerWithMedia">
+            <xs:selector xpath="ll:pages/ll:page | ll:nodes/ll:exercise | ll:nodes/ll:media"/>
+            <xs:field xpath="@id"/>
+        </xs:key>
         <xs:keyref name="exerciseParentRef" refer="ll:pageId">
             <xs:selector xpath="ll:nodes/ll:exercise/ll:state/ll:parent"/>
             <xs:field xpath="."/>
         </xs:keyref>
         <xs:keyref name="nodeParentRef" refer="ll:nodeContainer">
-            <xs:selector xpath="ll:nodes/ll:text/ll:state/ll:parent | ll:nodes/ll:material/ll:state/ll:parent"/>
+            <xs:selector xpath="ll:nodes/ll:text/ll:state/ll:parent | ll:nodes/ll:material/ll:state/ll:parent
+                | ll:nodes/ll:note/ll:state/ll:parent | ll:nodes/ll:media/ll:state/ll:parent
+                | ll:nodes/ll:instruction/ll:state/ll:parent"/>
             <xs:field xpath="."/>
+        </xs:keyref>
+        <xs:keyref name="descriptionScriptParentRef" refer="ll:nodeContainerWithMedia">
+            <xs:selector xpath="ll:nodes/ll:description/ll:state/ll:parent | ll:nodes/ll:script/ll:state/ll:parent"/>
+            <xs:field xpath="."/>
+        </xs:keyref>
+        <xs:keyref name="mediaResourceRef" refer="ll:resourceId">
+            <xs:selector xpath="ll:nodes/ll:media/ll:state/ll:content/ll:resource"/>
+            <xs:field xpath="@ref"/>
         </xs:keyref>
         <xs:unique name="nodeOrder">
             <xs:selector xpath="ll:nodes/*/ll:state"/>

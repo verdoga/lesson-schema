@@ -7,6 +7,7 @@
 - [lesson-competencies-deleted-duplicate.xml](lesson-competencies-deleted-duplicate.xml) — **Отклонить.** Одна пара кодов повторяется у активной и снятой привязок.
 - [lesson-competencies-duplicate-order.xml](lesson-competencies-duplicate-order.xml) — **Отклонить.** В одной ревизии две привязки получили одинаковую позицию.
 - [lesson-competencies-duplicate-reference.xml](lesson-competencies-duplicate-reference.xml) — **Отклонить.** В реестре дважды указана одна пара кодов.
+- [lesson-description-under-note.xml](lesson-description-under-note.xml) — **Отклонить.** Заметка не может быть родителем.
 - [lesson-duplicate-competencies.xml](lesson-duplicate-competencies.xml) — **Отклонить.** В уроке повторяется секция `competencies`.
 - [lesson-duplicate-meta.xml](lesson-duplicate-meta.xml) — **Отклонить.** Секция `meta` повторяется, допускается ровно одна.
 - [lesson-duplicate-node-id.xml](lesson-duplicate-node-id.xml) — **Отклонить.** Повтор идентификатора у разных типов нод.
@@ -27,10 +28,17 @@
 - [lesson-empty-version.xml](lesson-empty-version.xml) — **Отклонить.** Значение `version` пустое, требуется `2.0`.
 - [lesson-exercise-under-exercise.xml](lesson-exercise-under-exercise.xml) — **Отклонить.** Родитель `exercise` недопустим для `exercise`.
 - [lesson-exercise-under-material.xml](lesson-exercise-under-material.xml) — **Отклонить.** Родитель `material` недопустим для `exercise`.
+- [lesson-exercise-under-media.xml](lesson-exercise-under-media.xml) — **Отклонить.** Медиа может быть родителем только описания или расшифровки.
 - [lesson-exercise-under-text.xml](lesson-exercise-under-text.xml) — **Отклонить.** Родитель `text` недопустим для `exercise`.
 - [lesson-future-version.xml](lesson-future-version.xml) — **Отклонить.** Версия `2.1` не соответствует фиксированной версии `2.0`.
+- [lesson-instruction-under-media.xml](lesson-instruction-under-media.xml) — **Отклонить.** Медиа может быть родителем только описания или расшифровки.
+- [lesson-instruction-under-note.xml](lesson-instruction-under-note.xml) — **Отклонить.** Заметка не может быть родителем.
 - [lesson-material-under-material.xml](lesson-material-under-material.xml) — **Отклонить.** Родитель `material` недопустим для `material`.
+- [lesson-material-under-media.xml](lesson-material-under-media.xml) — **Отклонить.** Медиа может быть родителем только описания или расшифровки.
 - [lesson-material-under-text.xml](lesson-material-under-text.xml) — **Отклонить.** Родитель `text` недопустим для `material`.
+- [lesson-media-under-media.xml](lesson-media-under-media.xml) — **Отклонить.** Медиа может быть родителем только описания или расшифровки.
+- [lesson-media-under-note.xml](lesson-media-under-note.xml) — **Отклонить.** Заметка не может быть родителем.
+- [lesson-media-unknown-resource.xml](lesson-media-unknown-resource.xml) — **Отклонить.** Ресурс отсутствует в реестре.
 - [lesson-misplaced-title.xml](lesson-misplaced-title.xml) — **Отклонить.** Заголовок расположен в `lesson` за пределами `meta/state`.
 - [lesson-missing-meta.xml](lesson-missing-meta.xml) — **Отклонить.** Отсутствует обязательная секция `meta`.
 - [lesson-missing-namespace.xml](lesson-missing-namespace.xml) — **Отклонить.** У корня отсутствует пространство имён Language Lesson.
@@ -38,8 +46,12 @@
 - [lesson-missing-version.xml](lesson-missing-version.xml) — **Отклонить.** У `lesson` отсутствует обязательный атрибут `version`.
 - [lesson-nested.xml](lesson-nested.xml) — **Отклонить.** Внутри `lesson` вложен второй `lesson`, допустимый только в корне.
 - [lesson-nodes-before-pages.xml](lesson-nodes-before-pages.xml) — **Отклонить.** Реестр нод расположен перед страницами.
+- [lesson-note-under-media.xml](lesson-note-under-media.xml) — **Отклонить.** Медиа может быть родителем только описания или расшифровки.
+- [lesson-note-under-note.xml](lesson-note-under-note.xml) — **Отклонить.** Заметка не может быть родителем.
+- [lesson-script-under-note.xml](lesson-script-under-note.xml) — **Отклонить.** Заметка не может быть родителем.
 - [lesson-settings-after-resources.xml](lesson-settings-after-resources.xml) — **Отклонить.** Настройки расположены после ресурсов и компетенций.
 - [lesson-text-under-material.xml](lesson-text-under-material.xml) — **Отклонить.** Родитель `material` недопустим для `text`.
+- [lesson-text-under-media.xml](lesson-text-under-media.xml) — **Отклонить.** Медиа может быть родителем только описания или расшифровки.
 - [lesson-text-under-text.xml](lesson-text-under-text.xml) — **Отклонить.** Родитель `text` недопустим для `text`.
 - [lesson-unknown-competencies-revision.xml](lesson-unknown-competencies-revision.xml) — **Отклонить.** Ревизии 2 нет в реестре.
 - [lesson-unknown-node-page.xml](lesson-unknown-node-page.xml) — **Отклонить.** Указана отсутствующая страница.
@@ -72,8 +84,13 @@
 - [meta-title-outside-state.xml](meta-title-outside-state.xml) — **Отклонить.** Заголовок находится непосредственно в `meta`.
 - [meta-unknown-element.xml](meta-unknown-element.xml) — **Отклонить.** Поле `revision` не входит в состав `meta`.
 - [meta/](meta/) — Проверки идентификатора и состава состояния метаданных.
+- [nodes-duplicate-description-revision.xml](nodes-duplicate-description-revision.xml) — **Отклонить.** Повтор номера ревизии в одной ноде.
 - [nodes-duplicate-exercise-revision.xml](nodes-duplicate-exercise-revision.xml) — **Отклонить.** Два состояния одной ноды ссылаются на одну ревизию.
+- [nodes-duplicate-instruction-revision.xml](nodes-duplicate-instruction-revision.xml) — **Отклонить.** Повтор номера ревизии в одной ноде.
 - [nodes-duplicate-material-revision.xml](nodes-duplicate-material-revision.xml) — **Отклонить.** Два состояния одной ноды ссылаются на одну ревизию.
+- [nodes-duplicate-media-revision.xml](nodes-duplicate-media-revision.xml) — **Отклонить.** Повтор номера ревизии в одной ноде.
+- [nodes-duplicate-note-revision.xml](nodes-duplicate-note-revision.xml) — **Отклонить.** Повтор номера ревизии в одной ноде.
+- [nodes-duplicate-script-revision.xml](nodes-duplicate-script-revision.xml) — **Отклонить.** Повтор номера ревизии в одной ноде.
 - [nodes-duplicate-text-revision.xml](nodes-duplicate-text-revision.xml) — **Отклонить.** Два состояния одной ноды ссылаются на одну ревизию.
 - [nodes-empty.xml](nodes-empty.xml) — **Отклонить.** В разделе нет ни одной ноды.
 - [nodes-unknown.xml](nodes-unknown.xml) — **Отклонить.** Тип ноды не объявлен.
