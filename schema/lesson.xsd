@@ -13,9 +13,9 @@
             <xs:sequence>
                 <xs:element name="meta" type="MetaType"/>
                 <xs:element name="revisions" type="RevisionsType"/>
+                <xs:element name="settings" type="SettingsType" minOccurs="0"/>
                 <xs:element name="resources" type="ResourcesType" minOccurs="0"/>
                 <xs:element name="competencies" type="CompetenciesType" minOccurs="0"/>
-                <xs:element name="settings" type="SettingsType" minOccurs="0"/>
                 <xs:element name="pages" type="PagesType" minOccurs="0"/>
             </xs:sequence>
 
@@ -44,6 +44,15 @@
             <xs:field xpath="@revision"/>
         </xs:keyref>
 
+        <xs:key name="settingsStateRevision">
+            <xs:selector xpath="ll:settings/ll:state"/>
+            <xs:field xpath="@revision"/>
+        </xs:key>
+        <xs:keyref name="settingsStateRevisionRef" refer="ll:revisionNumber">
+            <xs:selector xpath="ll:settings/ll:state"/>
+            <xs:field xpath="@revision"/>
+        </xs:keyref>
+
         <xs:key name="resourceId">
             <xs:selector xpath="ll:resources/ll:resource"/>
             <xs:field xpath="@id"/>
@@ -69,15 +78,6 @@
         </xs:unique>
         <xs:keyref name="competenciesStateRevisionRef" refer="ll:revisionNumber">
             <xs:selector xpath="ll:competencies/ll:competency/ll:state"/>
-            <xs:field xpath="@revision"/>
-        </xs:keyref>
-
-        <xs:key name="settingsStateRevision">
-            <xs:selector xpath="ll:settings/ll:state"/>
-            <xs:field xpath="@revision"/>
-        </xs:key>
-        <xs:keyref name="settingsStateRevisionRef" refer="ll:revisionNumber">
-            <xs:selector xpath="ll:settings/ll:state"/>
             <xs:field xpath="@revision"/>
         </xs:keyref>
 

@@ -20,6 +20,13 @@
     <xs:include schemaLocation="revisions.xsd"/>
     <xs:include schemaLocation="revisions/revision.xsd"/>
     <xs:include schemaLocation="revisions/revision-number.xsd"/>
+    <xs:include schemaLocation="settings.xsd"/>
+    <xs:include schemaLocation="settings/state.xsd"/>
+    <xs:include schemaLocation="settings/state/grading.xsd"/>
+    <xs:include schemaLocation="settings/state/grading-type.xsd"/>
+    <xs:include schemaLocation="settings/state/completion.xsd"/>
+    <xs:include schemaLocation="settings/state/completion-mode.xsd"/>
+    <xs:include schemaLocation="settings/state/tags.xsd"/>
     <xs:include schemaLocation="resources.xsd"/>
     <xs:include schemaLocation="resources/resource.xsd"/>
     <xs:include schemaLocation="resources/resource-id.xsd"/>
@@ -33,13 +40,6 @@
     <xs:include schemaLocation="competencies/competency.xsd"/>
     <xs:include schemaLocation="competencies/competency/state.xsd"/>
     <xs:include schemaLocation="competencies/competency/competency-outcome.xsd"/>
-    <xs:include schemaLocation="settings.xsd"/>
-    <xs:include schemaLocation="settings/state.xsd"/>
-    <xs:include schemaLocation="settings/state/grading.xsd"/>
-    <xs:include schemaLocation="settings/state/grading-type.xsd"/>
-    <xs:include schemaLocation="settings/state/completion.xsd"/>
-    <xs:include schemaLocation="settings/state/completion-mode.xsd"/>
-    <xs:include schemaLocation="settings/state/tags.xsd"/>
     <xs:include schemaLocation="pages.xsd"/>
     <xs:include schemaLocation="pages/page.xsd"/>
     <xs:include schemaLocation="pages/page-id.xsd"/>

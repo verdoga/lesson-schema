@@ -5,8 +5,8 @@
 - [competencies-history.xml](competencies-history.xml) — **Принять.** Ревизия 2 наследует обе привязки. В ревизии 3 аудирование снято, грамматика сохранена с прежним порядком.
 - [competencies/](competencies/) — Привязки компетенций и их независимые истории изменений.
 - [lesson-competencies.xml](lesson-competencies.xml) — **Принять.** Секция `competencies` следует за реестром ресурсов.
-- [lesson-pages.xml](lesson-pages.xml) — **Принять.** Страницы следуют за настройками активности.
-- [lesson-settings.xml](lesson-settings.xml) — **Принять.** Настройки следуют за компетенциями и ресурсами.
+- [lesson-pages.xml](lesson-pages.xml) — **Принять.** Страницы следуют за компетенциями.
+- [lesson-settings.xml](lesson-settings.xml) — **Принять.** Настройки следуют за ревизиями перед ресурсами и компетенциями.
 - [lesson.xml](lesson.xml) — **Принять.** Минимальный урок с одной ревизией и обязательными полями.
 - [meta-complete.xml](meta-complete.xml) — **Принять.** Заполнены все поля состояния метаданных.
 - [meta-inheritance.xml](meta-inheritance.xml) — **Принять.** Вторая ревизия наследует первое состояние. В третьей меняется заголовок и исчезает подзаголовок.

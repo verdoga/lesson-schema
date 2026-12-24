@@ -17,26 +17,6 @@
             <generator-version>1.2.0</generator-version>
         </revision>
     </revisions>
-    <resources>
-        <resource id="r001">
-            <state revision="1">
-                <name>Расшифровка</name>
-                <original-name>dialogue.txt</original-name>
-                <type>document</type>
-                <media-type>text/plain</media-type>
-                <size>7</size>
-                <hash>b22b009134622b6508d756f1062455d71a7026594eacb0badf81f4f677929ebe</hash>
-                <path>resources/b22b009134622b6508d756f1062455d71a7026594eacb0badf81f4f677929ebe.txt</path>
-            </state>
-        </resource>
-    </resources>
-    <competencies>
-        <competency framework="CEFR-2020" ref="A1-LISTENING-001">
-            <state revision="1">
-                <order>10</order>
-            </state>
-        </competency>
-    </competencies>
     <settings>
         <state revision="1">
             <grading>
@@ -58,6 +38,26 @@
             </tags>
         </state>
     </settings>
+    <resources>
+        <resource id="r001">
+            <state revision="1">
+                <name>Расшифровка</name>
+                <original-name>dialogue.txt</original-name>
+                <type>document</type>
+                <media-type>text/plain</media-type>
+                <size>7</size>
+                <hash>b22b009134622b6508d756f1062455d71a7026594eacb0badf81f4f677929ebe</hash>
+                <path>resources/b22b009134622b6508d756f1062455d71a7026594eacb0badf81f4f677929ebe.txt</path>
+            </state>
+        </resource>
+    </resources>
+    <competencies>
+        <competency framework="CEFR-2020" ref="A1-LISTENING-001">
+            <state revision="1">
+                <order>10</order>
+            </state>
+        </competency>
+    </competencies>
     <pages>
         <page id="p001">
             <state revision="1">

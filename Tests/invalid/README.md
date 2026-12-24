@@ -27,6 +27,7 @@
 - [lesson-missing-revisions.xml](lesson-missing-revisions.xml) — **Отклонить.** Отсутствует обязательная секция `revisions`.
 - [lesson-missing-version.xml](lesson-missing-version.xml) — **Отклонить.** У `lesson` отсутствует обязательный атрибут `version`.
 - [lesson-nested.xml](lesson-nested.xml) — **Отклонить.** Внутри `lesson` вложен второй `lesson`, допустимый только в корне.
+- [lesson-settings-after-resources.xml](lesson-settings-after-resources.xml) — **Отклонить.** Настройки расположены после ресурсов и компетенций.
 - [lesson-unknown-competencies-revision.xml](lesson-unknown-competencies-revision.xml) — **Отклонить.** Ревизии 2 нет в реестре.
 - [lesson-unknown-page-revision.xml](lesson-unknown-page-revision.xml) — **Отклонить.** Состояние ссылается на отсутствующую ревизию.
 - [lesson-unknown-resource-ref.xml](lesson-unknown-resource-ref.xml) — **Отклонить.** Нет ресурса с указанным `ref`.
