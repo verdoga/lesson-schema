@@ -1,6 +1,10 @@
 # Корректные примеры — структура урока
 
 - [.gitkeep](.gitkeep) — Служебный файл для сохранения каталога в Git. В проверке XML не участвует.
+- [competencies-frameworks.xml](competencies-frameworks.xml) — **Принять.** Одинаковые коды компетенций допустимы в разных справочниках.
+- [competencies-history.xml](competencies-history.xml) — **Принять.** Ревизия 2 наследует обе привязки. В ревизии 3 аудирование снято, грамматика сохранена с прежним порядком.
+- [competencies/](competencies/) — Состояния списка компетенций активности.
+- [lesson-competencies.xml](lesson-competencies.xml) — **Принять.** Секция `competencies` следует за реестром ресурсов.
 - [lesson.xml](lesson.xml) — **Принять.** Минимальный урок с одной ревизией и обязательными полями.
 - [meta-complete.xml](meta-complete.xml) — **Принять.** Заполнены все поля состояния метаданных.
 - [meta-inheritance.xml](meta-inheritance.xml) — **Принять.** Вторая ревизия наследует первое состояние. В третьей меняется заголовок и исчезает подзаголовок.

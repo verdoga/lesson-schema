@@ -1,6 +1,13 @@
 # Ошибки — структура урока
 
 - [.gitkeep](.gitkeep) — Служебный файл для сохранения каталога в Git. В проверке XML не участвует.
+- [competencies-deleted-duplicate.xml](competencies-deleted-duplicate.xml) — **Отклонить.** Одна и та же привязка одновременно активна и снята.
+- [competencies-duplicate-order.xml](competencies-duplicate-order.xml) — **Отклонить.** У разных привязок одинаковое значение `order`.
+- [competencies-duplicate-reference.xml](competencies-duplicate-reference.xml) — **Отклонить.** Внутри состояния повторяется пара `framework` и `ref`, хотя порядок различается.
+- [competencies-empty.xml](competencies-empty.xml) — **Отклонить.** У секции нет ни одного состояния.
+- [competencies/](competencies/) — Состояния списка компетенций активности.
+- [lesson-duplicate-competencies-revision.xml](lesson-duplicate-competencies-revision.xml) — **Отклонить.** Два состояния списка ссылаются на одну ревизию.
+- [lesson-duplicate-competencies.xml](lesson-duplicate-competencies.xml) — **Отклонить.** В уроке повторяется секция `competencies`.
 - [lesson-duplicate-meta.xml](lesson-duplicate-meta.xml) — **Отклонить.** Секция `meta` повторяется, допускается ровно одна.
 - [lesson-duplicate-resource-id.xml](lesson-duplicate-resource-id.xml) — **Отклонить.** Идентификатор ресурса повторяется.
 - [lesson-duplicate-resources.xml](lesson-duplicate-resources.xml) — **Отклонить.** Секция `resources` повторяется.
@@ -15,6 +22,7 @@
 - [lesson-missing-revisions.xml](lesson-missing-revisions.xml) — **Отклонить.** Отсутствует обязательная секция `revisions`.
 - [lesson-missing-version.xml](lesson-missing-version.xml) — **Отклонить.** У `lesson` отсутствует обязательный атрибут `version`.
 - [lesson-nested.xml](lesson-nested.xml) — **Отклонить.** Внутри `lesson` вложен второй `lesson`, допустимый только в корне.
+- [lesson-unknown-competencies-revision.xml](lesson-unknown-competencies-revision.xml) — **Отклонить.** Ревизии 2 нет в реестре.
 - [lesson-unknown-resource-ref.xml](lesson-unknown-resource-ref.xml) — **Отклонить.** Нет ресурса с указанным `ref`.
 - [lesson-unknown-resource-revision.xml](lesson-unknown-resource-revision.xml) — **Отклонить.** Состояние ссылается на отсутствующую ревизию.
 - [lesson-unknown-restored-from.xml](lesson-unknown-restored-from.xml) — **Отклонить.** `restored-from` ссылается на отсутствующую ревизию.

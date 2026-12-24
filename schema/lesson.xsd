@@ -14,6 +14,7 @@
                 <xs:element name="meta" type="MetaType"/>
                 <xs:element name="revisions" type="RevisionsType"/>
                 <xs:element name="resources" type="ResourcesType" minOccurs="0"/>
+                <xs:element name="competencies" type="CompetenciesType" minOccurs="0"/>
             </xs:sequence>
 
             <xs:attribute
@@ -52,6 +53,15 @@
         <xs:keyref name="resourceLinkRef" refer="ll:resourceId">
             <xs:selector xpath="ll:resources/ll:resource/ll:state/ll:links/ll:link"/>
             <xs:field xpath="@ref"/>
+        </xs:keyref>
+
+        <xs:key name="competenciesStateRevision">
+            <xs:selector xpath="ll:competencies/ll:state"/>
+            <xs:field xpath="@revision"/>
+        </xs:key>
+        <xs:keyref name="competenciesStateRevisionRef" refer="ll:revisionNumber">
+            <xs:selector xpath="ll:competencies/ll:state"/>
+            <xs:field xpath="@revision"/>
         </xs:keyref>
     </xs:element>
 

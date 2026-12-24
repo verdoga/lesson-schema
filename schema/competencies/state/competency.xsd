@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns="https://github.com/verdoga/lesson-schema"
+    targetNamespace="https://github.com/verdoga/lesson-schema"
+    elementFormDefault="qualified"
+    attributeFormDefault="unqualified">
+
+    <xs:complexType name="CompetencyType">
+        <xs:attribute name="framework" type="NonBlankStringType" use="required"/>
+        <xs:attribute name="ref" type="NonBlankStringType" use="required"/>
+        <xs:attribute name="outcome" type="CompetencyOutcomeType" default="evidence"/>
+        <xs:attribute name="override-grade" type="StrictBooleanType" default="false"/>
+        <xs:attribute name="order" type="xs:positiveInteger"/>
+        <xs:attribute name="deleted" type="StrictBooleanType" default="false"/>
+    </xs:complexType>
+
+</xs:schema>
