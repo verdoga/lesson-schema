@@ -1,0 +1,14 @@
+# Корректные примеры — общие типы данных
+
+- [date-time-timezone-created-at-offset.xml](date-time-timezone-created-at-offset.xml) — **Принять.** Дата создания документа содержит смещение часового пояса.
+- [date-time-timezone-offset.xml](date-time-timezone-offset.xml) — **Принять.** Даты ревизии содержат смещение часового пояса.
+- [date-time-timezone-updated-at-fractional.xml](date-time-timezone-updated-at-fractional.xml) — **Принять.** Время обновления содержит доли секунды.
+- [non-blank-string-description-multiline.xml](non-blank-string-description-multiline.xml) — **Принять.** Описание занимает несколько строк.
+- [non-blank-string-generator-unicode.xml](non-blank-string-generator-unicode.xml) — **Принять.** Название программы содержит символы Unicode.
+- [non-blank-string-spaces.xml](non-blank-string-spaces.xml) — **Принять.** Комментарий с пробелами по краям содержит текст.
+- [non-blank-string-subtitle-only.xml](non-blank-string-subtitle-only.xml) — **Принять.** Подзаголовок допустим без описания.
+- [non-blank-string-title-unicode.xml](non-blank-string-title-unicode.xml) — **Принять.** Заголовок содержит символы Unicode.
+- [non-whitespace-string-generator-version-prerelease.xml](non-whitespace-string-generator-version-prerelease.xml) — **Принять.** Версия `2.0.0-beta.1` не содержит пробелов.
+- [non-whitespace-string-version.xml](non-whitespace-string-version.xml) — **Принять.** Версия `2.0.0-rc.1` не содержит пробелов.
+- [strict-boolean-both.xml](strict-boolean-both.xml) — **Принять.** В разных ревизиях указаны `true` и `false`.
+- [README.md](README.md) — Описание содержимого этого каталога.

@@ -1,0 +1,24 @@
+# Ошибки — ревизии
+
+- [revision-duplicate-author.xml](revision-duplicate-author.xml) — **Отклонить.** Поле `author` повторяется внутри `revision`.
+- [revision-duplicate-comment.xml](revision-duplicate-comment.xml) — **Отклонить.** Поле `comment` повторяется внутри `revision`.
+- [revision-duplicate-generator-version.xml](revision-duplicate-generator-version.xml) — **Отклонить.** Поле `generator-version` повторяется внутри `revision`.
+- [revision-duplicate-generator.xml](revision-duplicate-generator.xml) — **Отклонить.** Поле `generator` повторяется внутри `revision`.
+- [revision-duplicate-updated-at.xml](revision-duplicate-updated-at.xml) — **Отклонить.** Поле `updated-at` повторяется внутри `revision`.
+- [revision-missing-created-at.xml](revision-missing-created-at.xml) — **Отклонить.** Отсутствует обязательное поле `created-at`.
+- [revision-missing-finalized.xml](revision-missing-finalized.xml) — **Отклонить.** Отсутствует обязательный атрибут `finalized`.
+- [revision-missing-generator-version.xml](revision-missing-generator-version.xml) — **Отклонить.** Отсутствует обязательное поле `generator-version`.
+- [revision-missing-generator.xml](revision-missing-generator.xml) — **Отклонить.** Отсутствует обязательное поле `generator`.
+- [revision-missing-number.xml](revision-missing-number.xml) — **Отклонить.** Отсутствует обязательный атрибут `number`.
+- [revision-missing-updated-at.xml](revision-missing-updated-at.xml) — **Отклонить.** Отсутствует обязательное поле `updated-at`.
+- [revision-number-decimal.xml](revision-number-decimal.xml) — **Отклонить.** Номер ревизии записан с десятичной точкой.
+- [revision-number-leading-zero.xml](revision-number-leading-zero.xml) — **Отклонить.** Номер ревизии содержит ведущий ноль.
+- [revision-number-negative.xml](revision-number-negative.xml) — **Отклонить.** Номер ревизии отрицательный.
+- [revision-number-plus.xml](revision-number-plus.xml) — **Отклонить.** Номер ревизии содержит знак плюса.
+- [revision-number-restored-leading-zero.xml](revision-number-restored-leading-zero.xml) — **Отклонить.** Значение `restored-from` содержит ведущий ноль.
+- [revision-number-state-leading-zero.xml](revision-number-state-leading-zero.xml) — **Отклонить.** Значение `state/@revision` содержит ведущий ноль.
+- [revision-number-state-plus.xml](revision-number-state-plus.xml) — **Отклонить.** Значение `state/@revision` содержит знак плюса.
+- [revision-number-state-zero.xml](revision-number-state-zero.xml) — **Отклонить.** Значение `state/@revision` должно быть положительным.
+- [revision-number-zero.xml](revision-number-zero.xml) — **Отклонить.** Номер ревизии должен быть положительным.
+- [revision-unknown-field.xml](revision-unknown-field.xml) — **Отклонить.** В ревизии присутствует неизвестное поле.
+- [README.md](README.md) — Описание содержимого этого каталога.

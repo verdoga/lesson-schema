@@ -1,0 +1,28 @@
+# Ошибки — общие типы данных
+
+- [date-time-timezone-created-at-calendar.xml](date-time-timezone-created-at-calendar.xml) — **Отклонить.** 29 февраля 2026 года не существует.
+- [date-time-timezone-created-at-missing-zone.xml](date-time-timezone-created-at-missing-zone.xml) — **Отклонить.** Дата создания документа не содержит часового пояса.
+- [date-time-timezone-invalid.xml](date-time-timezone-invalid.xml) — **Отклонить.** Дата создания ревизии содержит 30 февраля.
+- [date-time-timezone-missing.xml](date-time-timezone-missing.xml) — **Отклонить.** Дата создания ревизии не содержит часового пояса.
+- [date-time-timezone-updated-at-invalid-offset.xml](date-time-timezone-updated-at-invalid-offset.xml) — **Отклонить.** Смещение `+15:00` превышает допустимое значение.
+- [date-time-timezone-updated-at-missing-zone.xml](date-time-timezone-updated-at-missing-zone.xml) — **Отклонить.** Дата обновления не содержит часового пояса.
+- [non-blank-string-author-blank.xml](non-blank-string-author-blank.xml) — **Отклонить.** Поле `author` содержит только пробелы.
+- [non-blank-string-author-empty.xml](non-blank-string-author-empty.xml) — **Отклонить.** Поле `author` пустое.
+- [non-blank-string-comment-blank.xml](non-blank-string-comment-blank.xml) — **Отклонить.** Поле `comment` содержит только пробелы.
+- [non-blank-string-comment-empty.xml](non-blank-string-comment-empty.xml) — **Отклонить.** Поле `comment` пустое.
+- [non-blank-string-description-blank.xml](non-blank-string-description-blank.xml) — **Отклонить.** Поле `description` содержит только пробелы.
+- [non-blank-string-description-empty.xml](non-blank-string-description-empty.xml) — **Отклонить.** Поле `description` пустое.
+- [non-blank-string-description-nested.xml](non-blank-string-description-nested.xml) — **Отклонить.** Поле `description` содержит вложенный элемент.
+- [non-blank-string-generator-empty.xml](non-blank-string-generator-empty.xml) — **Отклонить.** Поле `generator` пустое.
+- [non-blank-string-generator.xml](non-blank-string-generator.xml) — **Отклонить.** Поле `generator` содержит только пробелы.
+- [non-blank-string-subtitle-blank.xml](non-blank-string-subtitle-blank.xml) — **Отклонить.** Поле `subtitle` содержит только пробелы.
+- [non-blank-string-subtitle-empty.xml](non-blank-string-subtitle-empty.xml) — **Отклонить.** Поле `subtitle` пустое.
+- [non-blank-string-subtitle-nested.xml](non-blank-string-subtitle-nested.xml) — **Отклонить.** Поле `subtitle` содержит вложенный элемент.
+- [non-blank-string-title-empty.xml](non-blank-string-title-empty.xml) — **Отклонить.** Поле `title` пустое.
+- [non-blank-string-title-whitespace.xml](non-blank-string-title-whitespace.xml) — **Отклонить.** Поле `title` содержит только пробелы.
+- [non-whitespace-string-empty.xml](non-whitespace-string-empty.xml) — **Отклонить.** Версия программы пуста.
+- [non-whitespace-string-space.xml](non-whitespace-string-space.xml) — **Отклонить.** Версия программы содержит пробел.
+- [strict-boolean-one.xml](strict-boolean-one.xml) — **Отклонить.** Вместо `true` указано `1`.
+- [strict-boolean-uppercase.xml](strict-boolean-uppercase.xml) — **Отклонить.** Запись `TRUE` нарушает требование нижнего регистра.
+- [strict-boolean-zero.xml](strict-boolean-zero.xml) — **Отклонить.** Вместо `false` указано `0`.
+- [README.md](README.md) — Описание содержимого этого каталога.
