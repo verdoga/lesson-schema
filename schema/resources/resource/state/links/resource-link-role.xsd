@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns="https://github.com/verdoga/lesson-schema"
+    targetNamespace="https://github.com/verdoga/lesson-schema"
+    elementFormDefault="qualified"
+    attributeFormDefault="unqualified">
+
+    <xs:simpleType name="ResourceLinkRoleType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="subtitle"/>
+            <xs:enumeration value="transcript"/>
+            <xs:enumeration value="translation"/>
+            <xs:enumeration value="poster"/>
+            <xs:enumeration value="thumbnail"/>
+            <xs:enumeration value="alternative"/>
+            <xs:enumeration value="attachment"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+</xs:schema>

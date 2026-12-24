@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns="https://github.com/verdoga/lesson-schema"
+    targetNamespace="https://github.com/verdoga/lesson-schema"
+    elementFormDefault="qualified"
+    attributeFormDefault="unqualified">
+
+    <xs:complexType name="ResourceType">
+        <xs:sequence>
+            <xs:element name="state" type="ResourceStateType" maxOccurs="unbounded"/>
+        </xs:sequence>
+
+        <xs:attribute name="id" type="ResourceIdType" use="required"/>
+    </xs:complexType>
+
+</xs:schema>

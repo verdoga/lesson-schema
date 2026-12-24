@@ -2,6 +2,8 @@
 
 - [.gitkeep](.gitkeep) — Служебный файл для сохранения каталога в Git. В проверке XML не участвует.
 - [lesson-duplicate-meta.xml](lesson-duplicate-meta.xml) — **Отклонить.** Секция `meta` повторяется, допускается ровно одна.
+- [lesson-duplicate-resource-id.xml](lesson-duplicate-resource-id.xml) — **Отклонить.** Идентификатор ресурса повторяется.
+- [lesson-duplicate-resources.xml](lesson-duplicate-resources.xml) — **Отклонить.** Секция `resources` повторяется.
 - [lesson-duplicate-revision-number.xml](lesson-duplicate-revision-number.xml) — **Отклонить.** Две ревизии имеют одинаковый номер.
 - [lesson-duplicate-revisions.xml](lesson-duplicate-revisions.xml) — **Отклонить.** Секция `revisions` повторяется.
 - [lesson-duplicate-state-revision.xml](lesson-duplicate-state-revision.xml) — **Отклонить.** Для одной ревизии заданы два состояния метаданных.
@@ -13,6 +15,8 @@
 - [lesson-missing-revisions.xml](lesson-missing-revisions.xml) — **Отклонить.** Отсутствует обязательная секция `revisions`.
 - [lesson-missing-version.xml](lesson-missing-version.xml) — **Отклонить.** У `lesson` отсутствует обязательный атрибут `version`.
 - [lesson-nested.xml](lesson-nested.xml) — **Отклонить.** Внутри `lesson` вложен второй `lesson`, допустимый только в корне.
+- [lesson-unknown-resource-ref.xml](lesson-unknown-resource-ref.xml) — **Отклонить.** Нет ресурса с указанным `ref`.
+- [lesson-unknown-resource-revision.xml](lesson-unknown-resource-revision.xml) — **Отклонить.** Состояние ссылается на отсутствующую ревизию.
 - [lesson-unknown-restored-from.xml](lesson-unknown-restored-from.xml) — **Отклонить.** `restored-from` ссылается на отсутствующую ревизию.
 - [lesson-unknown-state-revision.xml](lesson-unknown-state-revision.xml) — **Отклонить.** Атрибут `revision` у `state` ссылается на отсутствующую ревизию.
 - [lesson-wrong-root.xml](lesson-wrong-root.xml) — **Отклонить.** Корневой элемент `course` не объявлен в схеме.
@@ -31,6 +35,9 @@
 - [meta-title-outside-state.xml](meta-title-outside-state.xml) — **Отклонить.** Заголовок находится непосредственно в `meta`.
 - [meta-unknown-element.xml](meta-unknown-element.xml) — **Отклонить.** Поле `revision` не входит в состав `meta`.
 - [meta/](meta/) — Проверки идентификатора и состава состояния метаданных.
+- [resources-duplicate-revision.xml](resources-duplicate-revision.xml) — **Отклонить.** У одного ресурса два состояния с одинаковой ревизией.
+- [resources-empty.xml](resources-empty.xml) — **Отклонить.** Реестр без ресурсов.
+- [resources/](resources/) — Реестр ресурсов и идентификаторы.
 - [revisions-empty.xml](revisions-empty.xml) — **Отклонить.** В реестре нет ни одной ревизии.
 - [revisions/](revisions/) — Проверки полей и номеров ревизий.
 - [types/](types/) — Проверки общих типов данных.

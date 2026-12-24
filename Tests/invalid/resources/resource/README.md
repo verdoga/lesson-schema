@@ -1,0 +1,24 @@
+# Ошибки — состояние ресурса
+
+- [state-blank-description.xml](state-blank-description.xml) — **Отклонить.** Поле `description` содержит только пробелы.
+- [state-blank-name.xml](state-blank-name.xml) — **Отклонить.** Поле `name` содержит только пробелы.
+- [state-deleted-numeric.xml](state-deleted-numeric.xml) — **Отклонить.** У `deleted` недопустимо значение `1`.
+- [state-duplicate-link.xml](state-duplicate-link.xml) — **Отклонить.** В одном состоянии повторяется пара `ref` и `role`.
+- [state-duplicate-name.xml](state-duplicate-name.xml) — **Отклонить.** Повторяется поле `name`.
+- [state-forbidden-extension.xml](state-forbidden-extension.xml) — **Отклонить.** Поле `extension` не входит в состояние ресурса.
+- [state-forbidden-file.xml](state-forbidden-file.xml) — **Отклонить.** Поле `file` не входит в состояние ресурса.
+- [state-forbidden-language.xml](state-forbidden-language.xml) — **Отклонить.** Поле `language` не входит в состояние ресурса.
+- [state-missing-hash.xml](state-missing-hash.xml) — **Отклонить.** В заполненном состоянии отсутствует обязательное поле `hash`.
+- [state-missing-media-type.xml](state-missing-media-type.xml) — **Отклонить.** В заполненном состоянии отсутствует обязательное поле `media-type`.
+- [state-missing-name.xml](state-missing-name.xml) — **Отклонить.** В заполненном состоянии отсутствует обязательное поле `name`.
+- [state-missing-original-name.xml](state-missing-original-name.xml) — **Отклонить.** В заполненном состоянии отсутствует обязательное поле `original-name`.
+- [state-missing-path.xml](state-missing-path.xml) — **Отклонить.** В заполненном состоянии отсутствует обязательное поле `path`.
+- [state-missing-revision.xml](state-missing-revision.xml) — **Отклонить.** У состояния нет номера ревизии.
+- [state-missing-size.xml](state-missing-size.xml) — **Отклонить.** В заполненном состоянии отсутствует обязательное поле `size`.
+- [state-missing-type.xml](state-missing-type.xml) — **Отклонить.** В заполненном состоянии отсутствует обязательное поле `type`.
+- [state-size-decimal.xml](state-size-decimal.xml) — **Отклонить.** Размер должен быть положительным целым числом байтов.
+- [state-size-empty.xml](state-size-empty.xml) — **Отклонить.** Размер должен быть положительным целым числом байтов.
+- [state-size-negative.xml](state-size-negative.xml) — **Отклонить.** Размер должен быть положительным целым числом байтов.
+- [state-size-zero.xml](state-size-zero.xml) — **Отклонить.** Размер должен быть положительным целым числом байтов.
+- [state/](state/) — Категории файлов, пути в ZIP и списки связей.
+- [README.md](README.md) — Описание содержимого этого каталога.

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<lesson xmlns="https://github.com/verdoga/lesson-schema" version="2.0">
+    <meta>
+        <document-id>A7F2</document-id>
+        <created-at>2026-03-15T10:30:00Z</created-at>
+        <state revision="1">
+            <title>Present Simple</title>
+            <language>en</language>
+        </state>
+    </meta>
+    <revisions>
+        <revision number="1" finalized="false">
+            <created-at>2026-03-15T10:30:00Z</created-at>
+            <updated-at>2026-03-15T14:25:00Z</updated-at>
+            <generator>Language Lesson Editor</generator>
+            <generator-version>1.2.0</generator-version>
+        </revision>
+    </revisions>
+    <resources>
+        <resource id="r001">
+            <state revision="1">
+                <name>Диалог</name>
+                <original-name>dialogue.mp3</original-name>
+                <type>audio</type>
+                <media-type>audio/mpeg</media-type>
+                <size>1843200</size>
+                <hash>6ed8919ce20490a5e3ad8630a4fab69475297abd07db73918dd5f36fcfaeb11b</hash>
+                <path>resources/6ed8919ce20490a5e3ad8630a4fab69475297abd07db73918dd5f36fcfaeb11b.mp3</path>
+                <links>
+                    <link ref="r002"/>
+                </links>
+            </state>
+        </resource>
+        <resource id="r002">
+            <state revision="1">
+                <name>Субтитры</name>
+                <original-name>dialogue.vtt</original-name>
+                <type>subtitle</type>
+                <media-type>text/vtt</media-type>
+                <size>45</size>
+                <hash>72f9bfccbca0ef46dfcc6f000aa93fdca696cb0ea917d9a0f124dbb3af3aa9d8</hash>
+                <path>resources/72f9bfccbca0ef46dfcc6f000aa93fdca696cb0ea917d9a0f124dbb3af3aa9d8.vtt</path>
+            </state>
+        </resource>
+    </resources>
+</lesson>

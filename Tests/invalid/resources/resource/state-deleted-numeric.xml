@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<lesson xmlns="https://github.com/verdoga/lesson-schema" version="2.0">
+    <meta>
+        <document-id>A7F2</document-id>
+        <created-at>2026-03-15T10:30:00Z</created-at>
+        <state revision="1">
+            <title>Present Simple</title>
+            <language>en</language>
+        </state>
+    </meta>
+    <revisions>
+        <revision number="1" finalized="false">
+            <created-at>2026-03-15T10:30:00Z</created-at>
+            <updated-at>2026-03-15T14:25:00Z</updated-at>
+            <generator>Language Lesson Editor</generator>
+            <generator-version>1.2.0</generator-version>
+        </revision>
+    </revisions>
+    <resources>
+        <resource id="r001">
+            <state revision="1" deleted="1">
+                <name>Расшифровка</name>
+                <original-name>dialogue.txt</original-name>
+                <type>document</type>
+                <media-type>text/plain</media-type>
+                <size>7</size>
+                <hash>b22b009134622b6508d756f1062455d71a7026594eacb0badf81f4f677929ebe</hash>
+                <path>resources/b22b009134622b6508d756f1062455d71a7026594eacb0badf81f4f677929ebe.txt</path>
+            </state>
+        </resource>
+    </resources>
+</lesson>

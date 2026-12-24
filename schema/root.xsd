@@ -20,9 +20,21 @@
     <xs:include schemaLocation="revisions.xsd"/>
     <xs:include schemaLocation="revisions/revision.xsd"/>
     <xs:include schemaLocation="revisions/revision-number.xsd"/>
+    <xs:include schemaLocation="resources.xsd"/>
+    <xs:include schemaLocation="resources/resource.xsd"/>
+    <xs:include schemaLocation="resources/resource-id.xsd"/>
+    <xs:include schemaLocation="resources/resource/state.xsd"/>
+    <xs:include schemaLocation="resources/resource/state/resource-category.xsd"/>
+    <xs:include schemaLocation="resources/resource/state/resource-path.xsd"/>
+    <xs:include schemaLocation="resources/resource/state/links.xsd"/>
+    <xs:include schemaLocation="resources/resource/state/links/link.xsd"/>
+    <xs:include schemaLocation="resources/resource/state/links/resource-link-role.xsd"/>
     <xs:include schemaLocation="types/date-time-timezone.xsd"/>
     <xs:include schemaLocation="types/non-blank-string.xsd"/>
     <xs:include schemaLocation="types/non-whitespace-string.xsd"/>
     <xs:include schemaLocation="types/strict-boolean.xsd"/>
+    <xs:include schemaLocation="types/sha256.xsd"/>
+    <xs:include schemaLocation="types/file-name.xsd"/>
+    <xs:include schemaLocation="types/media-type.xsd"/>
 
 </xs:schema>

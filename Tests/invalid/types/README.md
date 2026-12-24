@@ -6,6 +6,16 @@
 - [date-time-timezone-missing.xml](date-time-timezone-missing.xml) — **Отклонить.** Дата создания ревизии не содержит часового пояса.
 - [date-time-timezone-updated-at-invalid-offset.xml](date-time-timezone-updated-at-invalid-offset.xml) — **Отклонить.** Смещение `+15:00` превышает допустимое значение.
 - [date-time-timezone-updated-at-missing-zone.xml](date-time-timezone-updated-at-missing-zone.xml) — **Отклонить.** Дата обновления не содержит часового пояса.
+- [file-name-backslash.xml](file-name-backslash.xml) — **Отклонить.** Ожидается непустое имя файла без пути и обозначений каталогов.
+- [file-name-blank.xml](file-name-blank.xml) — **Отклонить.** Ожидается непустое имя файла без пути и обозначений каталогов.
+- [file-name-directory.xml](file-name-directory.xml) — **Отклонить.** Ожидается непустое имя файла без пути и обозначений каталогов.
+- [file-name-empty.xml](file-name-empty.xml) — **Отклонить.** Ожидается непустое имя файла без пути и обозначений каталогов.
+- [file-name-parent.xml](file-name-parent.xml) — **Отклонить.** Ожидается непустое имя файла без пути и обозначений каталогов.
+- [media-type-empty.xml](media-type-empty.xml) — **Отклонить.** Ожидается MIME-тип вида `тип/подтип` без пробелов и параметров.
+- [media-type-missing-subtype.xml](media-type-missing-subtype.xml) — **Отклонить.** Ожидается MIME-тип вида `тип/подтип` без пробелов и параметров.
+- [media-type-parameters.xml](media-type-parameters.xml) — **Отклонить.** Ожидается MIME-тип вида `тип/подтип` без пробелов и параметров.
+- [media-type-slash.xml](media-type-slash.xml) — **Отклонить.** Ожидается MIME-тип вида `тип/подтип` без пробелов и параметров.
+- [media-type-space.xml](media-type-space.xml) — **Отклонить.** Ожидается MIME-тип вида `тип/подтип` без пробелов и параметров.
 - [non-blank-string-author-blank.xml](non-blank-string-author-blank.xml) — **Отклонить.** Поле `author` содержит только пробелы.
 - [non-blank-string-author-empty.xml](non-blank-string-author-empty.xml) — **Отклонить.** Поле `author` пустое.
 - [non-blank-string-comment-blank.xml](non-blank-string-comment-blank.xml) — **Отклонить.** Поле `comment` содержит только пробелы.
@@ -22,6 +32,11 @@
 - [non-blank-string-title-whitespace.xml](non-blank-string-title-whitespace.xml) — **Отклонить.** Поле `title` содержит только пробелы.
 - [non-whitespace-string-empty.xml](non-whitespace-string-empty.xml) — **Отклонить.** Версия программы пуста.
 - [non-whitespace-string-space.xml](non-whitespace-string-space.xml) — **Отклонить.** Версия программы содержит пробел.
+- [sha256-empty.xml](sha256-empty.xml) — **Отклонить.** Хеш должен содержать ровно 64 символа из диапазона `0–9, a–f`.
+- [sha256-invalid.xml](sha256-invalid.xml) — **Отклонить.** Хеш должен содержать ровно 64 символа из диапазона `0–9, a–f`.
+- [sha256-long.xml](sha256-long.xml) — **Отклонить.** Хеш должен содержать ровно 64 символа из диапазона `0–9, a–f`.
+- [sha256-short.xml](sha256-short.xml) — **Отклонить.** Хеш должен содержать ровно 64 символа из диапазона `0–9, a–f`.
+- [sha256-uppercase.xml](sha256-uppercase.xml) — **Отклонить.** Хеш должен содержать ровно 64 символа из диапазона `0–9, a–f`.
 - [strict-boolean-one.xml](strict-boolean-one.xml) — **Отклонить.** Вместо `true` указано `1`.
 - [strict-boolean-uppercase.xml](strict-boolean-uppercase.xml) — **Отклонить.** Запись `TRUE` нарушает требование нижнего регистра.
 - [strict-boolean-zero.xml](strict-boolean-zero.xml) — **Отклонить.** Вместо `false` указано `0`.
