@@ -4,6 +4,8 @@
 - [date-time-timezone-offset.xml](date-time-timezone-offset.xml) — **Принять.** Даты ревизии содержат смещение часового пояса.
 - [date-time-timezone-updated-at-fractional.xml](date-time-timezone-updated-at-fractional.xml) — **Принять.** Время обновления содержит доли секунды.
 - [file-name-unicode.xml](file-name-unicode.xml) — **Принять.** Исходное имя содержит кириллицу и пробел.
+- [formatted-text-default.xml](formatted-text-default.xml) — **Принять.** Пропущенный формат означает обычный текст.
+- [formatted-text-escaped.xml](formatted-text-escaped.xml) — **Принять.** Разметка передана экранированной строкой.
 - [media-type-suffix.xml](media-type-suffix.xml) — **Принять.** Допускается MIME-тип `image/svg+xml`.
 - [non-blank-string-description-multiline.xml](non-blank-string-description-multiline.xml) — **Принять.** Описание занимает несколько строк.
 - [non-blank-string-generator-unicode.xml](non-blank-string-generator-unicode.xml) — **Принять.** Название программы содержит символы Unicode.
@@ -16,5 +18,7 @@
 - [sha256.xml](sha256.xml) — **Принять.** Хеш из 64 строчных шестнадцатеричных символов.
 - [strict-boolean-both.xml](strict-boolean-both.xml) — **Принять.** В разных ревизиях указаны `true` и `false`.
 - [tags-unicode.xml](tags-unicode.xml) — **Принять.** Разрешены теги на разных языках.
+- [text-format-html.xml](text-format-html.xml) — **Принять.** HTML передан в CDATA.
+- [text-format-plain.xml](text-format-plain.xml) — **Принять.** Явно выбран обычный текст.
 - [timecode-long.xml](timecode-long.xml) — **Принять.** Часы могут занимать три цифры.
 - [README.md](README.md) — Описание содержимого этого каталога.

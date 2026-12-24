@@ -1,0 +1,29 @@
+# Ошибки — Ноды урока
+
+- [exercise-duplicate-source.xml](exercise-duplicate-source.xml) — **Отклонить.** Одна версия источника указана дважды.
+- [exercise-missing-state.xml](exercise-missing-state.xml) — **Отклонить.** У ноды нет состояния.
+- [exercise/](exercise/) — Состояние ноды «Упражнение».
+- [material-duplicate-source.xml](material-duplicate-source.xml) — **Отклонить.** Одна версия источника указана дважды.
+- [material-missing-state.xml](material-missing-state.xml) — **Отклонить.** У ноды нет состояния.
+- [material/](material/) — Состояние ноды «Учебный материал».
+- [node-fields-hidden.xml](node-fields-hidden.xml) — **Отклонить.** Видимость задана числом.
+- [node-fields-missing-order.xml](node-fields-missing-order.xml) — **Отклонить.** Отсутствует позиция.
+- [node-fields-missing-parent.xml](node-fields-missing-parent.xml) — **Отклонить.** Отсутствует родитель.
+- [node-fields-order.xml](node-fields-order.xml) — **Отклонить.** Позиция стоит перед родителем.
+- [node-fields-zero.xml](node-fields-zero.xml) — **Отклонить.** Позиция равна нулю.
+- [node-id-leading-zero.xml](node-id-leading-zero.xml) — **Отклонить.** Идентификатор `n0001` нарушает формат номера ноды.
+- [node-id-prefix.xml](node-id-prefix.xml) — **Отклонить.** Идентификатор `r001` нарушает формат номера ноды.
+- [node-id-short.xml](node-id-short.xml) — **Отклонить.** Идентификатор `n1` нарушает формат номера ноды.
+- [node-id-zero.xml](node-id-zero.xml) — **Отклонить.** Идентификатор `n000` нарушает формат номера ноды.
+- [node-missing-id.xml](node-missing-id.xml) — **Отклонить.** Пропущен идентификатор ноды.
+- [node-parent-invalid.xml](node-parent-invalid.xml) — **Отклонить.** Указан идентификатор ресурса вместо страницы или ноды.
+- [node-source-invalid-revision.xml](node-source-invalid-revision.xml) — **Отклонить.** В номере ревизии источника есть ведущий ноль.
+- [node-source-missing-ref.xml](node-source-missing-ref.xml) — **Отклонить.** У ссылки отсутствует атрибут `ref`.
+- [node-source-missing-revision.xml](node-source-missing-revision.xml) — **Отклонить.** У ссылки отсутствует атрибут `revision`.
+- [node-state-deleted-numeric.xml](node-state-deleted-numeric.xml) — **Отклонить.** Флаг удаления записан числом.
+- [node-state-missing-revision.xml](node-state-missing-revision.xml) — **Отклонить.** Не указана ревизия.
+- [node-state-order-attribute.xml](node-state-order-attribute.xml) — **Отклонить.** Атрибут позиции у состояния запрещён.
+- [text-duplicate-source.xml](text-duplicate-source.xml) — **Отклонить.** Одна версия источника указана дважды.
+- [text-missing-state.xml](text-missing-state.xml) — **Отклонить.** У ноды нет состояния.
+- [text/](text/) — Состояние ноды «Текст вне карточки».
+- [README.md](README.md) — Описание содержимого этого каталога.

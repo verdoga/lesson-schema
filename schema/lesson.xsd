@@ -18,6 +18,7 @@
                 <xs:element name="sources" type="SourcesType" minOccurs="0"/>
                 <xs:element name="competencies" type="CompetenciesType" minOccurs="0"/>
                 <xs:element name="pages" type="PagesType" minOccurs="0"/>
+                <xs:element name="nodes" type="NodesType" minOccurs="0"/>
             </xs:sequence>
 
             <xs:attribute
@@ -110,6 +111,41 @@
         </xs:unique>
         <xs:keyref name="pageStateRevisionRef" refer="ll:revisionNumber">
             <xs:selector xpath="ll:pages/ll:page/ll:state"/>
+            <xs:field xpath="@revision"/>
+        </xs:keyref>
+
+        <xs:key name="nodeId">
+            <xs:selector xpath="ll:nodes/*"/>
+            <xs:field xpath="@id"/>
+        </xs:key>
+        <xs:key name="nodeContainer">
+            <xs:selector xpath="ll:pages/ll:page | ll:nodes/ll:exercise"/>
+            <xs:field xpath="@id"/>
+        </xs:key>
+        <xs:keyref name="exerciseParentRef" refer="ll:pageId">
+            <xs:selector xpath="ll:nodes/ll:exercise/ll:state/ll:parent"/>
+            <xs:field xpath="."/>
+        </xs:keyref>
+        <xs:keyref name="nodeParentRef" refer="ll:nodeContainer">
+            <xs:selector xpath="ll:nodes/ll:text/ll:state/ll:parent | ll:nodes/ll:material/ll:state/ll:parent"/>
+            <xs:field xpath="."/>
+        </xs:keyref>
+        <xs:unique name="nodeOrder">
+            <xs:selector xpath="ll:nodes/*/ll:state"/>
+            <xs:field xpath="@revision"/>
+            <xs:field xpath="ll:parent"/>
+            <xs:field xpath="ll:order"/>
+        </xs:unique>
+        <xs:keyref name="nodeStateRevisionRef" refer="ll:revisionNumber">
+            <xs:selector xpath="ll:nodes/*/ll:state"/>
+            <xs:field xpath="@revision"/>
+        </xs:keyref>
+        <xs:keyref name="nodeSourceRef" refer="ll:sourceId">
+            <xs:selector xpath="ll:nodes/*/ll:state/ll:source"/>
+            <xs:field xpath="@ref"/>
+        </xs:keyref>
+        <xs:keyref name="nodeSourceRevisionRef" refer="ll:revisionNumber">
+            <xs:selector xpath="ll:nodes/*/ll:state/ll:source"/>
             <xs:field xpath="@revision"/>
         </xs:keyref>
     </xs:element>

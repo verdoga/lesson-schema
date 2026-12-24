@@ -11,6 +11,9 @@
 - [file-name-directory.xml](file-name-directory.xml) — **Отклонить.** Ожидается непустое имя файла без пути и обозначений каталогов.
 - [file-name-empty.xml](file-name-empty.xml) — **Отклонить.** Ожидается непустое имя файла без пути и обозначений каталогов.
 - [file-name-parent.xml](file-name-parent.xml) — **Отклонить.** Ожидается непустое имя файла без пути и обозначений каталогов.
+- [formatted-text-blank.xml](formatted-text-blank.xml) — **Отклонить.** Содержимое состоит из пробелов.
+- [formatted-text-empty.xml](formatted-text-empty.xml) — **Отклонить.** Пустое содержимое.
+- [formatted-text-nested.xml](formatted-text-nested.xml) — **Отклонить.** Переданы дочерние XML-элементы вместо текста.
 - [media-type-empty.xml](media-type-empty.xml) — **Отклонить.** Ожидается MIME-тип вида `тип/подтип` без пробелов и параметров.
 - [media-type-missing-subtype.xml](media-type-missing-subtype.xml) — **Отклонить.** Ожидается MIME-тип вида `тип/подтип` без пробелов и параметров.
 - [media-type-parameters.xml](media-type-parameters.xml) — **Отклонить.** Ожидается MIME-тип вида `тип/подтип` без пробелов и параметров.
@@ -47,6 +50,9 @@
 - [tags-empty-value.xml](tags-empty-value.xml) — **Отклонить.** Пустой тег.
 - [tags-empty.xml](tags-empty.xml) — **Отклонить.** Нет ни одного тега.
 - [tags-nested.xml](tags-nested.xml) — **Отклонить.** Внутри тега есть вложенный элемент.
+- [text-format-case.xml](text-format-case.xml) — **Отклонить.** Разрешены только значения `plain` и `html`.
+- [text-format-empty.xml](text-format-empty.xml) — **Отклонить.** Разрешены только значения `plain` и `html`.
+- [text-format-unknown.xml](text-format-unknown.xml) — **Отклонить.** Разрешены только значения `plain` и `html`.
 - [timecode-fraction.xml](timecode-fraction.xml) — **Отклонить.** Для миллисекунд нужны три цифры.
 - [timecode-hours.xml](timecode-hours.xml) — **Отклонить.** Часы должны занимать не менее двух цифр.
 - [timecode-minutes.xml](timecode-minutes.xml) — **Отклонить.** Минуты превышают 59.
