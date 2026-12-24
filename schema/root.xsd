@@ -26,7 +26,6 @@
     <xs:include schemaLocation="settings/state/grading-type.xsd"/>
     <xs:include schemaLocation="settings/state/completion.xsd"/>
     <xs:include schemaLocation="settings/state/completion-mode.xsd"/>
-    <xs:include schemaLocation="settings/state/tags.xsd"/>
     <xs:include schemaLocation="resources.xsd"/>
     <xs:include schemaLocation="resources/resource.xsd"/>
     <xs:include schemaLocation="resources/resource-id.xsd"/>
@@ -36,6 +35,13 @@
     <xs:include schemaLocation="resources/resource/state/links.xsd"/>
     <xs:include schemaLocation="resources/resource/state/links/link.xsd"/>
     <xs:include schemaLocation="resources/resource/state/links/resource-link-role.xsd"/>
+    <xs:include schemaLocation="sources.xsd"/>
+    <xs:include schemaLocation="sources/source.xsd"/>
+    <xs:include schemaLocation="sources/source-id.xsd"/>
+    <xs:include schemaLocation="sources/source/state.xsd"/>
+    <xs:include schemaLocation="sources/source/state/resource.xsd"/>
+    <xs:include schemaLocation="sources/source/state/source-range.xsd"/>
+    <xs:include schemaLocation="sources/source/state/time.xsd"/>
     <xs:include schemaLocation="competencies.xsd"/>
     <xs:include schemaLocation="competencies/competency.xsd"/>
     <xs:include schemaLocation="competencies/competency/state.xsd"/>
@@ -49,6 +55,8 @@
     <xs:include schemaLocation="types/non-whitespace-string.xsd"/>
     <xs:include schemaLocation="types/order.xsd"/>
     <xs:include schemaLocation="types/strict-boolean.xsd"/>
+    <xs:include schemaLocation="types/tags.xsd"/>
+    <xs:include schemaLocation="types/timecode.xsd"/>
     <xs:include schemaLocation="types/sha256.xsd"/>
     <xs:include schemaLocation="types/file-name.xsd"/>
     <xs:include schemaLocation="types/media-type.xsd"/>

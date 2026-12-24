@@ -43,4 +43,14 @@
 - [strict-boolean-one.xml](strict-boolean-one.xml) — **Отклонить.** Вместо `true` указано `1`.
 - [strict-boolean-uppercase.xml](strict-boolean-uppercase.xml) — **Отклонить.** Запись `TRUE` нарушает требование нижнего регистра.
 - [strict-boolean-zero.xml](strict-boolean-zero.xml) — **Отклонить.** Вместо `false` указано `0`.
+- [tags-blank.xml](tags-blank.xml) — **Отклонить.** Значение состоит из пробелов.
+- [tags-empty-value.xml](tags-empty-value.xml) — **Отклонить.** Пустой тег.
+- [tags-empty.xml](tags-empty.xml) — **Отклонить.** Нет ни одного тега.
+- [tags-nested.xml](tags-nested.xml) — **Отклонить.** Внутри тега есть вложенный элемент.
+- [timecode-fraction.xml](timecode-fraction.xml) — **Отклонить.** Для миллисекунд нужны три цифры.
+- [timecode-hours.xml](timecode-hours.xml) — **Отклонить.** Часы должны занимать не менее двух цифр.
+- [timecode-minutes.xml](timecode-minutes.xml) — **Отклонить.** Минуты превышают 59.
+- [timecode-no-milliseconds.xml](timecode-no-milliseconds.xml) — **Отклонить.** Отсутствуют миллисекунды.
+- [timecode-seconds.xml](timecode-seconds.xml) — **Отклонить.** Секунды превышают 59.
+- [timecode-separator.xml](timecode-separator.xml) — **Отклонить.** Вместо точки стоит запятая.
 - [README.md](README.md) — Описание содержимого этого каталога.

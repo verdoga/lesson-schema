@@ -15,4 +15,6 @@
 - [order-positive.xml](order-positive.xml) — **Принять.** Позиция может быть любым положительным целым числом.
 - [sha256.xml](sha256.xml) — **Принять.** Хеш из 64 строчных шестнадцатеричных символов.
 - [strict-boolean-both.xml](strict-boolean-both.xml) — **Принять.** В разных ревизиях указаны `true` и `false`.
+- [tags-unicode.xml](tags-unicode.xml) — **Принять.** Разрешены теги на разных языках.
+- [timecode-long.xml](timecode-long.xml) — **Принять.** Часы могут занимать три цифры.
 - [README.md](README.md) — Описание содержимого этого каталога.

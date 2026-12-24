@@ -18,6 +18,8 @@
 - [lesson-duplicate-revisions.xml](lesson-duplicate-revisions.xml) — **Отклонить.** Секция `revisions` повторяется.
 - [lesson-duplicate-settings-revision.xml](lesson-duplicate-settings-revision.xml) — **Отклонить.** Два состояния ссылаются на одну ревизию.
 - [lesson-duplicate-settings.xml](lesson-duplicate-settings.xml) — **Отклонить.** Секция настроек повторяется.
+- [lesson-duplicate-source-id.xml](lesson-duplicate-source-id.xml) — **Отклонить.** Идентификатор источника повторяется.
+- [lesson-duplicate-sources.xml](lesson-duplicate-sources.xml) — **Отклонить.** Секция источников повторяется.
 - [lesson-duplicate-state-revision.xml](lesson-duplicate-state-revision.xml) — **Отклонить.** Для одной ревизии заданы два состояния метаданных.
 - [lesson-empty-version.xml](lesson-empty-version.xml) — **Отклонить.** Значение `version` пустое, требуется `2.0`.
 - [lesson-future-version.xml](lesson-future-version.xml) — **Отклонить.** Версия `2.1` не соответствует фиксированной версии `2.0`.
@@ -34,6 +36,9 @@
 - [lesson-unknown-resource-revision.xml](lesson-unknown-resource-revision.xml) — **Отклонить.** Состояние ссылается на отсутствующую ревизию.
 - [lesson-unknown-restored-from.xml](lesson-unknown-restored-from.xml) — **Отклонить.** `restored-from` ссылается на отсутствующую ревизию.
 - [lesson-unknown-settings-revision.xml](lesson-unknown-settings-revision.xml) — **Отклонить.** Ревизия 2 отсутствует в реестре.
+- [lesson-unknown-source-resource-revision.xml](lesson-unknown-source-resource-revision.xml) — **Отклонить.** Ревизия ресурса отсутствует в реестре ревизий.
+- [lesson-unknown-source-resource.xml](lesson-unknown-source-resource.xml) — **Отклонить.** Ресурс отсутствует в реестре.
+- [lesson-unknown-source-revision.xml](lesson-unknown-source-revision.xml) — **Отклонить.** Ревизия источника отсутствует в реестре.
 - [lesson-unknown-state-revision.xml](lesson-unknown-state-revision.xml) — **Отклонить.** Атрибут `revision` у `state` ссылается на отсутствующую ревизию.
 - [lesson-wrong-root.xml](lesson-wrong-root.xml) — **Отклонить.** Корневой элемент `course` не объявлен в схеме.
 - [lesson-wrong-version.xml](lesson-wrong-version.xml) — **Отклонить.** Устаревшая версия `1.0` не соответствует обязательной версии `2.0`.
@@ -61,5 +66,8 @@
 - [revisions/](revisions/) — Проверки полей и номеров ревизий.
 - [settings-empty.xml](settings-empty.xml) — **Отклонить.** Отсутствуют состояния настроек.
 - [settings/](settings/) — Состояния настроек активности.
+- [sources-duplicate-revision.xml](sources-duplicate-revision.xml) — **Отклонить.** У источника два состояния одной ревизии.
+- [sources-empty.xml](sources-empty.xml) — **Отклонить.** В реестре нет источников.
+- [sources/](sources/) — Проверки реестра источников упражнений.
 - [types/](types/) — Проверки общих типов данных.
 - [README.md](README.md) — Описание содержимого этого каталога.

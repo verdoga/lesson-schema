@@ -23,8 +23,4 @@
 - [grading-pass-fraction.xml](grading-pass-fraction.xml) — **Отклонить.** Проходной балл должен быть целым числом от нуля.
 - [grading-pass-negative.xml](grading-pass-negative.xml) — **Отклонить.** Проходной балл должен быть целым числом от нуля.
 - [grading-type-scale.xml](grading-type-scale.xml) — **Отклонить.** Оценивание по шкале не поддерживается.
-- [tags-blank.xml](tags-blank.xml) — **Отклонить.** Значение состоит из пробелов.
-- [tags-empty-value.xml](tags-empty-value.xml) — **Отклонить.** Пустой тег.
-- [tags-empty.xml](tags-empty.xml) — **Отклонить.** Нет ни одного тега.
-- [tags-nested.xml](tags-nested.xml) — **Отклонить.** Внутри тега есть вложенный элемент.
 - [README.md](README.md) — Описание содержимого этого каталога.

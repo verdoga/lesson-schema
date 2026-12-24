@@ -7,5 +7,4 @@
 - [grading-type-none.xml](grading-type-none.xml) — **Принять.** Оценивание отключено без указания баллов.
 - [grading-unordered.xml](grading-unordered.xml) — **Принять.** Проходной балл равен максимуму. Поля следуют в произвольном порядке.
 - [grading-zero-pass.xml](grading-zero-pass.xml) — **Принять.** Максимум равен 1, проходной балл равен 0.
-- [tags-unicode.xml](tags-unicode.xml) — **Принять.** Разрешены теги на разных языках.
 - [README.md](README.md) — Описание содержимого этого каталога.
