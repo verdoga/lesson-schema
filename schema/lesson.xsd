@@ -12,16 +12,7 @@
         <xs:complexType>
             <xs:sequence>
                 <xs:element name="meta" type="MetaType"/>
-                <xs:element name="revisions" type="RevisionsType">
-                    <xs:key name="revisionNumber">
-                        <xs:selector xpath="ll:revision"/>
-                        <xs:field xpath="@number"/>
-                    </xs:key>
-                    <xs:keyref name="restoredFrom" refer="ll:revisionNumber">
-                        <xs:selector xpath="ll:revision/ll:restored-from"/>
-                        <xs:field xpath="."/>
-                    </xs:keyref>
-                </xs:element>
+                <xs:element name="revisions" type="RevisionsType"/>
             </xs:sequence>
 
             <xs:attribute
@@ -30,6 +21,24 @@
                 use="required"
                 fixed="2.0"/>
         </xs:complexType>
+
+        <xs:key name="revisionNumber">
+            <xs:selector xpath="ll:revisions/ll:revision"/>
+            <xs:field xpath="@number"/>
+        </xs:key>
+        <xs:keyref name="restoredFrom" refer="ll:revisionNumber">
+            <xs:selector xpath="ll:revisions/ll:revision/ll:restored-from"/>
+            <xs:field xpath="."/>
+        </xs:keyref>
+
+        <xs:key name="metaStateRevision">
+            <xs:selector xpath="ll:meta/ll:state"/>
+            <xs:field xpath="@revision"/>
+        </xs:key>
+        <xs:keyref name="metaStateRevisionRef" refer="ll:revisionNumber">
+            <xs:selector xpath="ll:meta/ll:state"/>
+            <xs:field xpath="@revision"/>
+        </xs:keyref>
     </xs:element>
 
 </xs:schema>

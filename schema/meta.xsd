@@ -8,18 +8,11 @@
     attributeFormDefault="unqualified">
 
     <xs:complexType name="MetaType">
-        <xs:all>
+        <xs:sequence>
             <xs:element name="document-id" type="MetaDocumentIdType"/>
-            <xs:element name="title" type="MetaTitleType"/>
-            <xs:element name="subtitle" type="MetaSubtitleType" minOccurs="0"/>
-            <xs:element name="description" type="MetaDescriptionType" minOccurs="0"/>
-            <xs:element name="language" type="MetaLanguageType"/>
-            <xs:element name="created-at" type="MetaCreatedAtType"/>
-            <xs:element name="updated-at" type="MetaUpdatedAtType"/>
-            <xs:element name="generator" type="MetaGeneratorType"/>
-            <xs:element name="generator-version" type="MetaGeneratorVersionType"/>
-            <xs:element name="resource-dir" type="ResourceDirType" minOccurs="0"/>
-        </xs:all>
+            <xs:element name="created-at" type="DateTimeTimezoneType"/>
+            <xs:element name="state" type="MetaStateType" maxOccurs="unbounded"/>
+        </xs:sequence>
     </xs:complexType>
 
 </xs:schema>

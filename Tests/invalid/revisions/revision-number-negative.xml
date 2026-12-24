@@ -3,12 +3,11 @@
 <lesson xmlns="https://github.com/verdoga/lesson-schema" version="2.0">
     <meta>
         <document-id>A7F2</document-id>
-        <title>Present Simple</title>
-        <language>en</language>
         <created-at>2026-03-15T10:30:00Z</created-at>
-        <updated-at>2026-03-18T14:25:00Z</updated-at>
-        <generator>Language Lesson Editor</generator>
-        <generator-version>1.2.0</generator-version>
+        <state revision="1">
+            <title>Present Simple</title>
+            <language>en</language>
+        </state>
     </meta>
     <revisions>
         <revision number="-1" finalized="false">
