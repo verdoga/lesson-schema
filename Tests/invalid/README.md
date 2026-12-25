@@ -41,6 +41,7 @@
 - [lesson-fragment-unknown-revision.xml](lesson-fragment-unknown-revision.xml) — **Отклонить.** Нет указанной ревизии.
 - [lesson-free-text-page.xml](lesson-free-text-page.xml) — **Отклонить.** Страница не может быть родителем задания.
 - [lesson-future-version.xml](lesson-future-version.xml) — **Отклонить.** Версия `2.1` не соответствует фиксированной версии `2.0`.
+- [lesson-gap-fill-page.xml](lesson-gap-fill-page.xml) — **Отклонить.** Страница не может быть родителем задания.
 - [lesson-grouping-page.xml](lesson-grouping-page.xml) — **Отклонить.** Страница не может быть родителем задания.
 - [lesson-header-under-exercise.xml](lesson-header-under-exercise.xml) — **Отклонить.** Родителем заголовка указан упражнение.
 - [lesson-header-under-fragment.xml](lesson-header-under-fragment.xml) — **Отклонить.** Родителем заголовка указан фрагмент.

@@ -81,6 +81,10 @@
     <xs:include schemaLocation="nodes/question/state.xsd"/>
     <xs:include schemaLocation="nodes/question/state/settings.xsd"/>
     <xs:include schemaLocation="nodes/question/state/content.xsd"/>
+    <xs:include schemaLocation="nodes/gap-fill.xsd"/>
+    <xs:include schemaLocation="nodes/gap-fill/state.xsd"/>
+    <xs:include schemaLocation="nodes/gap-fill/state/content.xsd"/>
+    <xs:include schemaLocation="nodes/gap-fill/state/content/gap.xsd"/>
     <xs:include schemaLocation="nodes/free-text.xsd"/>
     <xs:include schemaLocation="nodes/free-text/state.xsd"/>
     <xs:include schemaLocation="nodes/free-text/state/settings.xsd"/>

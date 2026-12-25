@@ -7,6 +7,8 @@
 - [exercise/](exercise/) — Состояние ноды «Упражнение».
 - [free-text.xsd](free-text.xsd) — Свободный текст и история изменений.
 - [free-text/](free-text/) — Состояние свободного текста.
+- [gap-fill.xsd](gap-fill.xsd) — Задание на заполнение пропусков и история изменений.
+- [gap-fill/](gap-fill/) — Состояние задания на заполнение пропусков.
 - [grouping.xsd](grouping.xsd) — Группировка и история изменений.
 - [grouping/](grouping/) — Состояние задания на группировку.
 - [header.xsd](header.xsd) — Заголовок на странице.

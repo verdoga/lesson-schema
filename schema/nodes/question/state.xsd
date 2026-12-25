@@ -12,7 +12,7 @@
             <xs:extension base="NodeStateType">
                 <xs:sequence minOccurs="0">
                     <xs:group ref="NodeFields"/>
-                    <xs:element name="settings" type="QuestionSettingsType"/>
+                    <xs:element name="settings" type="TextInputSettingsType"/>
                     <xs:element name="content" type="QuestionContentType"/>
                 </xs:sequence>
             </xs:extension>

@@ -25,6 +25,7 @@
 - [multi-choice.md](multi-choice.md) — Проверка полного набора вариантов.
 - [single-choice.md](single-choice.md) — Проверка одиночного выбора и перемешивание вариантов.
 - [statement.md](statement.md) — Режимы ответа и проверка утверждений.
+- [gap-fill.md](gap-fill.md) — Сборка текста и проверка пропусков.
 - [question.md](question.md) — Проверка однострочного ответа и начальные настройки вопроса.
 - [nodes.md](nodes.md) — Иерархия нод, отображение примеров и вставка фрагментов.
 - [formatted-text.md](formatted-text.md) — Обработка обычного текста и HTML.

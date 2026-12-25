@@ -12,6 +12,9 @@
 - [free-text-duplicate-revision.xml](free-text-duplicate-revision.xml) — **Отклонить.** Два состояния в одной ревизии.
 - [free-text-missing-state.xml](free-text-missing-state.xml) — **Отклонить.** Отсутствуют состояния.
 - [free-text/](free-text/) — Состояние свободного текста.
+- [gap-fill-duplicate-revision.xml](gap-fill-duplicate-revision.xml) — **Отклонить.** Два состояния одной ревизии.
+- [gap-fill-missing-state.xml](gap-fill-missing-state.xml) — **Отклонить.** Нет состояния.
+- [gap-fill/](gap-fill/) — Состояние задания на заполнение пропусков.
 - [grouping-duplicate-revision.xml](grouping-duplicate-revision.xml) — **Отклонить.** Два состояния одной ревизии.
 - [grouping-missing-state.xml](grouping-missing-state.xml) — **Отклонить.** Нет состояния.
 - [grouping/](grouping/) — Состояние задания на группировку.

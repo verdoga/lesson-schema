@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns="https://github.com/verdoga/lesson-schema"
+    targetNamespace="https://github.com/verdoga/lesson-schema"
+    elementFormDefault="qualified"
+    attributeFormDefault="unqualified">
+
+    <xs:complexType name="GapFillContentType">
+        <xs:sequence>
+            <xs:element name="segment" type="FormattedTextType" minOccurs="0" maxOccurs="unbounded"/>
+            <xs:sequence maxOccurs="unbounded">
+                <xs:element name="gap" type="GapType"/>
+                <xs:element name="segment" type="FormattedTextType" minOccurs="0" maxOccurs="unbounded"/>
+            </xs:sequence>
+            <xs:element name="hint" type="FormattedTextType" minOccurs="0"/>
+        </xs:sequence>
+    </xs:complexType>
+
+</xs:schema>

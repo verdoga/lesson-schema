@@ -166,6 +166,7 @@
         </xs:keyref>
         <xs:keyref name="interactiveParentRef" refer="ll:interactiveParentId">
             <xs:selector xpath="ll:nodes/ll:question/ll:state/ll:parent
+                | ll:nodes/ll:gap-fill/ll:state/ll:parent
                 | ll:nodes/ll:free-text/ll:state/ll:parent
                 | ll:nodes/ll:statement/ll:state/ll:parent
                 | ll:nodes/ll:single-choice/ll:state/ll:parent

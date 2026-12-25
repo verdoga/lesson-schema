@@ -9,6 +9,8 @@
 - [exercise/](exercise/) — Состояние ноды «Упражнение».
 - [free-text-history.xml](free-text-history.xml) — **Принять.** Удаление во второй ревизии.
 - [free-text/](free-text/) — Состояние свободного текста.
+- [gap-fill-history.xml](gap-fill-history.xml) — **Принять.** Удаление во второй ревизии.
+- [gap-fill/](gap-fill/) — Состояние задания на заполнение пропусков.
 - [grouping-history.xml](grouping-history.xml) — **Принять.** Удаление во второй ревизии.
 - [grouping/](grouping/) — Состояние задания на группировку.
 - [header-history.xml](header-history.xml) — **Принять.** Удаление и восстановление заголовка.
