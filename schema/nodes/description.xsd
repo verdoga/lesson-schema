@@ -12,7 +12,7 @@
         <xs:complexContent>
             <xs:extension base="NodeType">
                 <xs:sequence>
-                    <xs:element name="state" type="MaterialStateType" maxOccurs="unbounded">
+                    <xs:element name="state" type="TitledContentStateType" maxOccurs="unbounded">
                         <xs:unique name="descriptionSourceVersion">
                             <xs:selector xpath="ll:source"/>
                             <xs:field xpath="@ref"/>

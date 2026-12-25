@@ -53,6 +53,7 @@
 - [lesson-instruction-under-media.xml](lesson-instruction-under-media.xml) — **Отклонить.** Медиа может быть родителем только описания или расшифровки.
 - [lesson-instruction-under-note.xml](lesson-instruction-under-note.xml) — **Отклонить.** Заметка не может быть родителем.
 - [lesson-matching-page.xml](lesson-matching-page.xml) — **Отклонить.** Страница не может быть родителем задания.
+- [lesson-material-audio-unknown.xml](lesson-material-audio-unknown.xml) — **Отклонить.** Указанный в озвучке ресурс отсутствует в реестре.
 - [lesson-material-under-material.xml](lesson-material-under-material.xml) — **Отклонить.** Родитель `material` недопустим для `material`.
 - [lesson-material-under-media.xml](lesson-material-under-media.xml) — **Отклонить.** Медиа может быть родителем только описания или расшифровки.
 - [lesson-material-under-text.xml](lesson-material-under-text.xml) — **Отклонить.** Родитель `text` недопустим для `material`.

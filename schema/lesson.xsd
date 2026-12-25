@@ -210,6 +210,7 @@
         </xs:keyref>
         <xs:keyref name="mediaResourceRef" refer="ll:resourceId">
             <xs:selector xpath="ll:nodes/ll:media/ll:state/ll:content/ll:resource
+                | ll:nodes/ll:material/ll:state/ll:audio
                 | ll:nodes/ll:speaking/ll:state/ll:content/ll:dialogue/ll:item/ll:resource"/>
             <xs:field xpath="@ref"/>
         </xs:keyref>

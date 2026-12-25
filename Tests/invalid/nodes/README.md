@@ -100,6 +100,9 @@
 - [text-duplicate-source.xml](text-duplicate-source.xml) — **Отклонить.** Одна версия источника указана дважды.
 - [text-missing-state.xml](text-missing-state.xml) — **Отклонить.** У ноды нет состояния.
 - [text/](text/) — Состояние ноды «Текст вне карточки».
+- [titled-content-state-description-audio.xml](titled-content-state-description-audio.xml) — **Отклонить.** Нода `description` не допускает озвучку.
+- [titled-content-state-note-audio.xml](titled-content-state-note-audio.xml) — **Отклонить.** Нода `note` не допускает озвучку.
+- [titled-content-state-script-audio.xml](titled-content-state-script-audio.xml) — **Отклонить.** Нода `script` не допускает озвучку.
 - [variant-duplicate-revision.xml](variant-duplicate-revision.xml) — **Отклонить.** Два состояния ветви в одной ревизии.
 - [variant-duplicate-source.xml](variant-duplicate-source.xml) — **Отклонить.** Дважды указана одна версия источника для ветви.
 - [variant-missing-state.xml](variant-missing-state.xml) — **Отклонить.** Нет состояния ветви.

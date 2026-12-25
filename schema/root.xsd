@@ -65,6 +65,8 @@
     <xs:include schemaLocation="nodes/text-comparison-settings.xsd"/>
     <xs:include schemaLocation="nodes/text.xsd"/>
     <xs:include schemaLocation="nodes/text/state.xsd"/>
+    <xs:include schemaLocation="nodes/titled-content-fields.xsd"/>
+    <xs:include schemaLocation="nodes/titled-content-state.xsd"/>
     <xs:include schemaLocation="nodes/material.xsd"/>
     <xs:include schemaLocation="nodes/material/state.xsd"/>
     <xs:include schemaLocation="nodes/variants.xsd"/>

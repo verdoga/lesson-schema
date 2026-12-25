@@ -47,6 +47,8 @@
 - [text-comparison-settings.xsd](text-comparison-settings.xsd) — Настройки сравнения текстовых ответов.
 - [text.xsd](text.xsd) — Текстовая нода.
 - [text/](text/) — Состояние ноды «Текст вне карточки».
+- [titled-content-fields.xsd](titled-content-fields.xsd) — Общие поля заголовка и текста.
+- [titled-content-state.xsd](titled-content-state.xsd) — Состояние описания, заметки и расшифровки.
 - [variant.xsd](variant.xsd) — Вариант учебного материала и история изменений.
 - [variant/](variant/) — Состояние отдельного варианта.
 - [variants.xsd](variants.xsd) — Группа вариантов и история изменений.

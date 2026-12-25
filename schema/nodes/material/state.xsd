@@ -12,8 +12,8 @@
             <xs:extension base="NodeStateType">
                 <xs:sequence minOccurs="0">
                     <xs:group ref="NodeFields"/>
-                    <xs:element name="title" type="NonBlankStringType" minOccurs="0"/>
-                    <xs:element name="content" type="FormattedTextType"/>
+                    <xs:group ref="TitledContentFields"/>
+                    <xs:element name="audio" type="MediaResourceType" minOccurs="0"/>
                 </xs:sequence>
             </xs:extension>
         </xs:complexContent>
