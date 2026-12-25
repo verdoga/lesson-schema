@@ -52,6 +52,12 @@
                     <xs:field xpath="@revision"/>
                 </xs:key>
             </xs:element>
+            <xs:element name="single-choice" type="SingleChoiceNodeType">
+                <xs:key name="singleChoiceStateRevision">
+                    <xs:selector xpath="ll:state"/>
+                    <xs:field xpath="@revision"/>
+                </xs:key>
+            </xs:element>
             <xs:element name="description" type="DescriptionNodeType">
                 <xs:key name="descriptionStateRevision">
                     <xs:selector xpath="ll:state"/>

@@ -70,6 +70,7 @@
 - [lesson-question-parent-p001.xml](lesson-question-parent-p001.xml) — **Отклонить.** Ссылка родителя на страницу.
 - [lesson-script-under-note.xml](lesson-script-under-note.xml) — **Отклонить.** Заметка не может быть родителем.
 - [lesson-settings-after-resources.xml](lesson-settings-after-resources.xml) — **Отклонить.** Настройки расположены после ресурсов и компетенций.
+- [lesson-single-choice-page.xml](lesson-single-choice-page.xml) — **Отклонить.** Страница не может быть родителем задания.
 - [lesson-statement-page.xml](lesson-statement-page.xml) — **Отклонить.** Страница не может быть родителем задания.
 - [lesson-step-fragment.xml](lesson-step-fragment.xml) — **Отклонить.** Родитель шага — фрагмент.
 - [lesson-step-nested.xml](lesson-step-nested.xml) — **Отклонить.** Один шаг вложен в другой.

@@ -23,6 +23,8 @@
 - [lesson-question-step.xml](lesson-question-step.xml) — **Принять.** Вопрос внутри шага.
 - [lesson-script-under-exercise.xml](lesson-script-under-exercise.xml) — **Принять.** Расшифровка внутри упражнения.
 - [lesson-settings.xml](lesson-settings.xml) — **Принять.** Настройки следуют за ревизиями перед ресурсами и компетенциями.
+- [lesson-single-choice-exercise.xml](lesson-single-choice-exercise.xml) — **Принять.** Вопрос в упражнении без шагов.
+- [lesson-single-choice-step.xml](lesson-single-choice-step.xml) — **Принять.** Вопрос внутри шага.
 - [lesson-sources.xml](lesson-sources.xml) — **Принять.** Источники следуют за ресурсами перед компетенциями.
 - [lesson-statement-exercise.xml](lesson-statement-exercise.xml) — **Принять.** Задание внутри упражнения без шагов.
 - [lesson-statement-step.xml](lesson-statement-step.xml) — **Принять.** Задание внутри шага.

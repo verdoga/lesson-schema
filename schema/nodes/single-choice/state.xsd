@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns="https://github.com/verdoga/lesson-schema"
+    xmlns:ll="https://github.com/verdoga/lesson-schema"
+    targetNamespace="https://github.com/verdoga/lesson-schema"
+    elementFormDefault="qualified"
+    attributeFormDefault="unqualified">
+
+    <xs:complexType name="SingleChoiceStateType">
+        <xs:complexContent>
+            <xs:extension base="NodeStateType">
+                <xs:sequence minOccurs="0">
+                    <xs:group ref="NodeFields"/>
+                    <xs:element name="settings" type="ChoiceSettingsType"/>
+                    <xs:element name="content" type="SingleChoiceContentType">
+                        <xs:unique name="singleChoiceCorrect">
+                            <xs:selector xpath="ll:item"/>
+                            <xs:field xpath="@correct"/>
+                        </xs:unique>
+                    </xs:element>
+                </xs:sequence>
+            </xs:extension>
+        </xs:complexContent>
+    </xs:complexType>
+
+</xs:schema>

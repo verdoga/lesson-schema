@@ -26,6 +26,8 @@
 - [question.xsd](question.xsd) — Вопрос и его история.
 - [question/](question/) — Состояние вопроса.
 - [script.xsd](script.xsd) — Расшифровка.
+- [single-choice.xsd](single-choice.xsd) — Задание с одиночным выбором и его история.
+- [single-choice/](single-choice/) — Состояние задания с одиночным выбором.
 - [statement.xsd](statement.xsd) — Список утверждений и история изменений.
 - [statement/](statement/) — Состояние списка утверждений.
 - [step.xsd](step.xsd) — Шаг упражнения.
