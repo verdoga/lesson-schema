@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns="https://github.com/verdoga/lesson-schema"
+    targetNamespace="https://github.com/verdoga/lesson-schema"
+    elementFormDefault="qualified"
+    attributeFormDefault="unqualified">
+
+    <xs:simpleType name="SingleLineStringType">
+        <xs:restriction base="NonBlankStringType">
+            <xs:pattern value="[^\r\n&#x85;&#x2028;&#x2029;]+"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+</xs:schema>

@@ -61,6 +61,8 @@
     <xs:include schemaLocation="nodes/node-parent.xsd"/>
     <xs:include schemaLocation="nodes/node-source.xsd"/>
     <xs:include schemaLocation="nodes/node-fields.xsd"/>
+    <xs:include schemaLocation="nodes/interactive-settings.xsd"/>
+    <xs:include schemaLocation="nodes/text-comparison-settings.xsd"/>
     <xs:include schemaLocation="nodes/text.xsd"/>
     <xs:include schemaLocation="nodes/text/state.xsd"/>
     <xs:include schemaLocation="nodes/material.xsd"/>
@@ -75,6 +77,10 @@
     <xs:include schemaLocation="nodes/step.xsd"/>
     <xs:include schemaLocation="nodes/step/state.xsd"/>
     <xs:include schemaLocation="nodes/step/state/settings.xsd"/>
+    <xs:include schemaLocation="nodes/question.xsd"/>
+    <xs:include schemaLocation="nodes/question/state.xsd"/>
+    <xs:include schemaLocation="nodes/question/state/settings.xsd"/>
+    <xs:include schemaLocation="nodes/question/state/content.xsd"/>
     <xs:include schemaLocation="nodes/description.xsd"/>
     <xs:include schemaLocation="nodes/note.xsd"/>
     <xs:include schemaLocation="nodes/media.xsd"/>
@@ -99,6 +105,7 @@
     <xs:include schemaLocation="types/text-format.xsd"/>
     <xs:include schemaLocation="types/formatted-text.xsd"/>
     <xs:include schemaLocation="types/non-blank-string.xsd"/>
+    <xs:include schemaLocation="types/single-line-string.xsd"/>
     <xs:include schemaLocation="types/non-whitespace-string.xsd"/>
     <xs:include schemaLocation="types/order.xsd"/>
     <xs:include schemaLocation="types/percent.xsd"/>

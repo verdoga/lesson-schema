@@ -18,6 +18,7 @@
 - [percent-maximum.xml](percent-maximum.xml) — **Принять.** Верхняя граница.
 - [percent-zero.xml](percent-zero.xml) — **Принять.** Нижняя граница.
 - [sha256.xml](sha256.xml) — **Принять.** Хеш из 64 строчных шестнадцатеричных символов.
+- [single-line-string.xml](single-line-string.xml) — **Принять.** Пробел внутри ответа допустим.
 - [strict-boolean-both.xml](strict-boolean-both.xml) — **Принять.** В разных ревизиях указаны `true` и `false`.
 - [tags-unicode.xml](tags-unicode.xml) — **Принять.** Разрешены теги на разных языках.
 - [text-format-html.xml](text-format-html.xml) — **Принять.** HTML передан в CDATA.

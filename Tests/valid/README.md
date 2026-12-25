@@ -17,6 +17,8 @@
 - [lesson-nodes.xml](lesson-nodes.xml) — **Принять.** После страниц перечислены текст, материал и упражнение. Позиции на странице и в упражнении независимы.
 - [lesson-note-under-exercise.xml](lesson-note-under-exercise.xml) — **Принять.** Заметка внутри упражнения.
 - [lesson-pages.xml](lesson-pages.xml) — **Принять.** Страницы следуют за компетенциями.
+- [lesson-question-exercise.xml](lesson-question-exercise.xml) — **Принять.** Вопрос внутри упражнения без шагов.
+- [lesson-question-step.xml](lesson-question-step.xml) — **Принять.** Вопрос внутри шага.
 - [lesson-script-under-exercise.xml](lesson-script-under-exercise.xml) — **Принять.** Расшифровка внутри упражнения.
 - [lesson-settings.xml](lesson-settings.xml) — **Принять.** Настройки следуют за ревизиями перед ресурсами и компетенциями.
 - [lesson-sources.xml](lesson-sources.xml) — **Принять.** Источники следуют за ресурсами перед компетенциями.

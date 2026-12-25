@@ -22,6 +22,12 @@
 - [instruction-missing-content.xml](instruction-missing-content.xml) — **Отклонить.** В состоянии с родителем и позицией отсутствует содержимое.
 - [instruction-missing-state.xml](instruction-missing-state.xml) — **Отклонить.** Отсутствует обязательное состояние.
 - [instruction-title.xml](instruction-title.xml) — **Отклонить.** У инструкции запрещён заголовок.
+- [interactive-settings-invalid-autocheckable.xml](interactive-settings-invalid-autocheckable.xml) — **Отклонить.** Недопустимое значение autocheckable.
+- [interactive-settings-invalid-points.xml](interactive-settings-invalid-points.xml) — **Отклонить.** Недопустимое значение points.
+- [interactive-settings-missing-autocheckable.xml](interactive-settings-missing-autocheckable.xml) — **Отклонить.** Пропущен параметр autocheckable.
+- [interactive-settings-missing-points.xml](interactive-settings-missing-points.xml) — **Отклонить.** Пропущен параметр points.
+- [interactive-settings-points-fraction.xml](interactive-settings-points-fraction.xml) — **Отклонить.** Недопустимая стоимость ответа 1.5.
+- [interactive-settings-points-negative.xml](interactive-settings-points-negative.xml) — **Отклонить.** Недопустимая стоимость ответа -1.
 - [material-duplicate-source.xml](material-duplicate-source.xml) — **Отклонить.** Одна версия источника указана дважды.
 - [material-missing-state.xml](material-missing-state.xml) — **Отклонить.** У ноды нет состояния.
 - [material/](material/) — Состояние ноды «Учебный материал».
@@ -49,12 +55,21 @@
 - [note-empty-title.xml](note-empty-title.xml) — **Отклонить.** Пустой заголовок запрещён.
 - [note-missing-content.xml](note-missing-content.xml) — **Отклонить.** В состоянии с родителем и позицией отсутствует содержимое.
 - [note-missing-state.xml](note-missing-state.xml) — **Отклонить.** Отсутствует обязательное состояние.
+- [question-duplicate-revision.xml](question-duplicate-revision.xml) — **Отклонить.** Два состояния в одной ревизии.
+- [question-missing-state.xml](question-missing-state.xml) — **Отклонить.** Нет состояния.
+- [question/](question/) — Состояние вопроса.
 - [script-duplicate-source.xml](script-duplicate-source.xml) — **Отклонить.** Пара идентификатора и ревизии источника повторяется.
 - [script-empty-title.xml](script-empty-title.xml) — **Отклонить.** Пустой заголовок запрещён.
 - [script-missing-content.xml](script-missing-content.xml) — **Отклонить.** В состоянии с родителем и позицией отсутствует содержимое.
 - [script-missing-state.xml](script-missing-state.xml) — **Отклонить.** Отсутствует обязательное состояние.
 - [step-missing-state.xml](step-missing-state.xml) — **Отклонить.** Шаг без состояния.
 - [step/](step/) — Состояние шага.
+- [text-comparison-settings-invalid-case-sensitive.xml](text-comparison-settings-invalid-case-sensitive.xml) — **Отклонить.** Недопустимое значение case-sensitive.
+- [text-comparison-settings-invalid-ignore-extra-spaces.xml](text-comparison-settings-invalid-ignore-extra-spaces.xml) — **Отклонить.** Недопустимое значение ignore-extra-spaces.
+- [text-comparison-settings-invalid-ignore-punctuation.xml](text-comparison-settings-invalid-ignore-punctuation.xml) — **Отклонить.** Недопустимое значение ignore-punctuation.
+- [text-comparison-settings-missing-case-sensitive.xml](text-comparison-settings-missing-case-sensitive.xml) — **Отклонить.** Пропущен параметр case-sensitive.
+- [text-comparison-settings-missing-ignore-extra-spaces.xml](text-comparison-settings-missing-ignore-extra-spaces.xml) — **Отклонить.** Пропущен параметр ignore-extra-spaces.
+- [text-comparison-settings-missing-ignore-punctuation.xml](text-comparison-settings-missing-ignore-punctuation.xml) — **Отклонить.** Пропущен параметр ignore-punctuation.
 - [text-duplicate-source.xml](text-duplicate-source.xml) — **Отклонить.** Одна версия источника указана дважды.
 - [text-missing-state.xml](text-missing-state.xml) — **Отклонить.** У ноды нет состояния.
 - [text/](text/) — Состояние ноды «Текст вне карточки».

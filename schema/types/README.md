@@ -9,6 +9,7 @@
 - [order.xsd](order.xsd) — Позиция объекта.
 - [percent.xsd](percent.xsd) — Целый процент.
 - [sha256.xsd](sha256.xsd) — Хеш SHA-256.
+- [single-line-string.xsd](single-line-string.xsd) — Непустой однострочный текст.
 - [strict-boolean.xsd](strict-boolean.xsd) — Логическое значение.
 - [tags.xsd](tags.xsd) — Список тегов.
 - [text-format.xsd](text-format.xsd) — Формат текста.

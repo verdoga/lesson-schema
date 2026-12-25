@@ -9,6 +9,7 @@
 - [include.xsd](include.xsd) — Вставка фрагмента.
 - [include/](include/) — Состояние вставки.
 - [instruction.xsd](instruction.xsd) — Инструкция.
+- [interactive-settings.xsd](interactive-settings.xsd) — Автопроверка и стоимость ответа.
 - [material.xsd](material.xsd) — Учебный материал.
 - [material/](material/) — Состояние ноды «Учебный материал».
 - [media.xsd](media.xsd) — Медиаматериал.
@@ -20,9 +21,12 @@
 - [node-state.xsd](node-state.xsd) — Общие атрибуты состояния ноды.
 - [node.xsd](node.xsd) — Базовый тип ноды.
 - [note.xsd](note.xsd) — Заметка.
+- [question.xsd](question.xsd) — Вопрос и его история.
+- [question/](question/) — Состояние вопроса.
 - [script.xsd](script.xsd) — Расшифровка.
 - [step.xsd](step.xsd) — Шаг упражнения.
 - [step/](step/) — Состояние шага.
+- [text-comparison-settings.xsd](text-comparison-settings.xsd) — Настройки сравнения текстовых ответов.
 - [text.xsd](text.xsd) — Текстовая нода.
 - [text/](text/) — Состояние ноды «Текст вне карточки».
 - [wordlist.xsd](wordlist.xsd) — Список слов и выражений.

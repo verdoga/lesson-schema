@@ -46,6 +46,13 @@
 - [sha256-long.xml](sha256-long.xml) — **Отклонить.** Хеш должен содержать ровно 64 символа из диапазона `0–9, a–f`.
 - [sha256-short.xml](sha256-short.xml) — **Отклонить.** Хеш должен содержать ровно 64 символа из диапазона `0–9, a–f`.
 - [sha256-uppercase.xml](sha256-uppercase.xml) — **Отклонить.** Хеш должен содержать ровно 64 символа из диапазона `0–9, a–f`.
+- [single-line-string-blank.xml](single-line-string-blank.xml) — **Отклонить.** Пустой или пробельный ответ.
+- [single-line-string-cr.xml](single-line-string-cr.xml) — **Отклонить.** Перенос строки внутри ответа.
+- [single-line-string-empty.xml](single-line-string-empty.xml) — **Отклонить.** Пустой или пробельный ответ.
+- [single-line-string-lf.xml](single-line-string-lf.xml) — **Отклонить.** Перенос строки внутри ответа.
+- [single-line-string-line.xml](single-line-string-line.xml) — **Отклонить.** Перенос строки внутри ответа.
+- [single-line-string-nel.xml](single-line-string-nel.xml) — **Отклонить.** Перенос строки внутри ответа.
+- [single-line-string-paragraph.xml](single-line-string-paragraph.xml) — **Отклонить.** Перенос строки внутри ответа.
 - [strict-boolean-one.xml](strict-boolean-one.xml) — **Отклонить.** Вместо `true` указано `1`.
 - [strict-boolean-uppercase.xml](strict-boolean-uppercase.xml) — **Отклонить.** Запись `TRUE` нарушает требование нижнего регистра.
 - [strict-boolean-zero.xml](strict-boolean-zero.xml) — **Отклонить.** Вместо `false` указано `0`.

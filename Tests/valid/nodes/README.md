@@ -14,6 +14,7 @@
 - [include/](include/) — Состояние вставки.
 - [instruction-history.xml](instruction-history.xml) — **Принять.** После удаления нода восстановлена в третьей ревизии.
 - [instruction-page.xml](instruction-page.xml) — **Принять.** Инструкция на странице без заголовка.
+- [interactive-settings-disabled.xml](interactive-settings-disabled.xml) — **Принять.** Эталоны сохранены при отключённой проверке.
 - [material-history.xml](material-history.xml) — **Принять.** После удаления нода восстановлена на другой позиции.
 - [material/](material/) — Состояние ноды «Учебный материал».
 - [media-history.xml](media-history.xml) — **Принять.** После удаления нода восстановлена в третьей ревизии.
@@ -27,11 +28,14 @@
 - [note-history.xml](note-history.xml) — **Принять.** После удаления нода восстановлена в третьей ревизии.
 - [note-page.xml](note-page.xml) — **Принять.** Заметка на странице без заголовка.
 - [note-title.xml](note-title.xml) — **Принять.** Указаны непустой заголовок и HTML.
+- [question-history.xml](question-history.xml) — **Принять.** Удаление вопроса во второй ревизии.
+- [question/](question/) — Состояние вопроса.
 - [script-history.xml](script-history.xml) — **Принять.** После удаления нода восстановлена в третьей ревизии.
 - [script-page.xml](script-page.xml) — **Принять.** Расшифровка на странице без заголовка.
 - [script-title.xml](script-title.xml) — **Принять.** Указаны непустой заголовок и HTML.
 - [step-history.xml](step-history.xml) — **Принять.** Шаг с заголовком и последующей записью об удалении.
 - [step/](step/) — Состояние шага.
+- [text-comparison-settings-disabled.xml](text-comparison-settings-disabled.xml) — **Принять.** Все параметры сравнения отключены.
 - [text-history.xml](text-history.xml) — **Принять.** После удаления нода восстановлена на другой позиции.
 - [text/](text/) — Состояние ноды «Текст вне карточки».
 - [wordlist-history.xml](wordlist-history.xml) — **Принять.** Удаление и восстановление списка.

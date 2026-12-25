@@ -136,6 +136,10 @@
             <xs:selector xpath="ll:nodes/ll:exercise"/>
             <xs:field xpath="@id"/>
         </xs:key>
+        <xs:key name="interactiveParentId">
+            <xs:selector xpath="ll:nodes/ll:exercise | ll:nodes/ll:step"/>
+            <xs:field xpath="@id"/>
+        </xs:key>
         <xs:key name="nodeContainer">
             <xs:selector xpath="ll:pages/ll:page | ll:nodes/ll:exercise | ll:nodes/ll:step"/>
             <xs:field xpath="@id"/>
@@ -158,6 +162,10 @@
         </xs:keyref>
         <xs:keyref name="stepParentRef" refer="ll:exerciseId">
             <xs:selector xpath="ll:nodes/ll:step/ll:state/ll:parent"/>
+            <xs:field xpath="."/>
+        </xs:keyref>
+        <xs:keyref name="interactiveParentRef" refer="ll:interactiveParentId">
+            <xs:selector xpath="ll:nodes/ll:question/ll:state/ll:parent"/>
             <xs:field xpath="."/>
         </xs:keyref>
         <xs:keyref name="includeParentRef" refer="ll:nodeContainer">

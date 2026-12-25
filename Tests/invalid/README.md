@@ -64,6 +64,9 @@
 - [lesson-nodes-before-pages.xml](lesson-nodes-before-pages.xml) — **Отклонить.** Реестр нод расположен перед страницами.
 - [lesson-note-under-media.xml](lesson-note-under-media.xml) — **Отклонить.** Медиа может быть родителем только описания или расшифровки.
 - [lesson-note-under-note.xml](lesson-note-under-note.xml) — **Отклонить.** Заметка не может быть родителем.
+- [lesson-question-parent-n003.xml](lesson-question-parent-n003.xml) — **Отклонить.** Ссылка родителя на сам вопрос.
+- [lesson-question-parent-n099.xml](lesson-question-parent-n099.xml) — **Отклонить.** Ссылка родителя на отсутствующую ноду.
+- [lesson-question-parent-p001.xml](lesson-question-parent-p001.xml) — **Отклонить.** Ссылка родителя на страницу.
 - [lesson-script-under-note.xml](lesson-script-under-note.xml) — **Отклонить.** Заметка не может быть родителем.
 - [lesson-settings-after-resources.xml](lesson-settings-after-resources.xml) — **Отклонить.** Настройки расположены после ресурсов и компетенций.
 - [lesson-step-fragment.xml](lesson-step-fragment.xml) — **Отклонить.** Родитель шага — фрагмент.
