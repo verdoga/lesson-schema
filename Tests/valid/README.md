@@ -15,6 +15,8 @@
 - [lesson-media-exercise.xml](lesson-media-exercise.xml) — **Принять.** В упражнении есть инструкция, медиа и заметка. Описание и расшифровка ссылаются на медиа. Ревизия закреплена только у источника.
 - [lesson-media-forward.xml](lesson-media-forward.xml) — **Принять.** Родитель указан в реестре после расшифровки и описания.
 - [lesson-media-under-exercise.xml](lesson-media-under-exercise.xml) — **Принять.** Медиа внутри упражнения.
+- [lesson-multi-choice-exercise.xml](lesson-multi-choice-exercise.xml) — **Принять.** Вопрос в упражнении без шагов.
+- [lesson-multi-choice-step.xml](lesson-multi-choice-step.xml) — **Принять.** Вопрос внутри шага.
 - [lesson-node-forward-parent.xml](lesson-node-forward-parent.xml) — **Принять.** Нода может ссылаться на упражнение ниже в реестре.
 - [lesson-nodes.xml](lesson-nodes.xml) — **Принять.** После страниц перечислены текст, материал и упражнение. Позиции на странице и в упражнении независимы.
 - [lesson-note-under-exercise.xml](lesson-note-under-exercise.xml) — **Принять.** Заметка внутри упражнения.

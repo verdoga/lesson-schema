@@ -22,6 +22,8 @@
 - [media-history.xml](media-history.xml) — **Принять.** После удаления нода восстановлена в третьей ревизии.
 - [media-page.xml](media-page.xml) — **Принять.** Медиа на странице без заголовка.
 - [media/](media/) — Состояние медиа.
+- [multi-choice-history.xml](multi-choice-history.xml) — **Принять.** Удаление во второй ревизии.
+- [multi-choice/](multi-choice/) — Состояние задания с множественным выбором.
 - [node-fields-hidden.xml](node-fields-hidden.xml) — **Принять.** У скрытой ноды заданы родитель и позиция.
 - [node-id-large.xml](node-id-large.xml) — **Принять.** Номер ноды может превышать 999.
 - [node-parent-fragment.xml](node-parent-fragment.xml) — **Принять.** Фрагмент в качестве родителя примера.

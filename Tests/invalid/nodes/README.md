@@ -37,6 +37,9 @@
 - [media-duplicate-source.xml](media-duplicate-source.xml) — **Отклонить.** Пара идентификатора и ревизии источника повторяется.
 - [media-missing-state.xml](media-missing-state.xml) — **Отклонить.** Отсутствует обязательное состояние.
 - [media/](media/) — Состояние медиа.
+- [multi-choice-duplicate-revision.xml](multi-choice-duplicate-revision.xml) — **Отклонить.** Два состояния одной ревизии.
+- [multi-choice-missing-state.xml](multi-choice-missing-state.xml) — **Отклонить.** Нет состояния.
+- [multi-choice/](multi-choice/) — Состояние задания с множественным выбором.
 - [node-fields-hidden.xml](node-fields-hidden.xml) — **Отклонить.** Видимость задана числом.
 - [node-fields-missing-order.xml](node-fields-missing-order.xml) — **Отклонить.** Отсутствует позиция.
 - [node-fields-missing-parent.xml](node-fields-missing-parent.xml) — **Отклонить.** Отсутствует родитель.

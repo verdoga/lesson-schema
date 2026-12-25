@@ -16,6 +16,8 @@
 - [material/](material/) — Состояние ноды «Учебный материал».
 - [media.xsd](media.xsd) — Медиаматериал.
 - [media/](media/) — Состояние медиа.
+- [multi-choice.xsd](multi-choice.xsd) — Множественный выбор и история задания.
+- [multi-choice/](multi-choice/) — Состояние задания с множественным выбором.
 - [node-fields.xsd](node-fields.xsd) — Общие поля состояния ноды.
 - [node-id.xsd](node-id.xsd) — Идентификатор ноды.
 - [node-parent.xsd](node-parent.xsd) — Ссылка на родителя.

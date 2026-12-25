@@ -61,6 +61,7 @@
 - [lesson-missing-namespace.xml](lesson-missing-namespace.xml) — **Отклонить.** У корня отсутствует пространство имён Language Lesson.
 - [lesson-missing-revisions.xml](lesson-missing-revisions.xml) — **Отклонить.** Отсутствует обязательная секция `revisions`.
 - [lesson-missing-version.xml](lesson-missing-version.xml) — **Отклонить.** У `lesson` отсутствует обязательный атрибут `version`.
+- [lesson-multi-choice-page.xml](lesson-multi-choice-page.xml) — **Отклонить.** Страница не может быть родителем задания.
 - [lesson-nested.xml](lesson-nested.xml) — **Отклонить.** Внутри `lesson` вложен второй `lesson`, допустимый только в корне.
 - [lesson-nodes-before-pages.xml](lesson-nodes-before-pages.xml) — **Отклонить.** Реестр нод расположен перед страницами.
 - [lesson-note-under-media.xml](lesson-note-under-media.xml) — **Отклонить.** Медиа может быть родителем только описания или расшифровки.

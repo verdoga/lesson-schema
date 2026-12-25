@@ -98,6 +98,8 @@
     <xs:include schemaLocation="nodes/single-choice/state/content.xsd"/>
     <xs:include schemaLocation="nodes/single-choice/state/content/item.xsd"/>
     <xs:include schemaLocation="nodes/single-choice/state/content/correct.xsd"/>
+    <xs:include schemaLocation="nodes/multi-choice.xsd"/>
+    <xs:include schemaLocation="nodes/multi-choice/state.xsd"/>
     <xs:include schemaLocation="nodes/description.xsd"/>
     <xs:include schemaLocation="nodes/note.xsd"/>
     <xs:include schemaLocation="nodes/media.xsd"/>
