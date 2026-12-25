@@ -17,7 +17,7 @@
 - [resources.md](resources.md) — Хранение файлов в ZIP и связи ресурсов.
 - [sources.md](sources.md) — Точные версии источников и границы фрагментов.
 - [competencies.md](competencies.md) — Привязки к справочнику Moodle и действия при завершении.
-- [exercises.md](exercises.md) — Сдача шагов и упражнения, доступность подсказок и ключей.
+- [exercises.md](exercises.md) — Переход между шагами, пороги успеха, повторные попытки, подсказки и ключи.
 - [nodes.md](nodes.md) — Иерархия нод, отображение примеров и вставка фрагментов.
 - [formatted-text.md](formatted-text.md) — Обработка обычного текста и HTML.
 - [export.md](export.md) — Подготовка урока к экспорту.

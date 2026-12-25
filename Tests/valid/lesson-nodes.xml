@@ -94,6 +94,14 @@
                 <parent>p001</parent>
                 <order>30</order>
                 <title>Упражнение 1</title>
+                <settings>
+                    <passing-percent>50</passing-percent>
+                    <hint-visibility>on-failure</hint-visibility>
+                    <show-correct-answers>true</show-correct-answers>
+                    <show-errors>true</show-errors>
+                    <allow-partial-submission>false</allow-partial-submission>
+                    <retry-mode>preserve</retry-mode>
+                </settings>
             </state>
         </exercise>
         <text id="n004">

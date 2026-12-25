@@ -7,6 +7,7 @@
 - [non-blank-string.xsd](non-blank-string.xsd) — Непустой текст.
 - [non-whitespace-string.xsd](non-whitespace-string.xsd) — Строка без пробельных символов.
 - [order.xsd](order.xsd) — Позиция объекта.
+- [percent.xsd](percent.xsd) — Целый процент.
 - [sha256.xsd](sha256.xsd) — Хеш SHA-256.
 - [strict-boolean.xsd](strict-boolean.xsd) — Логическое значение.
 - [tags.xsd](tags.xsd) — Список тегов.

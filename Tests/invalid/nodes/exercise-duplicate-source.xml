@@ -80,6 +80,14 @@
                 <source ref="s001" revision="1"/>
                 <source ref="s001" revision="1"/>
                 <title>Глаголы</title>
+                <settings>
+                    <passing-percent>50</passing-percent>
+                    <hint-visibility>on-failure</hint-visibility>
+                    <show-correct-answers>true</show-correct-answers>
+                    <show-errors>true</show-errors>
+                    <allow-partial-submission>false</allow-partial-submission>
+                    <retry-mode>preserve</retry-mode>
+                </settings>
             </state>
         </exercise>
     </nodes>

@@ -38,6 +38,9 @@
 - [order-fraction.xml](order-fraction.xml) — **Отклонить.** Позиция должна быть положительным целым числом.
 - [order-negative.xml](order-negative.xml) — **Отклонить.** Позиция должна быть положительным целым числом.
 - [order-zero.xml](order-zero.xml) — **Отклонить.** Позиция должна быть положительным целым числом.
+- [percent-fraction.xml](percent-fraction.xml) — **Отклонить.** Дробный процент.
+- [percent-negative.xml](percent-negative.xml) — **Отклонить.** Отрицательный процент.
+- [percent-overflow.xml](percent-overflow.xml) — **Отклонить.** Процент больше ста.
 - [sha256-empty.xml](sha256-empty.xml) — **Отклонить.** Хеш должен содержать ровно 64 символа из диапазона `0–9, a–f`.
 - [sha256-invalid.xml](sha256-invalid.xml) — **Отклонить.** Хеш должен содержать ровно 64 символа из диапазона `0–9, a–f`.
 - [sha256-long.xml](sha256-long.xml) — **Отклонить.** Хеш должен содержать ровно 64 символа из диапазона `0–9, a–f`.

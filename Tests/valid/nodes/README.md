@@ -28,6 +28,7 @@
 - [script-page.xml](script-page.xml) — **Принять.** Расшифровка на странице без заголовка.
 - [script-title.xml](script-title.xml) — **Принять.** Указаны непустой заголовок и HTML.
 - [step-history.xml](step-history.xml) — **Принять.** Шаг с заголовком и последующей записью об удалении.
+- [step/](step/) — Состояние шага.
 - [text-history.xml](text-history.xml) — **Принять.** После удаления нода восстановлена на другой позиции.
 - [text/](text/) — Состояние ноды «Текст вне карточки».
 - [wordlist-history.xml](wordlist-history.xml) — **Принять.** Удаление и восстановление списка.

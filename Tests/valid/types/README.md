@@ -15,6 +15,8 @@
 - [non-whitespace-string-generator-version-prerelease.xml](non-whitespace-string-generator-version-prerelease.xml) — **Принять.** Версия `2.0.0-beta.1` не содержит пробелов.
 - [non-whitespace-string-version.xml](non-whitespace-string-version.xml) — **Принять.** Версия `2.0.0-rc.1` не содержит пробелов.
 - [order-positive.xml](order-positive.xml) — **Принять.** Позиция может быть любым положительным целым числом.
+- [percent-maximum.xml](percent-maximum.xml) — **Принять.** Верхняя граница.
+- [percent-zero.xml](percent-zero.xml) — **Принять.** Нижняя граница.
 - [sha256.xml](sha256.xml) — **Принять.** Хеш из 64 строчных шестнадцатеричных символов.
 - [strict-boolean-both.xml](strict-boolean-both.xml) — **Принять.** В разных ревизиях указаны `true` и `false`.
 - [tags-unicode.xml](tags-unicode.xml) — **Принять.** Разрешены теги на разных языках.

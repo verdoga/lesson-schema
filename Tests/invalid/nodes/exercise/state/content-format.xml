@@ -36,6 +36,15 @@
                 <parent>p001</parent>
                 <order>10</order>
                 <title>Глаголы</title>
+                <settings>
+                    <step-mode>require-success</step-mode>
+                    <passing-percent>50</passing-percent>
+                    <hint-visibility>on-failure</hint-visibility>
+                    <show-correct-answers>true</show-correct-answers>
+                    <show-errors>true</show-errors>
+                    <allow-partial-submission>false</allow-partial-submission>
+                    <retry-mode>preserve</retry-mode>
+                </settings>
             </state>
         </exercise>
         <step id="n002">
@@ -43,6 +52,9 @@
                 <parent>n001</parent>
                 <order>10</order>
                 <title>Утверждение</title>
+                <settings>
+                    <passing-percent>50</passing-percent>
+                </settings>
                 <content>
                     <key format="md">Answer</key>
                 </content>

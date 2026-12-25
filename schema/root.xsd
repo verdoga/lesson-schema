@@ -69,8 +69,12 @@
     <xs:include schemaLocation="nodes/exercise/state.xsd"/>
     <xs:include schemaLocation="nodes/exercise/state/settings.xsd"/>
     <xs:include schemaLocation="nodes/exercise/state/settings/hint-visibility.xsd"/>
+    <xs:include schemaLocation="nodes/exercise/state/settings/step-mode.xsd"/>
+    <xs:include schemaLocation="nodes/exercise/state/settings/retry-mode.xsd"/>
     <xs:include schemaLocation="nodes/exercise/state/content.xsd"/>
     <xs:include schemaLocation="nodes/step.xsd"/>
+    <xs:include schemaLocation="nodes/step/state.xsd"/>
+    <xs:include schemaLocation="nodes/step/state/settings.xsd"/>
     <xs:include schemaLocation="nodes/description.xsd"/>
     <xs:include schemaLocation="nodes/note.xsd"/>
     <xs:include schemaLocation="nodes/media.xsd"/>
@@ -96,6 +100,7 @@
     <xs:include schemaLocation="types/non-blank-string.xsd"/>
     <xs:include schemaLocation="types/non-whitespace-string.xsd"/>
     <xs:include schemaLocation="types/order.xsd"/>
+    <xs:include schemaLocation="types/percent.xsd"/>
     <xs:include schemaLocation="types/strict-boolean.xsd"/>
     <xs:include schemaLocation="types/tags.xsd"/>
     <xs:include schemaLocation="types/timecode.xsd"/>

@@ -8,9 +8,15 @@
     attributeFormDefault="unqualified">
 
     <xs:complexType name="ExerciseSettingsType">
-        <xs:sequence>
+        <xs:all>
+            <xs:element name="step-mode" type="StepModeType" minOccurs="0"/>
+            <xs:element name="passing-percent" type="PercentType"/>
             <xs:element name="hint-visibility" type="HintVisibilityType"/>
-        </xs:sequence>
+            <xs:element name="show-correct-answers" type="StrictBooleanType"/>
+            <xs:element name="show-errors" type="StrictBooleanType"/>
+            <xs:element name="allow-partial-submission" type="StrictBooleanType"/>
+            <xs:element name="retry-mode" type="RetryModeType"/>
+        </xs:all>
     </xs:complexType>
 
 </xs:schema>

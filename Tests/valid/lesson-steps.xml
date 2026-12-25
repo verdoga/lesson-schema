@@ -37,7 +37,13 @@
                 <order>10</order>
                 <title>Глаголы</title>
                 <settings>
+                    <step-mode>require-success</step-mode>
+                    <passing-percent>50</passing-percent>
                     <hint-visibility>after-submission</hint-visibility>
+                    <show-correct-answers>true</show-correct-answers>
+                    <show-errors>true</show-errors>
+                    <allow-partial-submission>false</allow-partial-submission>
+                    <retry-mode>preserve</retry-mode>
                 </settings>
                 <content>
                     <hint>Проверьте окончание глагола.</hint>
@@ -57,6 +63,9 @@
                 <parent>n001</parent>
                 <order>10</order>
                 <title>Утверждение</title>
+                <settings>
+                    <passing-percent>50</passing-percent>
+                </settings>
                 <content>
                     <hint>Проверьте окончание глагола.</hint>
                     <key>She reads.</key>
@@ -69,7 +78,7 @@
                 <order>20</order>
                 <title>Отрицание</title>
                 <settings>
-                    <hint-visibility>always</hint-visibility>
+                    <passing-percent>75</passing-percent>
                 </settings>
                 <content>
                     <hint>Используйте does.</hint>

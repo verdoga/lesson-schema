@@ -36,6 +36,9 @@
                 <parent>p001</parent>
                 <order>10</order>
                 <title>Утверждение</title>
+                <settings>
+                    <passing-percent>50</passing-percent>
+                </settings>
             </state>
         </step>
     </nodes>

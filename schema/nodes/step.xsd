@@ -12,7 +12,7 @@
         <xs:complexContent>
             <xs:extension base="NodeType">
                 <xs:sequence>
-                    <xs:element name="state" type="ExerciseStateType" maxOccurs="unbounded">
+                    <xs:element name="state" type="StepStateType" maxOccurs="unbounded">
                         <xs:unique name="stepSourceVersion">
                             <xs:selector xpath="ll:source"/>
                             <xs:field xpath="@ref"/>
