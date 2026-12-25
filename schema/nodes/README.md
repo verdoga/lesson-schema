@@ -5,6 +5,7 @@
 - [example/](example/) — Состояние примера.
 - [exercise.xsd](exercise.xsd) — Группа нод упражнения.
 - [exercise/](exercise/) — Состояние ноды «Упражнение».
+- [header.xsd](header.xsd) — Заголовок на странице.
 - [include.xsd](include.xsd) — Вставка фрагмента.
 - [include/](include/) — Состояние вставки.
 - [instruction.xsd](instruction.xsd) — Инструкция.

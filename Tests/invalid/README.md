@@ -40,6 +40,10 @@
 - [lesson-fragment-parent-missing.xml](lesson-fragment-parent-missing.xml) — **Отклонить.** Родитель примера ссылается на отсутствующий фрагмент.
 - [lesson-fragment-unknown-revision.xml](lesson-fragment-unknown-revision.xml) — **Отклонить.** Нет указанной ревизии.
 - [lesson-future-version.xml](lesson-future-version.xml) — **Отклонить.** Версия `2.1` не соответствует фиксированной версии `2.0`.
+- [lesson-header-under-exercise.xml](lesson-header-under-exercise.xml) — **Отклонить.** Родителем заголовка указан упражнение.
+- [lesson-header-under-fragment.xml](lesson-header-under-fragment.xml) — **Отклонить.** Родителем заголовка указан фрагмент.
+- [lesson-header-under-media.xml](lesson-header-under-media.xml) — **Отклонить.** Медиа не может быть родителем заголовка.
+- [lesson-header-under-step.xml](lesson-header-under-step.xml) — **Отклонить.** Родителем заголовка указан шаг.
 - [lesson-include-in-fragment.xml](lesson-include-in-fragment.xml) — **Отклонить.** Вставка внутри фрагмента.
 - [lesson-include-under-media.xml](lesson-include-under-media.xml) — **Отклонить.** Медиа не может быть родителем этой ноды.
 - [lesson-include-unknown.xml](lesson-include-unknown.xml) — **Отклонить.** Вставка ссылается на неизвестный фрагмент.
@@ -104,6 +108,7 @@
 - [nodes-duplicate-description-revision.xml](nodes-duplicate-description-revision.xml) — **Отклонить.** Повтор номера ревизии в одной ноде.
 - [nodes-duplicate-example-revision.xml](nodes-duplicate-example-revision.xml) — **Отклонить.** Два состояния ноды одной ревизии.
 - [nodes-duplicate-exercise-revision.xml](nodes-duplicate-exercise-revision.xml) — **Отклонить.** Два состояния одной ноды ссылаются на одну ревизию.
+- [nodes-duplicate-header-revision.xml](nodes-duplicate-header-revision.xml) — **Отклонить.** Повтор номера ревизии заголовка.
 - [nodes-duplicate-include-revision.xml](nodes-duplicate-include-revision.xml) — **Отклонить.** Два состояния ноды одной ревизии.
 - [nodes-duplicate-instruction-revision.xml](nodes-duplicate-instruction-revision.xml) — **Отклонить.** Повтор номера ревизии в одной ноде.
 - [nodes-duplicate-material-revision.xml](nodes-duplicate-material-revision.xml) — **Отклонить.** Два состояния одной ноды ссылаются на одну ревизию.

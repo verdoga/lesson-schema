@@ -52,6 +52,12 @@
                     <xs:field xpath="@revision"/>
                 </xs:key>
             </xs:element>
+            <xs:element name="header" type="HeaderNodeType">
+                <xs:key name="headerStateRevision">
+                    <xs:selector xpath="ll:state"/>
+                    <xs:field xpath="@revision"/>
+                </xs:key>
+            </xs:element>
             <xs:element name="instruction" type="InstructionNodeType">
                 <xs:key name="instructionStateRevision">
                     <xs:selector xpath="ll:state"/>

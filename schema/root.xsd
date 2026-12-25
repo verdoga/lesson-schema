@@ -78,6 +78,7 @@
     <xs:include schemaLocation="nodes/description.xsd"/>
     <xs:include schemaLocation="nodes/note.xsd"/>
     <xs:include schemaLocation="nodes/media.xsd"/>
+    <xs:include schemaLocation="nodes/header.xsd"/>
     <xs:include schemaLocation="nodes/instruction.xsd"/>
     <xs:include schemaLocation="nodes/script.xsd"/>
     <xs:include schemaLocation="nodes/media/state.xsd"/>

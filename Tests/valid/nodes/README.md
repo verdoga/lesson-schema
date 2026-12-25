@@ -7,6 +7,9 @@
 - [example/](example/) — Состояние примера.
 - [exercise-history.xml](exercise-history.xml) — **Принять.** После удаления нода восстановлена на другой позиции.
 - [exercise/](exercise/) — Состояние ноды «Упражнение».
+- [header-history.xml](header-history.xml) — **Принять.** Удаление и восстановление заголовка.
+- [header-html.xml](header-html.xml) — **Принять.** Заголовок с форматированием.
+- [header-page.xml](header-page.xml) — **Принять.** Заголовок на странице.
 - [include-repeat.xml](include-repeat.xml) — **Принять.** Один фрагмент на странице и в упражнении.
 - [include/](include/) — Состояние вставки.
 - [instruction-history.xml](instruction-history.xml) — **Принять.** После удаления нода восстановлена в третьей ревизии.

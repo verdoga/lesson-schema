@@ -9,6 +9,13 @@
 - [exercise-duplicate-source.xml](exercise-duplicate-source.xml) — **Отклонить.** Одна версия источника указана дважды.
 - [exercise-missing-state.xml](exercise-missing-state.xml) — **Отклонить.** У ноды нет состояния.
 - [exercise/](exercise/) — Состояние ноды «Упражнение».
+- [header-duplicate-source.xml](header-duplicate-source.xml) — **Отклонить.** Одна версия источника указана дважды.
+- [header-empty.xml](header-empty.xml) — **Отклонить.** Пустое содержимое заголовка.
+- [header-missing-content.xml](header-missing-content.xml) — **Отклонить.** Пропущено содержимое заголовка.
+- [header-missing-state.xml](header-missing-state.xml) — **Отклонить.** Отсутствует состояние заголовка.
+- [header-settings.xml](header-settings.xml) — **Отклонить.** Для заголовка запрещён элемент `settings`.
+- [header-short-name.xml](header-short-name.xml) — **Отклонить.** Для заголовка запрещён элемент `short-name`.
+- [header-title.xml](header-title.xml) — **Отклонить.** У заголовка задан отдельный title.
 - [include-missing-state.xml](include-missing-state.xml) — **Отклонить.** У ноды нет состояния.
 - [include/](include/) — Состояние вставки.
 - [instruction-duplicate-source.xml](instruction-duplicate-source.xml) — **Отклонить.** Пара идентификатора и ревизии источника повторяется.
