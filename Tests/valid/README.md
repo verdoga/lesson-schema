@@ -4,8 +4,11 @@
 - [competencies-frameworks.xml](competencies-frameworks.xml) — **Принять.** Одинаковые коды компетенций допустимы в разных справочниках.
 - [competencies-history.xml](competencies-history.xml) — **Принять.** Две привязки с разными наборами ревизий и записью об удалении одной из них.
 - [competencies/](competencies/) — Привязки компетенций и их независимые истории изменений.
+- [fragments-multiple.xml](fragments-multiple.xml) — **Принять.** Два фрагмента в одной ревизии.
+- [fragments/](fragments/) — Фрагменты урока.
 - [lesson-competencies.xml](lesson-competencies.xml) — **Принять.** Секция `competencies` следует за реестром ресурсов.
 - [lesson-description-under-exercise.xml](lesson-description-under-exercise.xml) — **Принять.** Описание внутри упражнения.
+- [lesson-fragment-content.xml](lesson-fragment-content.xml) — **Принять.** Все информационные ноды внутри фрагмента.
 - [lesson-instruction-under-exercise.xml](lesson-instruction-under-exercise.xml) — **Принять.** Инструкция внутри упражнения.
 - [lesson-media-exercise.xml](lesson-media-exercise.xml) — **Принять.** В упражнении есть инструкция, медиа и заметка. Описание и расшифровка ссылаются на медиа. Ревизия закреплена только у источника.
 - [lesson-media-forward.xml](lesson-media-forward.xml) — **Принять.** Родитель указан в реестре после расшифровки и описания.

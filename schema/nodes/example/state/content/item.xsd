@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns="https://github.com/verdoga/lesson-schema"
+    targetNamespace="https://github.com/verdoga/lesson-schema"
+    elementFormDefault="qualified"
+    attributeFormDefault="unqualified">
+
+    <xs:complexType name="ExampleItemType">
+        <xs:choice>
+            <xs:element name="text" type="FormattedTextType"/>
+            <xs:sequence>
+                <xs:element name="before" type="FormattedTextType"/>
+                <xs:element name="after" type="FormattedTextType"/>
+            </xs:sequence>
+        </xs:choice>
+    </xs:complexType>
+
+</xs:schema>

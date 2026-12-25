@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<lesson xmlns="https://github.com/verdoga/lesson-schema" version="2.0">
+    <meta>
+        <document-id>A7F2</document-id>
+        <created-at>2026-03-15T10:30:00Z</created-at>
+        <state revision="1">
+            <title>Present Simple</title>
+            <language>en</language>
+        </state>
+    </meta>
+    <revisions>
+        <revision number="1" finalized="false">
+            <created-at>2026-03-15T10:30:00Z</created-at>
+            <updated-at>2026-03-15T14:25:00Z</updated-at>
+            <generator>Language Lesson Editor</generator>
+            <generator-version>1.2.0</generator-version>
+        </revision>
+        <revision number="2" finalized="false">
+            <created-at>2026-03-15T10:30:00Z</created-at>
+            <updated-at>2026-03-15T14:25:00Z</updated-at>
+            <generator>Language Lesson Editor</generator>
+            <generator-version>1.2.0</generator-version>
+        </revision>
+    </revisions>
+    <pages>
+        <page id="p001">
+            <state revision="1">
+                <order>10</order>
+            </state>
+        </page>
+    </pages>
+    <fragments>
+        <fragment id="f001">
+            <state revision="1">
+                <name>Глаголы</name>
+            </state>
+        </fragment>
+    </fragments>
+    <nodes>
+        <example id="n001">
+            <state revision="1">
+                <parent>f001</parent>
+                <order>10</order>
+                <content>
+                    <item>
+                        <text>She reads.</text>
+                    </item>
+                </content>
+            </state>
+        </example>
+        <include id="n002">
+            <state revision="1">
+                <parent>p001</parent>
+                <order>10</order>
+                <content>
+                    <fragment ref="f001"/>
+                </content>
+            </state>
+        </include>
+        <exercise id="n003">
+            <state revision="1">
+                <parent>p001</parent>
+                <order>20</order>
+                <title>Задание</title>
+            </state>
+        </exercise>
+        <include id="n004">
+            <state revision="1">
+                <parent>n003</parent>
+                <order>10</order>
+                <content>
+                    <fragment ref="f001"/>
+                </content>
+            </state>
+        </include>
+    </nodes>
+</lesson>

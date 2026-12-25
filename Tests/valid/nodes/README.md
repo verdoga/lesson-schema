@@ -3,8 +3,12 @@
 - [description-history.xml](description-history.xml) — **Принять.** После удаления нода восстановлена в третьей ревизии.
 - [description-page.xml](description-page.xml) — **Принять.** Описание на странице без заголовка.
 - [description-title.xml](description-title.xml) — **Принять.** Указаны непустой заголовок и HTML.
+- [example-page.xml](example-page.xml) — **Принять.** Пример на странице без заголовка.
+- [example/](example/) — Состояние примера.
 - [exercise-history.xml](exercise-history.xml) — **Принять.** После удаления нода восстановлена на другой позиции.
 - [exercise/](exercise/) — Состояние ноды «Упражнение».
+- [include-repeat.xml](include-repeat.xml) — **Принять.** Один фрагмент на странице и в упражнении.
+- [include/](include/) — Состояние вставки.
 - [instruction-history.xml](instruction-history.xml) — **Принять.** После удаления нода восстановлена в третьей ревизии.
 - [instruction-page.xml](instruction-page.xml) — **Принять.** Инструкция на странице без заголовка.
 - [material-history.xml](material-history.xml) — **Принять.** После удаления нода восстановлена на другой позиции.
@@ -14,6 +18,7 @@
 - [media/](media/) — Состояние медиа.
 - [node-fields-hidden.xml](node-fields-hidden.xml) — **Принять.** У скрытой ноды заданы родитель и позиция.
 - [node-id-large.xml](node-id-large.xml) — **Принять.** Номер ноды может превышать 999.
+- [node-parent-fragment.xml](node-parent-fragment.xml) — **Принять.** Фрагмент в качестве родителя примера.
 - [node-source-pinned.xml](node-source-pinned.xml) — **Принять.** Состояние третьей ревизии использует первые ревизии двух источников.
 - [node-source-versions.xml](node-source-versions.xml) — **Принять.** В одной ноде допустимы разные версии одного источника.
 - [note-history.xml](note-history.xml) — **Принять.** После удаления нода восстановлена в третьей ревизии.

@@ -1,8 +1,12 @@
 # Ноды урока
 
 - [description.xsd](description.xsd) — Нода с описанием материала.
+- [example.xsd](example.xsd) — Пример.
+- [example/](example/) — Состояние примера.
 - [exercise.xsd](exercise.xsd) — Группа нод упражнения.
 - [exercise/](exercise/) — Состояние ноды «Упражнение».
+- [include.xsd](include.xsd) — Вставка фрагмента.
+- [include/](include/) — Состояние вставки.
 - [instruction.xsd](instruction.xsd) — Инструкция.
 - [material.xsd](material.xsd) — Учебный материал.
 - [material/](material/) — Состояние ноды «Учебный материал».

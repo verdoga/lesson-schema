@@ -4,9 +4,13 @@
 - [description-empty-title.xml](description-empty-title.xml) — **Отклонить.** Пустой заголовок запрещён.
 - [description-missing-content.xml](description-missing-content.xml) — **Отклонить.** В состоянии с родителем и позицией отсутствует содержимое.
 - [description-missing-state.xml](description-missing-state.xml) — **Отклонить.** Отсутствует обязательное состояние.
+- [example-missing-state.xml](example-missing-state.xml) — **Отклонить.** У ноды нет состояния.
+- [example/](example/) — Состояние примера.
 - [exercise-duplicate-source.xml](exercise-duplicate-source.xml) — **Отклонить.** Одна версия источника указана дважды.
 - [exercise-missing-state.xml](exercise-missing-state.xml) — **Отклонить.** У ноды нет состояния.
 - [exercise/](exercise/) — Состояние ноды «Упражнение».
+- [include-missing-state.xml](include-missing-state.xml) — **Отклонить.** У ноды нет состояния.
+- [include/](include/) — Состояние вставки.
 - [instruction-duplicate-source.xml](instruction-duplicate-source.xml) — **Отклонить.** Пара идентификатора и ревизии источника повторяется.
 - [instruction-missing-content.xml](instruction-missing-content.xml) — **Отклонить.** В состоянии с родителем и позицией отсутствует содержимое.
 - [instruction-missing-state.xml](instruction-missing-state.xml) — **Отклонить.** Отсутствует обязательное состояние.

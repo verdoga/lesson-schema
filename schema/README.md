@@ -2,6 +2,8 @@
 
 - [competencies.xsd](competencies.xsd) — Привязки компетенций к активности.
 - [competencies/](competencies/) — Привязки компетенций и их независимые истории изменений.
+- [fragments.xsd](fragments.xsd) — Реестр фрагментов.
+- [fragments/](fragments/) — Фрагменты урока.
 - [lesson.xsd](lesson.xsd) — Корневой элемент урока, ключи и ссылки между разделами.
 - [meta.xsd](meta.xsd) — Метаданные урока.
 - [meta/](meta/) — Идентификатор документа и состояния метаданных.

@@ -8,7 +8,7 @@
     attributeFormDefault="unqualified">
 
     <xs:simpleType name="NodeParentType">
-        <xs:union memberTypes="PageIdType NodeIdType"/>
+        <xs:union memberTypes="PageIdType NodeIdType FragmentIdType"/>
     </xs:simpleType>
 
 </xs:schema>

@@ -18,6 +18,7 @@
                 <xs:element name="sources" type="SourcesType" minOccurs="0"/>
                 <xs:element name="competencies" type="CompetenciesType" minOccurs="0"/>
                 <xs:element name="pages" type="PagesType" minOccurs="0"/>
+                <xs:element name="fragments" type="FragmentsType" minOccurs="0"/>
                 <xs:element name="nodes" type="NodesType" minOccurs="0"/>
             </xs:sequence>
 
@@ -114,6 +115,19 @@
             <xs:field xpath="@revision"/>
         </xs:keyref>
 
+        <xs:key name="fragmentId">
+            <xs:selector xpath="ll:fragments/ll:fragment"/>
+            <xs:field xpath="@id"/>
+        </xs:key>
+        <xs:keyref name="fragmentStateRevisionRef" refer="ll:revisionNumber">
+            <xs:selector xpath="ll:fragments/ll:fragment/ll:state"/>
+            <xs:field xpath="@revision"/>
+        </xs:keyref>
+        <xs:keyref name="includeFragmentRef" refer="ll:fragmentId">
+            <xs:selector xpath="ll:nodes/ll:include/ll:state/ll:content/ll:fragment"/>
+            <xs:field xpath="@ref"/>
+        </xs:keyref>
+
         <xs:key name="nodeId">
             <xs:selector xpath="ll:nodes/*"/>
             <xs:field xpath="@id"/>
@@ -122,18 +136,27 @@
             <xs:selector xpath="ll:pages/ll:page | ll:nodes/ll:exercise"/>
             <xs:field xpath="@id"/>
         </xs:key>
+        <xs:key name="contentContainer">
+            <xs:selector xpath="ll:pages/ll:page | ll:nodes/ll:exercise | ll:fragments/ll:fragment"/>
+            <xs:field xpath="@id"/>
+        </xs:key>
         <xs:key name="nodeContainerWithMedia">
-            <xs:selector xpath="ll:pages/ll:page | ll:nodes/ll:exercise | ll:nodes/ll:media"/>
+            <xs:selector xpath="ll:pages/ll:page | ll:nodes/ll:exercise | ll:nodes/ll:media | ll:fragments/ll:fragment"/>
             <xs:field xpath="@id"/>
         </xs:key>
         <xs:keyref name="exerciseParentRef" refer="ll:pageId">
             <xs:selector xpath="ll:nodes/ll:exercise/ll:state/ll:parent"/>
             <xs:field xpath="."/>
         </xs:keyref>
-        <xs:keyref name="nodeParentRef" refer="ll:nodeContainer">
+        <xs:keyref name="includeParentRef" refer="ll:nodeContainer">
+            <xs:selector xpath="ll:nodes/ll:include/ll:state/ll:parent"/>
+            <xs:field xpath="."/>
+        </xs:keyref>
+        <xs:keyref name="nodeParentRef" refer="ll:contentContainer">
             <xs:selector xpath="ll:nodes/ll:text/ll:state/ll:parent | ll:nodes/ll:material/ll:state/ll:parent
                 | ll:nodes/ll:note/ll:state/ll:parent | ll:nodes/ll:media/ll:state/ll:parent
-                | ll:nodes/ll:instruction/ll:state/ll:parent | ll:nodes/ll:wordlist/ll:state/ll:parent"/>
+                | ll:nodes/ll:instruction/ll:state/ll:parent | ll:nodes/ll:wordlist/ll:state/ll:parent
+                | ll:nodes/ll:example/ll:state/ll:parent"/>
             <xs:field xpath="."/>
         </xs:keyref>
         <xs:keyref name="descriptionScriptParentRef" refer="ll:nodeContainerWithMedia">

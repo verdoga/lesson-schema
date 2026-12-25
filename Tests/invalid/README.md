@@ -4,6 +4,9 @@
 - [competencies-duplicate-revision.xml](competencies-duplicate-revision.xml) — **Отклонить.** У одной привязки два состояния в одной ревизии.
 - [competencies-empty.xml](competencies-empty.xml) — **Отклонить.** В секции нет ни одной привязки.
 - [competencies/](competencies/) — Привязки компетенций и их независимые истории изменений.
+- [fragments-duplicate-revision.xml](fragments-duplicate-revision.xml) — **Отклонить.** Номер состояния повторяется.
+- [fragments-empty.xml](fragments-empty.xml) — **Отклонить.** Пустой реестр.
+- [fragments/](fragments/) — Фрагменты урока.
 - [lesson-competencies-deleted-duplicate.xml](lesson-competencies-deleted-duplicate.xml) — **Отклонить.** Одна пара кодов повторяется у активной и снятой привязок.
 - [lesson-competencies-duplicate-order.xml](lesson-competencies-duplicate-order.xml) — **Отклонить.** В одной ревизии две привязки получили одинаковую позицию.
 - [lesson-competencies-duplicate-reference.xml](lesson-competencies-duplicate-reference.xml) — **Отклонить.** В реестре дважды указана одна пара кодов.
@@ -26,11 +29,19 @@
 - [lesson-duplicate-sources.xml](lesson-duplicate-sources.xml) — **Отклонить.** Секция источников повторяется.
 - [lesson-duplicate-state-revision.xml](lesson-duplicate-state-revision.xml) — **Отклонить.** Для одной ревизии заданы два состояния метаданных.
 - [lesson-empty-version.xml](lesson-empty-version.xml) — **Отклонить.** Значение `version` пустое, требуется `2.0`.
+- [lesson-example-under-media.xml](lesson-example-under-media.xml) — **Отклонить.** Медиа не может быть родителем этой ноды.
+- [lesson-exercise-in-fragment.xml](lesson-exercise-in-fragment.xml) — **Отклонить.** Упражнение внутри фрагмента.
 - [lesson-exercise-under-exercise.xml](lesson-exercise-under-exercise.xml) — **Отклонить.** Родитель `exercise` недопустим для `exercise`.
 - [lesson-exercise-under-material.xml](lesson-exercise-under-material.xml) — **Отклонить.** Родитель `material` недопустим для `exercise`.
 - [lesson-exercise-under-media.xml](lesson-exercise-under-media.xml) — **Отклонить.** Медиа может быть родителем только описания или расшифровки.
 - [lesson-exercise-under-text.xml](lesson-exercise-under-text.xml) — **Отклонить.** Родитель `text` недопустим для `exercise`.
+- [lesson-fragment-duplicate-id.xml](lesson-fragment-duplicate-id.xml) — **Отклонить.** Идентификатор фрагмента повторяется.
+- [lesson-fragment-parent-missing.xml](lesson-fragment-parent-missing.xml) — **Отклонить.** Родитель примера ссылается на отсутствующий фрагмент.
+- [lesson-fragment-unknown-revision.xml](lesson-fragment-unknown-revision.xml) — **Отклонить.** Нет указанной ревизии.
 - [lesson-future-version.xml](lesson-future-version.xml) — **Отклонить.** Версия `2.1` не соответствует фиксированной версии `2.0`.
+- [lesson-include-in-fragment.xml](lesson-include-in-fragment.xml) — **Отклонить.** Вставка внутри фрагмента.
+- [lesson-include-under-media.xml](lesson-include-under-media.xml) — **Отклонить.** Медиа не может быть родителем этой ноды.
+- [lesson-include-unknown.xml](lesson-include-unknown.xml) — **Отклонить.** Вставка ссылается на неизвестный фрагмент.
 - [lesson-instruction-under-media.xml](lesson-instruction-under-media.xml) — **Отклонить.** Медиа может быть родителем только описания или расшифровки.
 - [lesson-instruction-under-note.xml](lesson-instruction-under-note.xml) — **Отклонить.** Заметка не может быть родителем.
 - [lesson-material-under-material.xml](lesson-material-under-material.xml) — **Отклонить.** Родитель `material` недопустим для `material`.
@@ -86,7 +97,9 @@
 - [meta-unknown-element.xml](meta-unknown-element.xml) — **Отклонить.** Поле `revision` не входит в состав `meta`.
 - [meta/](meta/) — Проверки идентификатора и состава состояния метаданных.
 - [nodes-duplicate-description-revision.xml](nodes-duplicate-description-revision.xml) — **Отклонить.** Повтор номера ревизии в одной ноде.
+- [nodes-duplicate-example-revision.xml](nodes-duplicate-example-revision.xml) — **Отклонить.** Два состояния ноды одной ревизии.
 - [nodes-duplicate-exercise-revision.xml](nodes-duplicate-exercise-revision.xml) — **Отклонить.** Два состояния одной ноды ссылаются на одну ревизию.
+- [nodes-duplicate-include-revision.xml](nodes-duplicate-include-revision.xml) — **Отклонить.** Два состояния ноды одной ревизии.
 - [nodes-duplicate-instruction-revision.xml](nodes-duplicate-instruction-revision.xml) — **Отклонить.** Повтор номера ревизии в одной ноде.
 - [nodes-duplicate-material-revision.xml](nodes-duplicate-material-revision.xml) — **Отклонить.** Два состояния одной ноды ссылаются на одну ревизию.
 - [nodes-duplicate-media-revision.xml](nodes-duplicate-media-revision.xml) — **Отклонить.** Повтор номера ревизии в одной ноде.

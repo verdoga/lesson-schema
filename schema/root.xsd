@@ -50,6 +50,10 @@
     <xs:include schemaLocation="pages/page.xsd"/>
     <xs:include schemaLocation="pages/page-id.xsd"/>
     <xs:include schemaLocation="pages/page/state.xsd"/>
+    <xs:include schemaLocation="fragments.xsd"/>
+    <xs:include schemaLocation="fragments/fragment.xsd"/>
+    <xs:include schemaLocation="fragments/fragment-id.xsd"/>
+    <xs:include schemaLocation="fragments/fragment/state.xsd"/>
     <xs:include schemaLocation="nodes.xsd"/>
     <xs:include schemaLocation="nodes/node-id.xsd"/>
     <xs:include schemaLocation="nodes/node.xsd"/>
@@ -74,6 +78,14 @@
     <xs:include schemaLocation="nodes/wordlist.xsd"/>
     <xs:include schemaLocation="nodes/wordlist/state.xsd"/>
     <xs:include schemaLocation="nodes/wordlist/state/content.xsd"/>
+    <xs:include schemaLocation="nodes/example.xsd"/>
+    <xs:include schemaLocation="nodes/include.xsd"/>
+    <xs:include schemaLocation="nodes/example/state.xsd"/>
+    <xs:include schemaLocation="nodes/example/state/content.xsd"/>
+    <xs:include schemaLocation="nodes/example/state/content/item.xsd"/>
+    <xs:include schemaLocation="nodes/include/state.xsd"/>
+    <xs:include schemaLocation="nodes/include/state/content.xsd"/>
+    <xs:include schemaLocation="nodes/include/state/content/fragment.xsd"/>
     <xs:include schemaLocation="types/date-time-timezone.xsd"/>
     <xs:include schemaLocation="types/text-format.xsd"/>
     <xs:include schemaLocation="types/formatted-text.xsd"/>
