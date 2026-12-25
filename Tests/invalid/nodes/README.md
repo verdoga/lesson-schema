@@ -46,6 +46,7 @@
 - [script-empty-title.xml](script-empty-title.xml) — **Отклонить.** Пустой заголовок запрещён.
 - [script-missing-content.xml](script-missing-content.xml) — **Отклонить.** В состоянии с родителем и позицией отсутствует содержимое.
 - [script-missing-state.xml](script-missing-state.xml) — **Отклонить.** Отсутствует обязательное состояние.
+- [step-missing-state.xml](step-missing-state.xml) — **Отклонить.** Шаг без состояния.
 - [text-duplicate-source.xml](text-duplicate-source.xml) — **Отклонить.** Одна версия источника указана дважды.
 - [text-missing-state.xml](text-missing-state.xml) — **Отклонить.** У ноды нет состояния.
 - [text/](text/) — Состояние ноды «Текст вне карточки».

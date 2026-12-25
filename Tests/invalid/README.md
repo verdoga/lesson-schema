@@ -34,6 +34,7 @@
 - [lesson-exercise-under-exercise.xml](lesson-exercise-under-exercise.xml) — **Отклонить.** Родитель `exercise` недопустим для `exercise`.
 - [lesson-exercise-under-material.xml](lesson-exercise-under-material.xml) — **Отклонить.** Родитель `material` недопустим для `exercise`.
 - [lesson-exercise-under-media.xml](lesson-exercise-under-media.xml) — **Отклонить.** Медиа может быть родителем только описания или расшифровки.
+- [lesson-exercise-under-step.xml](lesson-exercise-under-step.xml) — **Отклонить.** Упражнение вложено в шаг.
 - [lesson-exercise-under-text.xml](lesson-exercise-under-text.xml) — **Отклонить.** Родитель `text` недопустим для `exercise`.
 - [lesson-fragment-duplicate-id.xml](lesson-fragment-duplicate-id.xml) — **Отклонить.** Идентификатор фрагмента повторяется.
 - [lesson-fragment-parent-missing.xml](lesson-fragment-parent-missing.xml) — **Отклонить.** Родитель примера ссылается на отсутствующий фрагмент.
@@ -61,6 +62,10 @@
 - [lesson-note-under-note.xml](lesson-note-under-note.xml) — **Отклонить.** Заметка не может быть родителем.
 - [lesson-script-under-note.xml](lesson-script-under-note.xml) — **Отклонить.** Заметка не может быть родителем.
 - [lesson-settings-after-resources.xml](lesson-settings-after-resources.xml) — **Отклонить.** Настройки расположены после ресурсов и компетенций.
+- [lesson-step-fragment.xml](lesson-step-fragment.xml) — **Отклонить.** Родитель шага — фрагмент.
+- [lesson-step-nested.xml](lesson-step-nested.xml) — **Отклонить.** Один шаг вложен в другой.
+- [lesson-step-order.xml](lesson-step-order.xml) — **Отклонить.** Два шага занимают одну позицию в упражнении.
+- [lesson-step-page.xml](lesson-step-page.xml) — **Отклонить.** Родитель шага — страница.
 - [lesson-text-under-material.xml](lesson-text-under-material.xml) — **Отклонить.** Родитель `material` недопустим для `text`.
 - [lesson-text-under-media.xml](lesson-text-under-media.xml) — **Отклонить.** Медиа может быть родителем только описания или расшифровки.
 - [lesson-text-under-text.xml](lesson-text-under-text.xml) — **Отклонить.** Родитель `text` недопустим для `text`.
@@ -105,6 +110,7 @@
 - [nodes-duplicate-media-revision.xml](nodes-duplicate-media-revision.xml) — **Отклонить.** Повтор номера ревизии в одной ноде.
 - [nodes-duplicate-note-revision.xml](nodes-duplicate-note-revision.xml) — **Отклонить.** Повтор номера ревизии в одной ноде.
 - [nodes-duplicate-script-revision.xml](nodes-duplicate-script-revision.xml) — **Отклонить.** Повтор номера ревизии в одной ноде.
+- [nodes-duplicate-step-revision.xml](nodes-duplicate-step-revision.xml) — **Отклонить.** В шаге два состояния одной ревизии.
 - [nodes-duplicate-text-revision.xml](nodes-duplicate-text-revision.xml) — **Отклонить.** Два состояния одной ноды ссылаются на одну ревизию.
 - [nodes-duplicate-wordlist-revision.xml](nodes-duplicate-wordlist-revision.xml) — **Отклонить.** Номер ревизии списка повторяется.
 - [nodes-empty.xml](nodes-empty.xml) — **Отклонить.** В разделе нет ни одной ноды.

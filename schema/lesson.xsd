@@ -132,20 +132,28 @@
             <xs:selector xpath="ll:nodes/*"/>
             <xs:field xpath="@id"/>
         </xs:key>
+        <xs:key name="exerciseId">
+            <xs:selector xpath="ll:nodes/ll:exercise"/>
+            <xs:field xpath="@id"/>
+        </xs:key>
         <xs:key name="nodeContainer">
-            <xs:selector xpath="ll:pages/ll:page | ll:nodes/ll:exercise"/>
+            <xs:selector xpath="ll:pages/ll:page | ll:nodes/ll:exercise | ll:nodes/ll:step"/>
             <xs:field xpath="@id"/>
         </xs:key>
         <xs:key name="contentContainer">
-            <xs:selector xpath="ll:pages/ll:page | ll:nodes/ll:exercise | ll:fragments/ll:fragment"/>
+            <xs:selector xpath="ll:pages/ll:page | ll:nodes/ll:exercise | ll:nodes/ll:step | ll:fragments/ll:fragment"/>
             <xs:field xpath="@id"/>
         </xs:key>
         <xs:key name="nodeContainerWithMedia">
-            <xs:selector xpath="ll:pages/ll:page | ll:nodes/ll:exercise | ll:nodes/ll:media | ll:fragments/ll:fragment"/>
+            <xs:selector xpath="ll:pages/ll:page | ll:nodes/ll:exercise | ll:nodes/ll:step | ll:nodes/ll:media | ll:fragments/ll:fragment"/>
             <xs:field xpath="@id"/>
         </xs:key>
         <xs:keyref name="exerciseParentRef" refer="ll:pageId">
             <xs:selector xpath="ll:nodes/ll:exercise/ll:state/ll:parent"/>
+            <xs:field xpath="."/>
+        </xs:keyref>
+        <xs:keyref name="stepParentRef" refer="ll:exerciseId">
+            <xs:selector xpath="ll:nodes/ll:step/ll:state/ll:parent"/>
             <xs:field xpath="."/>
         </xs:keyref>
         <xs:keyref name="includeParentRef" refer="ll:nodeContainer">

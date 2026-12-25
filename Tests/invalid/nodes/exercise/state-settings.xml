@@ -29,10 +29,10 @@
             <state revision="1">
                 <parent>p001</parent>
                 <order>10</order>
+                <title>Глаголы</title>
                 <settings>
                     <autocheckable>true</autocheckable>
                 </settings>
-                <title>Глаголы</title>
             </state>
         </exercise>
     </nodes>

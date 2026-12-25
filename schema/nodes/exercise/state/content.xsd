@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns="https://github.com/verdoga/lesson-schema"
+    targetNamespace="https://github.com/verdoga/lesson-schema"
+    elementFormDefault="qualified"
+    attributeFormDefault="unqualified">
+
+    <xs:complexType name="ExerciseContentType">
+        <xs:choice>
+            <xs:sequence>
+                <xs:element name="hint" type="FormattedTextType"/>
+                <xs:element name="key" type="FormattedTextType" minOccurs="0"/>
+            </xs:sequence>
+            <xs:sequence>
+                <xs:element name="key" type="FormattedTextType"/>
+                <xs:element name="hint" type="FormattedTextType" minOccurs="0"/>
+            </xs:sequence>
+        </xs:choice>
+    </xs:complexType>
+
+</xs:schema>

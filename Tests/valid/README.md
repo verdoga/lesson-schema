@@ -20,6 +20,8 @@
 - [lesson-script-under-exercise.xml](lesson-script-under-exercise.xml) — **Принять.** Расшифровка внутри упражнения.
 - [lesson-settings.xml](lesson-settings.xml) — **Принять.** Настройки следуют за ревизиями перед ресурсами и компетенциями.
 - [lesson-sources.xml](lesson-sources.xml) — **Принять.** Источники следуют за ресурсами перед компетенциями.
+- [lesson-step-children.xml](lesson-step-children.xml) — **Принять.** Вставка, текст и описание ссылаются на шаг.
+- [lesson-steps.xml](lesson-steps.xml) — **Принять.** Упражнение с общей инструкцией и двумя шагами с разными настройками.
 - [lesson-wordlist-under-exercise.xml](lesson-wordlist-under-exercise.xml) — **Принять.** Список внутри упражнения.
 - [lesson.xml](lesson.xml) — **Принять.** Минимальный урок с одной ревизией и обязательными полями.
 - [meta-complete.xml](meta-complete.xml) — **Принять.** Заполнены все поля состояния метаданных.

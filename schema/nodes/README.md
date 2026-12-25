@@ -20,6 +20,7 @@
 - [node.xsd](node.xsd) — Базовый тип ноды.
 - [note.xsd](note.xsd) — Заметка.
 - [script.xsd](script.xsd) — Расшифровка.
+- [step.xsd](step.xsd) — Шаг упражнения.
 - [text.xsd](text.xsd) — Текстовая нода.
 - [text/](text/) — Состояние ноды «Текст вне карточки».
 - [wordlist.xsd](wordlist.xsd) — Список слов и выражений.
