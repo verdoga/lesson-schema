@@ -5,6 +5,8 @@
 - [example/](example/) — Состояние примера.
 - [exercise.xsd](exercise.xsd) — Группа нод упражнения.
 - [exercise/](exercise/) — Состояние ноды «Упражнение».
+- [free-text.xsd](free-text.xsd) — Свободный текст и история изменений.
+- [free-text/](free-text/) — Состояние свободного текста.
 - [header.xsd](header.xsd) — Заголовок на странице.
 - [include.xsd](include.xsd) — Вставка фрагмента.
 - [include/](include/) — Состояние вставки.
@@ -24,6 +26,8 @@
 - [question.xsd](question.xsd) — Вопрос и его история.
 - [question/](question/) — Состояние вопроса.
 - [script.xsd](script.xsd) — Расшифровка.
+- [statement.xsd](statement.xsd) — Список утверждений и история изменений.
+- [statement/](statement/) — Состояние списка утверждений.
 - [step.xsd](step.xsd) — Шаг упражнения.
 - [step/](step/) — Состояние шага.
 - [text-comparison-settings.xsd](text-comparison-settings.xsd) — Настройки сравнения текстовых ответов.

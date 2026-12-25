@@ -39,6 +39,7 @@
 - [lesson-fragment-duplicate-id.xml](lesson-fragment-duplicate-id.xml) — **Отклонить.** Идентификатор фрагмента повторяется.
 - [lesson-fragment-parent-missing.xml](lesson-fragment-parent-missing.xml) — **Отклонить.** Родитель примера ссылается на отсутствующий фрагмент.
 - [lesson-fragment-unknown-revision.xml](lesson-fragment-unknown-revision.xml) — **Отклонить.** Нет указанной ревизии.
+- [lesson-free-text-page.xml](lesson-free-text-page.xml) — **Отклонить.** Страница не может быть родителем задания.
 - [lesson-future-version.xml](lesson-future-version.xml) — **Отклонить.** Версия `2.1` не соответствует фиксированной версии `2.0`.
 - [lesson-header-under-exercise.xml](lesson-header-under-exercise.xml) — **Отклонить.** Родителем заголовка указан упражнение.
 - [lesson-header-under-fragment.xml](lesson-header-under-fragment.xml) — **Отклонить.** Родителем заголовка указан фрагмент.
@@ -69,6 +70,7 @@
 - [lesson-question-parent-p001.xml](lesson-question-parent-p001.xml) — **Отклонить.** Ссылка родителя на страницу.
 - [lesson-script-under-note.xml](lesson-script-under-note.xml) — **Отклонить.** Заметка не может быть родителем.
 - [lesson-settings-after-resources.xml](lesson-settings-after-resources.xml) — **Отклонить.** Настройки расположены после ресурсов и компетенций.
+- [lesson-statement-page.xml](lesson-statement-page.xml) — **Отклонить.** Страница не может быть родителем задания.
 - [lesson-step-fragment.xml](lesson-step-fragment.xml) — **Отклонить.** Родитель шага — фрагмент.
 - [lesson-step-nested.xml](lesson-step-nested.xml) — **Отклонить.** Один шаг вложен в другой.
 - [lesson-step-order.xml](lesson-step-order.xml) — **Отклонить.** Два шага занимают одну позицию в упражнении.

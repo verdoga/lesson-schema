@@ -9,6 +9,9 @@
 - [exercise-duplicate-source.xml](exercise-duplicate-source.xml) — **Отклонить.** Одна версия источника указана дважды.
 - [exercise-missing-state.xml](exercise-missing-state.xml) — **Отклонить.** У ноды нет состояния.
 - [exercise/](exercise/) — Состояние ноды «Упражнение».
+- [free-text-duplicate-revision.xml](free-text-duplicate-revision.xml) — **Отклонить.** Два состояния в одной ревизии.
+- [free-text-missing-state.xml](free-text-missing-state.xml) — **Отклонить.** Отсутствуют состояния.
+- [free-text/](free-text/) — Состояние свободного текста.
 - [header-duplicate-source.xml](header-duplicate-source.xml) — **Отклонить.** Одна версия источника указана дважды.
 - [header-empty.xml](header-empty.xml) — **Отклонить.** Пустое содержимое заголовка.
 - [header-missing-content.xml](header-missing-content.xml) — **Отклонить.** Пропущено содержимое заголовка.
@@ -62,6 +65,9 @@
 - [script-empty-title.xml](script-empty-title.xml) — **Отклонить.** Пустой заголовок запрещён.
 - [script-missing-content.xml](script-missing-content.xml) — **Отклонить.** В состоянии с родителем и позицией отсутствует содержимое.
 - [script-missing-state.xml](script-missing-state.xml) — **Отклонить.** Отсутствует обязательное состояние.
+- [statement-duplicate-revision.xml](statement-duplicate-revision.xml) — **Отклонить.** Два состояния в одной ревизии.
+- [statement-missing-state.xml](statement-missing-state.xml) — **Отклонить.** Отсутствуют состояния.
+- [statement/](statement/) — Состояние списка утверждений.
 - [step-missing-state.xml](step-missing-state.xml) — **Отклонить.** Шаг без состояния.
 - [step/](step/) — Состояние шага.
 - [text-comparison-settings-invalid-case-sensitive.xml](text-comparison-settings-invalid-case-sensitive.xml) — **Отклонить.** Недопустимое значение case-sensitive.

@@ -7,6 +7,8 @@
 - [example/](example/) — Состояние примера.
 - [exercise-history.xml](exercise-history.xml) — **Принять.** После удаления нода восстановлена на другой позиции.
 - [exercise/](exercise/) — Состояние ноды «Упражнение».
+- [free-text-history.xml](free-text-history.xml) — **Принять.** Удаление во второй ревизии.
+- [free-text/](free-text/) — Состояние свободного текста.
 - [header-history.xml](header-history.xml) — **Принять.** Удаление и восстановление заголовка.
 - [header-html.xml](header-html.xml) — **Принять.** Заголовок с форматированием.
 - [header-page.xml](header-page.xml) — **Принять.** Заголовок на странице.
@@ -33,6 +35,8 @@
 - [script-history.xml](script-history.xml) — **Принять.** После удаления нода восстановлена в третьей ревизии.
 - [script-page.xml](script-page.xml) — **Принять.** Расшифровка на странице без заголовка.
 - [script-title.xml](script-title.xml) — **Принять.** Указаны непустой заголовок и HTML.
+- [statement-history.xml](statement-history.xml) — **Принять.** Удаление во второй ревизии.
+- [statement/](statement/) — Состояние списка утверждений.
 - [step-history.xml](step-history.xml) — **Принять.** Шаг с заголовком и последующей записью об удалении.
 - [step/](step/) — Состояние шага.
 - [text-comparison-settings-disabled.xml](text-comparison-settings-disabled.xml) — **Принять.** Все параметры сравнения отключены.

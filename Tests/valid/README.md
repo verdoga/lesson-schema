@@ -9,6 +9,8 @@
 - [lesson-competencies.xml](lesson-competencies.xml) — **Принять.** Секция `competencies` следует за реестром ресурсов.
 - [lesson-description-under-exercise.xml](lesson-description-under-exercise.xml) — **Принять.** Описание внутри упражнения.
 - [lesson-fragment-content.xml](lesson-fragment-content.xml) — **Принять.** Все информационные ноды внутри фрагмента.
+- [lesson-free-text-exercise.xml](lesson-free-text-exercise.xml) — **Принять.** Задание внутри упражнения без шагов.
+- [lesson-free-text-step.xml](lesson-free-text-step.xml) — **Принять.** Задание внутри шага.
 - [lesson-instruction-under-exercise.xml](lesson-instruction-under-exercise.xml) — **Принять.** Инструкция внутри упражнения.
 - [lesson-media-exercise.xml](lesson-media-exercise.xml) — **Принять.** В упражнении есть инструкция, медиа и заметка. Описание и расшифровка ссылаются на медиа. Ревизия закреплена только у источника.
 - [lesson-media-forward.xml](lesson-media-forward.xml) — **Принять.** Родитель указан в реестре после расшифровки и описания.
@@ -22,6 +24,8 @@
 - [lesson-script-under-exercise.xml](lesson-script-under-exercise.xml) — **Принять.** Расшифровка внутри упражнения.
 - [lesson-settings.xml](lesson-settings.xml) — **Принять.** Настройки следуют за ревизиями перед ресурсами и компетенциями.
 - [lesson-sources.xml](lesson-sources.xml) — **Принять.** Источники следуют за ресурсами перед компетенциями.
+- [lesson-statement-exercise.xml](lesson-statement-exercise.xml) — **Принять.** Задание внутри упражнения без шагов.
+- [lesson-statement-step.xml](lesson-statement-step.xml) — **Принять.** Задание внутри шага.
 - [lesson-step-children.xml](lesson-step-children.xml) — **Принять.** Вставка, текст и описание ссылаются на шаг.
 - [lesson-steps.xml](lesson-steps.xml) — **Принять.** Упражнение с общей инструкцией и двумя шагами с разными проходными процентами.
 - [lesson-wordlist-under-exercise.xml](lesson-wordlist-under-exercise.xml) — **Принять.** Список внутри упражнения.

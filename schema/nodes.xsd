@@ -40,6 +40,18 @@
                     <xs:field xpath="@revision"/>
                 </xs:key>
             </xs:element>
+            <xs:element name="free-text" type="FreeTextNodeType">
+                <xs:key name="freeTextStateRevision">
+                    <xs:selector xpath="ll:state"/>
+                    <xs:field xpath="@revision"/>
+                </xs:key>
+            </xs:element>
+            <xs:element name="statement" type="StatementNodeType">
+                <xs:key name="statementStateRevision">
+                    <xs:selector xpath="ll:state"/>
+                    <xs:field xpath="@revision"/>
+                </xs:key>
+            </xs:element>
             <xs:element name="description" type="DescriptionNodeType">
                 <xs:key name="descriptionStateRevision">
                     <xs:selector xpath="ll:state"/>
