@@ -101,6 +101,15 @@
 - [lesson-unknown-source-resource.xml](lesson-unknown-source-resource.xml) — **Отклонить.** Ресурс отсутствует в реестре.
 - [lesson-unknown-source-revision.xml](lesson-unknown-source-revision.xml) — **Отклонить.** Ревизия источника отсутствует в реестре.
 - [lesson-unknown-state-revision.xml](lesson-unknown-state-revision.xml) — **Отклонить.** Атрибут `revision` у `state` ссылается на отсутствующую ревизию.
+- [lesson-variant-header.xml](lesson-variant-header.xml) — **Отклонить.** Заголовок размещён в ветви.
+- [lesson-variant-interactive.xml](lesson-variant-interactive.xml) — **Отклонить.** Устное задание размещено прямо в ветви.
+- [lesson-variant-nested.xml](lesson-variant-nested.xml) — **Отклонить.** Ветвь вложена в другую ветвь.
+- [lesson-variant-page.xml](lesson-variant-page.xml) — **Отклонить.** Ветвь размещена прямо на странице.
+- [lesson-variant-step.xml](lesson-variant-step.xml) — **Отклонить.** Шаг размещён прямо в ветви.
+- [lesson-variants-content.xml](lesson-variants-content.xml) — **Отклонить.** Текст размещён прямо в группе.
+- [lesson-variants-exercise.xml](lesson-variants-exercise.xml) — **Отклонить.** Группа размещена в упражнении.
+- [lesson-variants-nested.xml](lesson-variants-nested.xml) — **Отклонить.** Группа вариантов вложена в ветвь другой группы.
+- [lesson-variants-step.xml](lesson-variants-step.xml) — **Отклонить.** Родителем группы указан шаг.
 - [lesson-wordlist-under-media.xml](lesson-wordlist-under-media.xml) — **Отклонить.** Медиа не может быть родителем списка.
 - [lesson-wrong-root.xml](lesson-wrong-root.xml) — **Отклонить.** Корневой элемент `course` не объявлен в схеме.
 - [lesson-wrong-version.xml](lesson-wrong-version.xml) — **Отклонить.** Устаревшая версия `1.0` не соответствует обязательной версии `2.0`.

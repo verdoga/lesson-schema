@@ -67,6 +67,10 @@
     <xs:include schemaLocation="nodes/text/state.xsd"/>
     <xs:include schemaLocation="nodes/material.xsd"/>
     <xs:include schemaLocation="nodes/material/state.xsd"/>
+    <xs:include schemaLocation="nodes/variants.xsd"/>
+    <xs:include schemaLocation="nodes/variants/state.xsd"/>
+    <xs:include schemaLocation="nodes/variant.xsd"/>
+    <xs:include schemaLocation="nodes/variant/state.xsd"/>
     <xs:include schemaLocation="nodes/exercise.xsd"/>
     <xs:include schemaLocation="nodes/exercise/state.xsd"/>
     <xs:include schemaLocation="nodes/exercise/state/settings.xsd"/>

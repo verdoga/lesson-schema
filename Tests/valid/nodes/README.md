@@ -56,6 +56,10 @@
 - [text-comparison-settings-disabled.xml](text-comparison-settings-disabled.xml) — **Принять.** Все параметры сравнения отключены.
 - [text-history.xml](text-history.xml) — **Принять.** После удаления нода восстановлена на другой позиции.
 - [text/](text/) — Состояние ноды «Текст вне карточки».
+- [variant-history.xml](variant-history.xml) — **Принять.** Переименование ветви с сохранением ссылки на источник.
+- [variant/](variant/) — Состояние отдельного варианта.
+- [variants-history.xml](variants-history.xml) — **Принять.** Удаление группы со всеми потомками во второй ревизии.
+- [variants/](variants/) — Состояние группы вариантов.
 - [wordlist-history.xml](wordlist-history.xml) — **Принять.** Удаление и восстановление списка.
 - [wordlist/](wordlist/) — Состояния списка слов и выражений.
 - [README.md](README.md) — Описание содержимого этого каталога.

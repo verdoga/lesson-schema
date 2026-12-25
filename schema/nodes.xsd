@@ -22,6 +22,18 @@
                     <xs:field xpath="@revision"/>
                 </xs:key>
             </xs:element>
+            <xs:element name="variants" type="VariantsNodeType">
+                <xs:key name="variantsStateRevision">
+                    <xs:selector xpath="ll:state"/>
+                    <xs:field xpath="@revision"/>
+                </xs:key>
+            </xs:element>
+            <xs:element name="variant" type="VariantNodeType">
+                <xs:key name="variantStateRevision">
+                    <xs:selector xpath="ll:state"/>
+                    <xs:field xpath="@revision"/>
+                </xs:key>
+            </xs:element>
             <xs:element name="exercise" type="ExerciseNodeType">
                 <xs:key name="exerciseStateRevision">
                     <xs:selector xpath="ll:state"/>

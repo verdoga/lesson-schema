@@ -40,6 +40,7 @@
 - [lesson-statement-step.xml](lesson-statement-step.xml) — **Принять.** Задание внутри шага.
 - [lesson-step-children.xml](lesson-step-children.xml) — **Принять.** Вставка, текст и описание ссылаются на шаг.
 - [lesson-steps.xml](lesson-steps.xml) — **Принять.** Упражнение с общей инструкцией и двумя шагами с разными проходными процентами.
+- [lesson-variants-content.xml](lesson-variants-content.xml) — **Принять.** Упражнение с шагом в одной ветви, материал, описание и вставка в другой.
 - [lesson-wordlist-under-exercise.xml](lesson-wordlist-under-exercise.xml) — **Принять.** Список внутри упражнения.
 - [lesson.xml](lesson.xml) — **Принять.** Минимальный урок с одной ревизией и обязательными полями.
 - [meta-complete.xml](meta-complete.xml) — **Принять.** Заполнены все поля состояния метаданных.

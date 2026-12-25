@@ -100,6 +100,14 @@
 - [text-duplicate-source.xml](text-duplicate-source.xml) — **Отклонить.** Одна версия источника указана дважды.
 - [text-missing-state.xml](text-missing-state.xml) — **Отклонить.** У ноды нет состояния.
 - [text/](text/) — Состояние ноды «Текст вне карточки».
+- [variant-duplicate-revision.xml](variant-duplicate-revision.xml) — **Отклонить.** Два состояния ветви в одной ревизии.
+- [variant-duplicate-source.xml](variant-duplicate-source.xml) — **Отклонить.** Дважды указана одна версия источника для ветви.
+- [variant-missing-state.xml](variant-missing-state.xml) — **Отклонить.** Нет состояния ветви.
+- [variant/](variant/) — Состояние отдельного варианта.
+- [variants-duplicate-revision.xml](variants-duplicate-revision.xml) — **Отклонить.** Два состояния группы в одной ревизии.
+- [variants-duplicate-source.xml](variants-duplicate-source.xml) — **Отклонить.** Дважды указана одна версия источника для группы.
+- [variants-missing-state.xml](variants-missing-state.xml) — **Отклонить.** Нет состояния группы.
+- [variants/](variants/) — Состояние группы вариантов.
 - [wordlist-duplicate-source.xml](wordlist-duplicate-source.xml) — **Отклонить.** Одна версия источника указана дважды.
 - [wordlist-missing-state.xml](wordlist-missing-state.xml) — **Отклонить.** У списка нет состояния.
 - [wordlist/](wordlist/) — Состояния списка слов и выражений.

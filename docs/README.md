@@ -28,6 +28,7 @@
 - [statement.md](statement.md) — Режимы ответа и проверка утверждений.
 - [gap-fill.md](gap-fill.md) — Сборка текста и проверка пропусков.
 - [question.md](question.md) — Проверка однострочного ответа и начальные настройки вопроса.
+- [variants.md](variants.md) — Варианты материала и проверка активных ветвей.
 - [nodes.md](nodes.md) — Иерархия нод, отображение примеров и вставка фрагментов.
 - [formatted-text.md](formatted-text.md) — Обработка обычного текста и HTML.
 - [export.md](export.md) — Подготовка урока к экспорту.

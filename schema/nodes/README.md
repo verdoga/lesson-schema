@@ -47,6 +47,10 @@
 - [text-comparison-settings.xsd](text-comparison-settings.xsd) — Настройки сравнения текстовых ответов.
 - [text.xsd](text.xsd) — Текстовая нода.
 - [text/](text/) — Состояние ноды «Текст вне карточки».
+- [variant.xsd](variant.xsd) — Вариант учебного материала и история изменений.
+- [variant/](variant/) — Состояние отдельного варианта.
+- [variants.xsd](variants.xsd) — Группа вариантов и история изменений.
+- [variants/](variants/) — Состояние группы вариантов.
 - [wordlist.xsd](wordlist.xsd) — Список слов и выражений.
 - [wordlist/](wordlist/) — Состояния списка слов и выражений.
 - [README.md](README.md) — Описание содержимого этого каталога.

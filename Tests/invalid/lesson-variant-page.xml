@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<lesson xmlns="https://github.com/verdoga/lesson-schema" version="2.0">
+    <meta>
+        <document-id>A7F2</document-id>
+        <created-at>2026-03-15T10:30:00Z</created-at>
+        <state revision="1">
+            <title>At the hotel</title>
+            <language>en</language>
+        </state>
+    </meta>
+    <revisions>
+        <revision number="1" finalized="false">
+            <created-at>2026-03-15T10:30:00Z</created-at>
+            <updated-at>2026-03-15T14:25:00Z</updated-at>
+            <generator>Language Lesson Editor</generator>
+            <generator-version>1.2.0</generator-version>
+        </revision>
+    </revisions>
+    <pages>
+        <page id="p001">
+            <state revision="1">
+                <order>10</order>
+            </state>
+        </page>
+    </pages>
+    <nodes>
+        <variants id="n001">
+            <state revision="1">
+                <parent>p001</parent>
+                <order>10</order>
+            </state>
+        </variants>
+        <variant id="n002">
+            <state revision="1">
+                <parent>n001</parent>
+                <order>10</order>
+                <name>Student A</name>
+            </state>
+        </variant>
+        <variant id="n003">
+            <state revision="1">
+                <parent>n001</parent>
+                <order>20</order>
+                <name>Student B</name>
+            </state>
+        </variant>
+        <text id="n004">
+            <state revision="1">
+                <parent>n002</parent>
+                <order>10</order>
+                <content>Book a double room.</content>
+            </state>
+        </text>
+        <material id="n005">
+            <state revision="1">
+                <parent>n003</parent>
+                <order>10</order>
+                <content>Offer a room with a sea view.</content>
+            </state>
+        </material>
+        <variant id="n006">
+            <state revision="1">
+                <parent>p001</parent>
+                <order>30</order>
+                <name>Student C</name>
+            </state>
+        </variant>
+        <text id="n007">
+            <state revision="1">
+                <parent>n006</parent>
+                <order>10</order>
+                <content>Ask about breakfast.</content>
+            </state>
+        </text>
+    </nodes>
+</lesson>
