@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<lesson xmlns="https://github.com/verdoga/lesson-schema" version="2.0">
+    <meta>
+        <document-id>A7F2</document-id>
+        <created-at>2026-03-15T10:30:00Z</created-at>
+        <state revision="1">
+            <title>At the hotel</title>
+            <language>en</language>
+        </state>
+    </meta>
+    <revisions>
+        <revision number="1" finalized="false">
+            <created-at>2026-03-15T10:30:00Z</created-at>
+            <updated-at>2026-03-15T14:25:00Z</updated-at>
+            <generator>Language Lesson Editor</generator>
+            <generator-version>1.2.0</generator-version>
+        </revision>
+        <revision number="2" finalized="false">
+            <created-at>2026-03-15T10:30:00Z</created-at>
+            <updated-at>2026-03-15T14:25:00Z</updated-at>
+            <generator>Language Lesson Editor</generator>
+            <generator-version>1.2.0</generator-version>
+        </revision>
+    </revisions>
+    <resources>
+        <resource id="r001">
+            <state revision="1">
+                <name>Диалог</name>
+                <original-name>dialogue.mp4</original-name>
+                <type>video</type>
+                <media-type>video/mp4</media-type>
+                <size>1843200</size>
+                <hash>6ed8919ce20490a5e3ad8630a4fab69475297abd07db73918dd5f36fcfaeb11b</hash>
+                <path>resources/6ed8919ce20490a5e3ad8630a4fab69475297abd07db73918dd5f36fcfaeb11b.mp4</path>
+            </state>
+        </resource>
+    </resources>
+    <sources>
+        <source id="s001">
+            <state revision="1">
+                <resource ref="r001" revision="1"/>
+            </state>
+        </source>
+    </sources>
+    <pages>
+        <page id="p001">
+            <state revision="1">
+                <order>10</order>
+            </state>
+        </page>
+    </pages>
+    <nodes>
+        <exercise id="n001">
+            <state revision="1">
+                <parent>p001</parent>
+                <order>10</order>
+                <title>Разговор в гостинице</title>
+                <settings>
+                    <step-mode>require-success</step-mode>
+                    <passing-percent>50</passing-percent>
+                    <hint-visibility>on-failure</hint-visibility>
+                    <show-correct-answers>true</show-correct-answers>
+                    <show-errors>true</show-errors>
+                    <allow-partial-submission>false</allow-partial-submission>
+                    <retry-mode>preserve</retry-mode>
+                </settings>
+            </state>
+        </exercise>
+        <step id="n002">
+            <state revision="1">
+                <parent>n001</parent>
+                <order>10</order>
+                <title>Заселение</title>
+                <settings>
+                    <passing-percent>50</passing-percent>
+                </settings>
+            </state>
+        </step>
+        <speaking id="n003">
+            <state revision="1">
+                <parent>n002</parent>
+                <order>20</order>
+                <source ref="s001" revision="1"/>
+                <settings>
+                    <mode>group</mode>
+                    <swap-roles>false</swap-roles>
+                    <trainer-mode>disabled</trainer-mode>
+                </settings>
+            </state>
+            <state revision="2" deleted="true"/>
+        </speaking>
+    </nodes>
+</lesson>

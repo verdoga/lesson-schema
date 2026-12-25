@@ -166,6 +166,7 @@
         </xs:keyref>
         <xs:keyref name="interactiveParentRef" refer="ll:interactiveParentId">
             <xs:selector xpath="ll:nodes/ll:question/ll:state/ll:parent
+                | ll:nodes/ll:speaking/ll:state/ll:parent
                 | ll:nodes/ll:gap-fill/ll:state/ll:parent
                 | ll:nodes/ll:free-text/ll:state/ll:parent
                 | ll:nodes/ll:statement/ll:state/ll:parent
@@ -192,7 +193,8 @@
             <xs:field xpath="."/>
         </xs:keyref>
         <xs:keyref name="mediaResourceRef" refer="ll:resourceId">
-            <xs:selector xpath="ll:nodes/ll:media/ll:state/ll:content/ll:resource"/>
+            <xs:selector xpath="ll:nodes/ll:media/ll:state/ll:content/ll:resource
+                | ll:nodes/ll:speaking/ll:state/ll:content/ll:dialogue/ll:item/ll:resource"/>
             <xs:field xpath="@ref"/>
         </xs:keyref>
         <xs:unique name="nodeOrder">

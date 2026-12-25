@@ -6,6 +6,7 @@
 
 - [identifiers.md](identifiers.md) — Выдача и сохранение идентификаторов.
 - [revisions.md](revisions.md) — Создание, редактирование и финализация ревизий.
+- [speaking.md](speaking.md) — Устная работа, роли и тренировка.
 - [states.md](states.md) — Выбор состояния, наследование и удаление.
 - [restoration.md](restoration.md) — Полный и выборочный откат.
 - [ordering.md](ordering.md) — Позиции объектов и проверка конфликтов.

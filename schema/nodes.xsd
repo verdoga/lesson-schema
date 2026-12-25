@@ -40,6 +40,12 @@
                     <xs:field xpath="@revision"/>
                 </xs:key>
             </xs:element>
+            <xs:element name="speaking" type="SpeakingNodeType">
+                <xs:key name="speakingStateRevision">
+                    <xs:selector xpath="ll:state"/>
+                    <xs:field xpath="@revision"/>
+                </xs:key>
+            </xs:element>
             <xs:element name="gap-fill" type="GapFillNodeType">
                 <xs:key name="gapFillStateRevision">
                     <xs:selector xpath="ll:state"/>

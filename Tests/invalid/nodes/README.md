@@ -83,6 +83,9 @@
 - [single-choice-duplicate-revision.xml](single-choice-duplicate-revision.xml) — **Отклонить.** Два состояния одной ревизии.
 - [single-choice-missing-state.xml](single-choice-missing-state.xml) — **Отклонить.** Нет состояния.
 - [single-choice/](single-choice/) — Состояние задания с одиночным выбором.
+- [speaking-duplicate-revision.xml](speaking-duplicate-revision.xml) — **Отклонить.** Два состояния одной ревизии.
+- [speaking-duplicate-source.xml](speaking-duplicate-source.xml) — **Отклонить.** Повторяется ссылка на версию источника.
+- [speaking/](speaking/) — Устная работа.
 - [statement-duplicate-revision.xml](statement-duplicate-revision.xml) — **Отклонить.** Два состояния в одной ревизии.
 - [statement-missing-state.xml](statement-missing-state.xml) — **Отклонить.** Отсутствуют состояния.
 - [statement/](statement/) — Состояние списка утверждений.

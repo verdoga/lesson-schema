@@ -47,6 +47,8 @@
 - [script-title.xml](script-title.xml) — **Принять.** Указаны непустой заголовок и HTML.
 - [single-choice-history.xml](single-choice-history.xml) — **Принять.** Удаление во второй ревизии.
 - [single-choice/](single-choice/) — Состояние задания с одиночным выбором.
+- [speaking-history.xml](speaking-history.xml) — **Принять.** Удаление во второй ревизии после работы с источником.
+- [speaking/](speaking/) — Устная работа.
 - [statement-history.xml](statement-history.xml) — **Принять.** Удаление во второй ревизии.
 - [statement/](statement/) — Состояние списка утверждений.
 - [step-history.xml](step-history.xml) — **Принять.** Шаг с заголовком и последующей записью об удалении.

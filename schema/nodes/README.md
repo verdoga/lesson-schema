@@ -38,6 +38,8 @@
 - [script.xsd](script.xsd) — Расшифровка.
 - [single-choice.xsd](single-choice.xsd) — Задание с одиночным выбором и его история.
 - [single-choice/](single-choice/) — Состояние задания с одиночным выбором.
+- [speaking.xsd](speaking.xsd) — Устное задание и история его состояний.
+- [speaking/](speaking/) — Устная работа.
 - [statement.xsd](statement.xsd) — Список утверждений и история изменений.
 - [statement/](statement/) — Состояние списка утверждений.
 - [step.xsd](step.xsd) — Шаг упражнения.

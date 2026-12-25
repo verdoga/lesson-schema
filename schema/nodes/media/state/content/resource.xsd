@@ -9,6 +9,8 @@
 
     <xs:complexType name="MediaResourceType">
         <xs:attribute name="ref" type="ResourceIdType" use="required"/>
+        <xs:attribute name="from" type="TimecodeType"/>
+        <xs:attribute name="to" type="TimecodeType"/>
     </xs:complexType>
 
 </xs:schema>

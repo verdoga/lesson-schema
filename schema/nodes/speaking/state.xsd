@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns="https://github.com/verdoga/lesson-schema"
+    xmlns:ll="https://github.com/verdoga/lesson-schema"
+    targetNamespace="https://github.com/verdoga/lesson-schema"
+    elementFormDefault="qualified"
+    attributeFormDefault="unqualified">
+
+    <xs:complexType name="SpeakingStateType">
+        <xs:complexContent>
+            <xs:extension base="NodeStateType">
+                <xs:sequence minOccurs="0">
+                    <xs:group ref="NodeFields"/>
+                    <xs:element name="settings" type="SpeakingSettingsType"/>
+                    <xs:element name="content" type="SpeakingContentType" minOccurs="0">
+                        <xs:key name="speakingRoleId">
+                            <xs:selector xpath="ll:roles/ll:item"/>
+                            <xs:field xpath="@id"/>
+                        </xs:key>
+                        <xs:keyref name="speakingRoleRef" refer="ll:speakingRoleId">
+                            <xs:selector xpath="ll:dialogue/ll:item"/>
+                            <xs:field xpath="@role-id"/>
+                        </xs:keyref>
+                    </xs:element>
+                </xs:sequence>
+            </xs:extension>
+        </xs:complexContent>
+    </xs:complexType>
+
+</xs:schema>
