@@ -12,6 +12,8 @@
 - [include/](include/) — Состояние вставки.
 - [instruction.xsd](instruction.xsd) — Инструкция.
 - [interactive-settings.xsd](interactive-settings.xsd) — Автопроверка и стоимость ответа.
+- [matching.xsd](matching.xsd) — Задание на установление соответствий и его история.
+- [matching/](matching/) — Состояние задания на соответствие.
 - [material.xsd](material.xsd) — Учебный материал.
 - [material/](material/) — Состояние ноды «Учебный материал».
 - [media.xsd](media.xsd) — Медиаматериал.

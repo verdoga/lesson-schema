@@ -17,6 +17,8 @@
 - [instruction-history.xml](instruction-history.xml) — **Принять.** После удаления нода восстановлена в третьей ревизии.
 - [instruction-page.xml](instruction-page.xml) — **Принять.** Инструкция на странице без заголовка.
 - [interactive-settings-disabled.xml](interactive-settings-disabled.xml) — **Принять.** Эталоны сохранены при отключённой проверке.
+- [matching-history.xml](matching-history.xml) — **Принять.** Удаление во второй ревизии.
+- [matching/](matching/) — Состояние задания на соответствие.
 - [material-history.xml](material-history.xml) — **Принять.** После удаления нода восстановлена на другой позиции.
 - [material/](material/) — Состояние ноды «Учебный материал».
 - [media-history.xml](media-history.xml) — **Принять.** После удаления нода восстановлена в третьей ревизии.

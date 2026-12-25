@@ -64,6 +64,12 @@
                     <xs:field xpath="@revision"/>
                 </xs:key>
             </xs:element>
+            <xs:element name="matching" type="MatchingNodeType">
+                <xs:key name="matchingStateRevision">
+                    <xs:selector xpath="ll:state"/>
+                    <xs:field xpath="@revision"/>
+                </xs:key>
+            </xs:element>
             <xs:element name="description" type="DescriptionNodeType">
                 <xs:key name="descriptionStateRevision">
                     <xs:selector xpath="ll:state"/>

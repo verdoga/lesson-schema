@@ -19,6 +19,7 @@
 - [competencies.md](competencies.md) — Привязки к справочнику Moodle и действия при завершении.
 - [exercises.md](exercises.md) — Переход между шагами, пороги успеха, повторные попытки, подсказки и ключи.
 - [free-text.md](free-text.md) — Начальный текст и ограничения объёма ответа.
+- [matching.md](matching.md) — Сопоставление элементов с категориями и расчёт результата.
 - [multi-choice.md](multi-choice.md) — Проверка полного набора вариантов.
 - [single-choice.md](single-choice.md) — Проверка одиночного выбора и перемешивание вариантов.
 - [statement.md](statement.md) — Режимы ответа и проверка утверждений.

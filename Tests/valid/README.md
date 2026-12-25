@@ -12,6 +12,8 @@
 - [lesson-free-text-exercise.xml](lesson-free-text-exercise.xml) — **Принять.** Задание внутри упражнения без шагов.
 - [lesson-free-text-step.xml](lesson-free-text-step.xml) — **Принять.** Задание внутри шага.
 - [lesson-instruction-under-exercise.xml](lesson-instruction-under-exercise.xml) — **Принять.** Инструкция внутри упражнения.
+- [lesson-matching-exercise.xml](lesson-matching-exercise.xml) — **Принять.** Задание в упражнении без шагов.
+- [lesson-matching-step.xml](lesson-matching-step.xml) — **Принять.** Задание внутри шага.
 - [lesson-media-exercise.xml](lesson-media-exercise.xml) — **Принять.** В упражнении есть инструкция, медиа и заметка. Описание и расшифровка ссылаются на медиа. Ревизия закреплена только у источника.
 - [lesson-media-forward.xml](lesson-media-forward.xml) — **Принять.** Родитель указан в реестре после расшифровки и описания.
 - [lesson-media-under-exercise.xml](lesson-media-under-exercise.xml) — **Принять.** Медиа внутри упражнения.
