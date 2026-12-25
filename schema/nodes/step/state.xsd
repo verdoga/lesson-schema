@@ -13,6 +13,7 @@
                 <xs:sequence minOccurs="0">
                     <xs:group ref="NodeFields"/>
                     <xs:element name="title" type="NonBlankStringType"/>
+                    <xs:element name="short-name" type="NonBlankStringType" minOccurs="0"/>
                     <xs:element name="settings" type="StepSettingsType"/>
                     <xs:element name="content" type="ExerciseContentType" minOccurs="0"/>
                 </xs:sequence>

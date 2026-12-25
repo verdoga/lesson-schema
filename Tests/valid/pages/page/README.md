@@ -4,4 +4,5 @@
 - [state-hidden.xml](state-hidden.xml) — **Принять.** Скрытая страница имеет позицию.
 - [state-minimal.xml](state-minimal.xml) — **Принять.** В состоянии указана только позиция.
 - [state-order-independent.xml](state-order-independent.xml) — **Принять.** Видимость указана перед позицией.
+- [state-short-name.xml](state-short-name.xml) — **Принять.** Краткое название страницы.
 - [README.md](README.md) — Описание содержимого этого каталога.

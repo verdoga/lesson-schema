@@ -8,4 +8,6 @@
 - [state-invalid-order.xml](state-invalid-order.xml) — **Отклонить.** Позиция равна нулю.
 - [state-missing-order.xml](state-missing-order.xml) — **Отклонить.** Указана видимость без позиции.
 - [state-missing-revision.xml](state-missing-revision.xml) — **Отклонить.** Нет номера ревизии.
+- [state-short-name-duplicate.xml](state-short-name-duplicate.xml) — **Отклонить.** Повтор краткого названия страницы.
+- [state-short-name-empty.xml](state-short-name-empty.xml) — **Отклонить.** Пустое краткое название страницы.
 - [README.md](README.md) — Описание содержимого этого каталога.

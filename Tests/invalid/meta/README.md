@@ -20,5 +20,7 @@
 - [state-missing-language.xml](state-missing-language.xml) — **Отклонить.** Отсутствует обязательное поле `language`.
 - [state-missing-revision.xml](state-missing-revision.xml) — **Отклонить.** Отсутствует обязательный атрибут `revision`.
 - [state-missing-title.xml](state-missing-title.xml) — **Отклонить.** Отсутствует обязательное поле `title`.
+- [state-short-name-duplicate.xml](state-short-name-duplicate.xml) — **Отклонить.** Повтор краткого названия урока.
+- [state-short-name-empty.xml](state-short-name-empty.xml) — **Отклонить.** Пустое краткое название урока.
 - [state/](state/) — Проверки кода языка.
 - [README.md](README.md) — Описание содержимого этого каталога.

@@ -10,6 +10,7 @@
     <xs:complexType name="PageStateType">
         <xs:all minOccurs="0">
             <xs:element name="order" type="OrderType"/>
+            <xs:element name="short-name" type="NonBlankStringType" minOccurs="0"/>
             <xs:element name="hidden" type="StrictBooleanType" minOccurs="0"/>
         </xs:all>
 

@@ -10,6 +10,7 @@
     <xs:complexType name="MetaStateType">
         <xs:all>
             <xs:element name="title" type="NonBlankStringType"/>
+            <xs:element name="short-name" type="NonBlankStringType" minOccurs="0"/>
             <xs:element name="subtitle" type="NonBlankStringType" minOccurs="0"/>
             <xs:element name="description" type="NonBlankStringType" minOccurs="0"/>
             <xs:element name="language" type="MetaLanguageType"/>
