@@ -1,9 +1,7 @@
 # Оценивание, завершение и теги
 
-Редактор проверяет наличие `maximum` при `points`, ограничение `passing-grade` значением `maximum` и совместимость условий завершения с оцениванием. Ручная проверка и взаимопроверка на баллы не влияют.
-
-- [completion-mode.xsd](completion-mode.xsd) — `none` отключает отслеживание, `manual` позволяет ученику отметить выполнение, `automatic` требует выполнения всех включённых условий.
-- [completion.xsd](completion.xsd) — Обязательный `mode` и четыре условия — просмотр (`require-view`), получение оценки (`require-grade`), проходной балл (`require-passing-grade`), достижение конца урока (`require-end`). Допустимы `true` и `false`. Пропущенные условия считаются выключенными.
-- [grading-type.xsd](grading-type.xsd) — `none` отключает оценивание, `points` включает оценивание в баллах по результатам автопроверки.
-- [grading.xsd](grading.xsd) — Обязательный `type`, положительный целый максимум `maximum` и необязательный целый проходной балл `passing-grade` от нуля.
+- [completion-mode.xsd](completion-mode.xsd) — Режим отслеживания выполнения.
+- [completion.xsd](completion.xsd) — Условия завершения активности.
+- [grading-type.xsd](grading-type.xsd) — Вид оценивания.
+- [grading.xsd](grading.xsd) — Параметры оценки.
 - [README.md](README.md) — Описание содержимого этого каталога.

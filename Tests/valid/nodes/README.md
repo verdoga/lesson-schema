@@ -12,7 +12,7 @@
 - [media-history.xml](media-history.xml) — **Принять.** После удаления нода восстановлена в третьей ревизии.
 - [media-page.xml](media-page.xml) — **Принять.** Медиа на странице без заголовка.
 - [media/](media/) — Состояние медиа.
-- [node-fields-hidden.xml](node-fields-hidden.xml) — **Принять.** Скрытая нода сохраняет позицию.
+- [node-fields-hidden.xml](node-fields-hidden.xml) — **Принять.** У скрытой ноды заданы родитель и позиция.
 - [node-id-large.xml](node-id-large.xml) — **Принять.** Номер ноды может превышать 999.
 - [node-source-pinned.xml](node-source-pinned.xml) — **Принять.** Состояние третьей ревизии использует первые ревизии двух источников.
 - [node-source-versions.xml](node-source-versions.xml) — **Принять.** В одной ноде допустимы разные версии одного источника.

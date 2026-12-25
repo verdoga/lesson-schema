@@ -4,7 +4,7 @@
 - [date-time-timezone-offset.xml](date-time-timezone-offset.xml) — **Принять.** Даты ревизии содержат смещение часового пояса.
 - [date-time-timezone-updated-at-fractional.xml](date-time-timezone-updated-at-fractional.xml) — **Принять.** Время обновления содержит доли секунды.
 - [file-name-unicode.xml](file-name-unicode.xml) — **Принять.** Исходное имя содержит кириллицу и пробел.
-- [formatted-text-default.xml](formatted-text-default.xml) — **Принять.** Пропущенный формат означает обычный текст.
+- [formatted-text-default.xml](formatted-text-default.xml) — **Принять.** Текст без атрибута формата.
 - [formatted-text-escaped.xml](formatted-text-escaped.xml) — **Принять.** Разметка передана экранированной строкой.
 - [media-type-suffix.xml](media-type-suffix.xml) — **Принять.** Допускается MIME-тип `image/svg+xml`.
 - [non-blank-string-description-multiline.xml](non-blank-string-description-multiline.xml) — **Принять.** Описание занимает несколько строк.

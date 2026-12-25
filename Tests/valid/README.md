@@ -2,7 +2,7 @@
 
 - [.gitkeep](.gitkeep) — Служебный файл для сохранения каталога в Git. В проверке XML не участвует.
 - [competencies-frameworks.xml](competencies-frameworks.xml) — **Принять.** Одинаковые коды компетенций допустимы в разных справочниках.
-- [competencies-history.xml](competencies-history.xml) — **Принять.** Ревизия 2 наследует обе привязки. В ревизии 3 аудирование снято, грамматика сохранена с прежним порядком.
+- [competencies-history.xml](competencies-history.xml) — **Принять.** Две привязки с разными наборами ревизий и записью об удалении одной из них.
 - [competencies/](competencies/) — Привязки компетенций и их независимые истории изменений.
 - [lesson-competencies.xml](lesson-competencies.xml) — **Принять.** Секция `competencies` следует за реестром ресурсов.
 - [lesson-description-under-exercise.xml](lesson-description-under-exercise.xml) — **Принять.** Описание внутри упражнения.
@@ -20,18 +20,18 @@
 - [lesson-wordlist-under-exercise.xml](lesson-wordlist-under-exercise.xml) — **Принять.** Список внутри упражнения.
 - [lesson.xml](lesson.xml) — **Принять.** Минимальный урок с одной ревизией и обязательными полями.
 - [meta-complete.xml](meta-complete.xml) — **Принять.** Заполнены все поля состояния метаданных.
-- [meta-inheritance.xml](meta-inheritance.xml) — **Принять.** Вторая ревизия наследует первое состояние. В третьей меняется заголовок и исчезает подзаголовок.
+- [meta-inheritance.xml](meta-inheritance.xml) — **Принять.** Состояния ревизий 1 и 3, второе без подзаголовка.
 - [meta/](meta/) — Проверки идентификатора и состава состояния метаданных.
 - [nodes-history.xml](nodes-history.xml) — **Принять.** Упражнение перенесено на другую страницу без изменения дочерней ноды.
 - [nodes/](nodes/) — Проверки общих полей и отдельных типов нод.
-- [pages-history.xml](pages-history.xml) — **Принять.** В ревизии 3 скрытая страница меняет позицию, её прежнюю позицию занимает новая страница. Вторая страница сохраняет своё состояние.
+- [pages-history.xml](pages-history.xml) — **Принять.** В одной ревизии у скрытой и новой страниц разные позиции.
 - [pages/](pages/) — Проверки идентификаторов страниц и истории состояний.
 - [resources-linked.xml](resources-linked.xml) — **Принять.** Аудио ссылается на субтитры VTT и расшифровку TXT в том же реестре.
 - [resources-minimal.xml](resources-minimal.xml) — **Принять.** Один ресурс с обязательными полями.
 - [resources/](resources/) — Реестр ресурсов и идентификаторы.
 - [revisions-history.xml](revisions-history.xml) — **Принять.** При полном откате в ревизии 3 записано отдельное состояние с содержимым ревизии 1.
 - [revisions/](revisions/) — Проверки полей и номеров ревизий.
-- [settings-history.xml](settings-history.xml) — **Принять.** Ревизия 2 наследует настройки первой. Ревизия 3 отключает оценивание, требует дойти до конца и снимает теги.
+- [settings-history.xml](settings-history.xml) — **Принять.** Настройки ревизий 1 и 3 с разным составом подразделов.
 - [settings/](settings/) — Состояния настроек активности.
 - [sources-history.xml](sources-history.xml) — **Принять.** Два источника используют один ресурс. Первый восстановлен в ревизии 3 со ссылкой на ревизию 1 ресурса.
 - [sources/](sources/) — Проверки реестра источников упражнений.
