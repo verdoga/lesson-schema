@@ -24,4 +24,6 @@
 - [script-title.xml](script-title.xml) — **Принять.** Указаны непустой заголовок и HTML.
 - [text-history.xml](text-history.xml) — **Принять.** После удаления нода восстановлена на другой позиции.
 - [text/](text/) — Состояние ноды «Текст вне карточки».
+- [wordlist-history.xml](wordlist-history.xml) — **Принять.** Удаление и восстановление списка.
+- [wordlist/](wordlist/) — Состояния списка слов и выражений.
 - [README.md](README.md) — Описание содержимого этого каталога.

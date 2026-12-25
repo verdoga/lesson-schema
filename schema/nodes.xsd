@@ -58,6 +58,12 @@
                     <xs:field xpath="@revision"/>
                 </xs:key>
             </xs:element>
+            <xs:element name="wordlist" type="WordlistNodeType">
+                <xs:key name="wordlistStateRevision">
+                    <xs:selector xpath="ll:state"/>
+                    <xs:field xpath="@revision"/>
+                </xs:key>
+            </xs:element>
         </xs:choice>
     </xs:complexType>
 

@@ -68,6 +68,7 @@
 - [lesson-unknown-source-resource.xml](lesson-unknown-source-resource.xml) — **Отклонить.** Ресурс отсутствует в реестре.
 - [lesson-unknown-source-revision.xml](lesson-unknown-source-revision.xml) — **Отклонить.** Ревизия источника отсутствует в реестре.
 - [lesson-unknown-state-revision.xml](lesson-unknown-state-revision.xml) — **Отклонить.** Атрибут `revision` у `state` ссылается на отсутствующую ревизию.
+- [lesson-wordlist-under-media.xml](lesson-wordlist-under-media.xml) — **Отклонить.** Медиа не может быть родителем списка.
 - [lesson-wrong-root.xml](lesson-wrong-root.xml) — **Отклонить.** Корневой элемент `course` не объявлен в схеме.
 - [lesson-wrong-version.xml](lesson-wrong-version.xml) — **Отклонить.** Устаревшая версия `1.0` не соответствует обязательной версии `2.0`.
 - [meta-duplicate-created-at.xml](meta-duplicate-created-at.xml) — **Отклонить.** Поле `created-at` повторяется, допустимо только одно вхождение.
@@ -92,6 +93,7 @@
 - [nodes-duplicate-note-revision.xml](nodes-duplicate-note-revision.xml) — **Отклонить.** Повтор номера ревизии в одной ноде.
 - [nodes-duplicate-script-revision.xml](nodes-duplicate-script-revision.xml) — **Отклонить.** Повтор номера ревизии в одной ноде.
 - [nodes-duplicate-text-revision.xml](nodes-duplicate-text-revision.xml) — **Отклонить.** Два состояния одной ноды ссылаются на одну ревизию.
+- [nodes-duplicate-wordlist-revision.xml](nodes-duplicate-wordlist-revision.xml) — **Отклонить.** Номер ревизии списка повторяется.
 - [nodes-empty.xml](nodes-empty.xml) — **Отклонить.** В разделе нет ни одной ноды.
 - [nodes-unknown.xml](nodes-unknown.xml) — **Отклонить.** Тип ноды не объявлен.
 - [nodes/](nodes/) — Проверки общих полей и отдельных типов нод.

@@ -71,6 +71,9 @@
     <xs:include schemaLocation="nodes/media/state.xsd"/>
     <xs:include schemaLocation="nodes/media/state/content.xsd"/>
     <xs:include schemaLocation="nodes/media/state/content/resource.xsd"/>
+    <xs:include schemaLocation="nodes/wordlist.xsd"/>
+    <xs:include schemaLocation="nodes/wordlist/state.xsd"/>
+    <xs:include schemaLocation="nodes/wordlist/state/content.xsd"/>
     <xs:include schemaLocation="types/date-time-timezone.xsd"/>
     <xs:include schemaLocation="types/text-format.xsd"/>
     <xs:include schemaLocation="types/formatted-text.xsd"/>

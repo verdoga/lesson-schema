@@ -45,4 +45,7 @@
 - [text-duplicate-source.xml](text-duplicate-source.xml) — **Отклонить.** Одна версия источника указана дважды.
 - [text-missing-state.xml](text-missing-state.xml) — **Отклонить.** У ноды нет состояния.
 - [text/](text/) — Состояние ноды «Текст вне карточки».
+- [wordlist-duplicate-source.xml](wordlist-duplicate-source.xml) — **Отклонить.** Одна версия источника указана дважды.
+- [wordlist-missing-state.xml](wordlist-missing-state.xml) — **Отклонить.** У списка нет состояния.
+- [wordlist/](wordlist/) — Состояния списка слов и выражений.
 - [README.md](README.md) — Описание содержимого этого каталога.
