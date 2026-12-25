@@ -14,7 +14,7 @@
                 <xs:sequence minOccurs="0">
                     <xs:group ref="NodeFields"/>
                     <xs:element name="settings" type="ChoiceSettingsType"/>
-                    <xs:element name="content" type="MatchingContentType">
+                    <xs:element name="content" type="CategorizedContentType">
                         <xs:key name="matchingCategoryId">
                             <xs:selector xpath="ll:categories/ll:item"/>
                             <xs:field xpath="@id"/>

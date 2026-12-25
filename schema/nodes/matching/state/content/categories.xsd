@@ -7,9 +7,9 @@
     elementFormDefault="qualified"
     attributeFormDefault="unqualified">
 
-    <xs:complexType name="MatchingCategoriesType">
+    <xs:complexType name="CategorizedCategoriesType">
         <xs:sequence>
-            <xs:element name="item" type="MatchingCategoryType" minOccurs="2" maxOccurs="unbounded"/>
+            <xs:element name="item" type="CategorizedCategoryType" minOccurs="2" maxOccurs="unbounded"/>
         </xs:sequence>
     </xs:complexType>
 

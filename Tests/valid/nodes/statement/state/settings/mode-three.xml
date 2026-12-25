@@ -68,13 +68,11 @@
                     <shuffle>true</shuffle>
                 </settings>
                 <content>
-                    <item>
+                    <item expected="true">
                         <value>London stands on the Thames.</value>
-                        <answer>true</answer>
                     </item>
-                    <item>
+                    <item expected="not-defined">
                         <value>John visited London last summer.</value>
-                        <answer>not-defined</answer>
                     </item>
                 </content>
             </state>

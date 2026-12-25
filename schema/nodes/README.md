@@ -7,6 +7,8 @@
 - [exercise/](exercise/) — Состояние ноды «Упражнение».
 - [free-text.xsd](free-text.xsd) — Свободный текст и история изменений.
 - [free-text/](free-text/) — Состояние свободного текста.
+- [grouping.xsd](grouping.xsd) — Группировка и история изменений.
+- [grouping/](grouping/) — Состояние задания на группировку.
 - [header.xsd](header.xsd) — Заголовок на странице.
 - [include.xsd](include.xsd) — Вставка фрагмента.
 - [include/](include/) — Состояние вставки.
@@ -27,6 +29,8 @@
 - [node-state.xsd](node-state.xsd) — Общие атрибуты состояния ноды.
 - [node.xsd](node.xsd) — Базовый тип ноды.
 - [note.xsd](note.xsd) — Заметка.
+- [ordering.xsd](ordering.xsd) — Упорядочивание и история изменений.
+- [ordering/](ordering/) — Состояние задания на упорядочивание.
 - [question.xsd](question.xsd) — Вопрос и его история.
 - [question/](question/) — Состояние вопроса.
 - [script.xsd](script.xsd) — Расшифровка.

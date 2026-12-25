@@ -12,6 +12,9 @@
 - [free-text-duplicate-revision.xml](free-text-duplicate-revision.xml) — **Отклонить.** Два состояния в одной ревизии.
 - [free-text-missing-state.xml](free-text-missing-state.xml) — **Отклонить.** Отсутствуют состояния.
 - [free-text/](free-text/) — Состояние свободного текста.
+- [grouping-duplicate-revision.xml](grouping-duplicate-revision.xml) — **Отклонить.** Два состояния одной ревизии.
+- [grouping-missing-state.xml](grouping-missing-state.xml) — **Отклонить.** Нет состояния.
+- [grouping/](grouping/) — Состояние задания на группировку.
 - [header-duplicate-source.xml](header-duplicate-source.xml) — **Отклонить.** Одна версия источника указана дважды.
 - [header-empty.xml](header-empty.xml) — **Отклонить.** Пустое содержимое заголовка.
 - [header-missing-content.xml](header-missing-content.xml) — **Отклонить.** Пропущено содержимое заголовка.
@@ -64,6 +67,9 @@
 - [note-empty-title.xml](note-empty-title.xml) — **Отклонить.** Пустой заголовок запрещён.
 - [note-missing-content.xml](note-missing-content.xml) — **Отклонить.** В состоянии с родителем и позицией отсутствует содержимое.
 - [note-missing-state.xml](note-missing-state.xml) — **Отклонить.** Отсутствует обязательное состояние.
+- [ordering-duplicate-revision.xml](ordering-duplicate-revision.xml) — **Отклонить.** Два состояния одной ревизии.
+- [ordering-missing-state.xml](ordering-missing-state.xml) — **Отклонить.** Нет состояния.
+- [ordering/](ordering/) — Состояние задания на упорядочивание.
 - [question-duplicate-revision.xml](question-duplicate-revision.xml) — **Отклонить.** Два состояния в одной ревизии.
 - [question-missing-state.xml](question-missing-state.xml) — **Отклонить.** Нет состояния.
 - [question/](question/) — Состояние вопроса.

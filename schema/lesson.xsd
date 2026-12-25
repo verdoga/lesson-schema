@@ -170,7 +170,9 @@
                 | ll:nodes/ll:statement/ll:state/ll:parent
                 | ll:nodes/ll:single-choice/ll:state/ll:parent
                 | ll:nodes/ll:multi-choice/ll:state/ll:parent
-                | ll:nodes/ll:matching/ll:state/ll:parent"/>
+                | ll:nodes/ll:matching/ll:state/ll:parent
+                | ll:nodes/ll:ordering/ll:state/ll:parent
+                | ll:nodes/ll:grouping/ll:state/ll:parent"/>
             <xs:field xpath="."/>
         </xs:keyref>
         <xs:keyref name="includeParentRef" refer="ll:nodeContainer">

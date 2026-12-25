@@ -7,7 +7,7 @@
     elementFormDefault="qualified"
     attributeFormDefault="unqualified">
 
-    <xs:complexType name="MatchingItemType">
+    <xs:complexType name="CategorizedItemType">
         <xs:sequence>
             <xs:element name="value" type="FormattedTextType"/>
             <xs:element name="hint" type="FormattedTextType" minOccurs="0"/>

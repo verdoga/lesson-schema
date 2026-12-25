@@ -68,8 +68,7 @@
                     <shuffle>false</shuffle>
                 </settings>
                 <content>
-                    <item>
-                        <answer>true</answer>
+                    <item expected="true">
                     </item>
                 </content>
             </state>

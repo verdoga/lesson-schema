@@ -7,10 +7,10 @@
     elementFormDefault="qualified"
     attributeFormDefault="unqualified">
 
-    <xs:complexType name="MatchingContentType">
+    <xs:complexType name="CategorizedContentType">
         <xs:sequence>
-            <xs:element name="items" type="MatchingItemsType"/>
-            <xs:element name="categories" type="MatchingCategoriesType"/>
+            <xs:element name="items" type="CategorizedItemsType"/>
+            <xs:element name="categories" type="CategorizedCategoriesType"/>
             <xs:element name="hint" type="FormattedTextType" minOccurs="0"/>
         </xs:sequence>
     </xs:complexType>

@@ -41,6 +41,7 @@
 - [lesson-fragment-unknown-revision.xml](lesson-fragment-unknown-revision.xml) — **Отклонить.** Нет указанной ревизии.
 - [lesson-free-text-page.xml](lesson-free-text-page.xml) — **Отклонить.** Страница не может быть родителем задания.
 - [lesson-future-version.xml](lesson-future-version.xml) — **Отклонить.** Версия `2.1` не соответствует фиксированной версии `2.0`.
+- [lesson-grouping-page.xml](lesson-grouping-page.xml) — **Отклонить.** Страница не может быть родителем задания.
 - [lesson-header-under-exercise.xml](lesson-header-under-exercise.xml) — **Отклонить.** Родителем заголовка указан упражнение.
 - [lesson-header-under-fragment.xml](lesson-header-under-fragment.xml) — **Отклонить.** Родителем заголовка указан фрагмент.
 - [lesson-header-under-media.xml](lesson-header-under-media.xml) — **Отклонить.** Медиа не может быть родителем заголовка.
@@ -67,6 +68,7 @@
 - [lesson-nodes-before-pages.xml](lesson-nodes-before-pages.xml) — **Отклонить.** Реестр нод расположен перед страницами.
 - [lesson-note-under-media.xml](lesson-note-under-media.xml) — **Отклонить.** Медиа может быть родителем только описания или расшифровки.
 - [lesson-note-under-note.xml](lesson-note-under-note.xml) — **Отклонить.** Заметка не может быть родителем.
+- [lesson-ordering-page.xml](lesson-ordering-page.xml) — **Отклонить.** Страница не может быть родителем задания.
 - [lesson-question-parent-n003.xml](lesson-question-parent-n003.xml) — **Отклонить.** Ссылка родителя на сам вопрос.
 - [lesson-question-parent-n099.xml](lesson-question-parent-n099.xml) — **Отклонить.** Ссылка родителя на отсутствующую ноду.
 - [lesson-question-parent-p001.xml](lesson-question-parent-p001.xml) — **Отклонить.** Ссылка родителя на страницу.

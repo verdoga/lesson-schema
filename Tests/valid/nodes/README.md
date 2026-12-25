@@ -9,6 +9,8 @@
 - [exercise/](exercise/) — Состояние ноды «Упражнение».
 - [free-text-history.xml](free-text-history.xml) — **Принять.** Удаление во второй ревизии.
 - [free-text/](free-text/) — Состояние свободного текста.
+- [grouping-history.xml](grouping-history.xml) — **Принять.** Удаление во второй ревизии.
+- [grouping/](grouping/) — Состояние задания на группировку.
 - [header-history.xml](header-history.xml) — **Принять.** Удаление и восстановление заголовка.
 - [header-html.xml](header-html.xml) — **Принять.** Заголовок с форматированием.
 - [header-page.xml](header-page.xml) — **Принять.** Заголовок на странице.
@@ -34,6 +36,8 @@
 - [note-history.xml](note-history.xml) — **Принять.** После удаления нода восстановлена в третьей ревизии.
 - [note-page.xml](note-page.xml) — **Принять.** Заметка на странице без заголовка.
 - [note-title.xml](note-title.xml) — **Принять.** Указаны непустой заголовок и HTML.
+- [ordering-history.xml](ordering-history.xml) — **Принять.** Удаление во второй ревизии.
+- [ordering/](ordering/) — Состояние задания на упорядочивание.
 - [question-history.xml](question-history.xml) — **Принять.** Удаление вопроса во второй ревизии.
 - [question/](question/) — Состояние вопроса.
 - [script-history.xml](script-history.xml) — **Принять.** После удаления нода восстановлена в третьей ревизии.

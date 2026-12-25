@@ -22,6 +22,8 @@
 | `exercise` | Объединяет дочерние ноды. Автопроверка относится к отдельным заданиям группы |
 | `question` | [Вопрос и проверка ответа](question.md) |
 | `free-text` | [Многострочное поле ввода](free-text.md) |
+| `ordering` | [Восстановление последовательности](ordering-node.md) |
+| `grouping` | [Распределение по группам](grouping.md) |
 | `matching` | [Сопоставление элементов с категориями](matching.md) |
 | `multi-choice` | [Выбор нескольких вариантов ответа](multi-choice.md) |
 | `single-choice` | [Выбор одного варианта ответа](single-choice.md) |

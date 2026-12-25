@@ -67,9 +67,8 @@
                     <mode>true-false</mode>
                 </settings>
                 <content>
-                    <item>
+                    <item expected="true">
                         <value>London stands on the Thames.</value>
-                        <answer>true</answer>
                     </item>
                 </content>
             </state>

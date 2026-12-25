@@ -70,6 +70,18 @@
                     <xs:field xpath="@revision"/>
                 </xs:key>
             </xs:element>
+            <xs:element name="ordering" type="OrderingNodeType">
+                <xs:key name="orderingStateRevision">
+                    <xs:selector xpath="ll:state"/>
+                    <xs:field xpath="@revision"/>
+                </xs:key>
+            </xs:element>
+            <xs:element name="grouping" type="GroupingNodeType">
+                <xs:key name="groupingStateRevision">
+                    <xs:selector xpath="ll:state"/>
+                    <xs:field xpath="@revision"/>
+                </xs:key>
+            </xs:element>
             <xs:element name="description" type="DescriptionNodeType">
                 <xs:key name="descriptionStateRevision">
                     <xs:selector xpath="ll:state"/>

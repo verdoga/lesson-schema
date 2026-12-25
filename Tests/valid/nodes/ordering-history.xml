@@ -57,23 +57,25 @@
                 </settings>
             </state>
         </step>
-        <statement id="n003">
+        <ordering id="n003">
             <state revision="1">
                 <parent>n002</parent>
                 <order>20</order>
                 <settings>
                     <autocheckable>true</autocheckable>
                     <points>1</points>
-                    <mode>true-false</mode>
-                    <shuffle>false</shuffle>
+                    <shuffle>true</shuffle>
                 </settings>
                 <content>
-                    <item>
-                        <value>London stands on the Thames.</value>
-                        <answer>true</answer><answer>false</answer>
+                    <item positions="2">
+                        <value>Open the door.</value>
+                    </item>
+                    <item positions="1">
+                        <value>Unlock the door.</value>
                     </item>
                 </content>
             </state>
-        </statement>
+            <state revision="2" deleted="true"/>
+        </ordering>
     </nodes>
 </lesson>

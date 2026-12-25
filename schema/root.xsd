@@ -107,6 +107,15 @@
     <xs:include schemaLocation="nodes/matching/state/content/categories.xsd"/>
     <xs:include schemaLocation="nodes/matching/state/content/items/item.xsd"/>
     <xs:include schemaLocation="nodes/matching/state/content/categories/item.xsd"/>
+    <xs:include schemaLocation="nodes/grouping.xsd"/>
+    <xs:include schemaLocation="nodes/grouping/state.xsd"/>
+    <xs:include schemaLocation="nodes/grouping/state/content.xsd"/>
+    <xs:include schemaLocation="nodes/grouping/state/content/items.xsd"/>
+    <xs:include schemaLocation="nodes/ordering.xsd"/>
+    <xs:include schemaLocation="nodes/ordering/state.xsd"/>
+    <xs:include schemaLocation="nodes/ordering/state/content.xsd"/>
+    <xs:include schemaLocation="nodes/ordering/state/content/item.xsd"/>
+    <xs:include schemaLocation="nodes/ordering/state/content/positions.xsd"/>
     <xs:include schemaLocation="nodes/description.xsd"/>
     <xs:include schemaLocation="nodes/note.xsd"/>
     <xs:include schemaLocation="nodes/media.xsd"/>

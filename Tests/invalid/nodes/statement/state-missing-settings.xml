@@ -62,9 +62,8 @@
                 <parent>n002</parent>
                 <order>20</order>
                 <content>
-                    <item>
+                    <item expected="true">
                         <value>London stands on the Thames.</value>
-                        <answer>true</answer>
                     </item>
                 </content>
             </state>

@@ -68,9 +68,8 @@
                     <shuffle>false</shuffle>
                 </settings>
                 <content>
-                    <item>
+                    <item expected="false">
                         <value>London stands on the Seine.</value>
-                        <answer>false</answer>
                     </item>
                 </content>
             </state>

@@ -68,9 +68,8 @@
                     <shuffle>false</shuffle>
                 </settings>
                 <content>
-                    <item>
+                    <item expected="yes">
                         <value>London stands on the Thames.</value>
-                        <answer>yes</answer>
                     </item>
                 </content>
             </state>
