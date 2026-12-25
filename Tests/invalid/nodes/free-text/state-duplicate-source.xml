@@ -112,10 +112,10 @@
                     <max-words>150</max-words>
                 </settings>
                 <content>
-                    <text>My name is ...
+                    <value>My name is ...
 
     I live in ...
-    My favourite hobby is ...</text>
+    My favourite hobby is ...</value>
                     <hint>Используйте настоящее время.</hint>
                 </content>
             </state>

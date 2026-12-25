@@ -69,7 +69,7 @@
                 </settings>
                 <content>
                     <item>
-                        <text format="html"><![CDATA[<b>London</b> stands on the Thames.]]></text>
+                        <value format="html"><![CDATA[<b>London</b> stands on the Thames.]]></value>
                         <answer>true</answer>
                     </item>
                 </content>

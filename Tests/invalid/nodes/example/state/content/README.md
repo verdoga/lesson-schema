@@ -7,5 +7,5 @@
 - [item-empty.xml](item-empty.xml) — **Отклонить.** Пустой элемент.
 - [item-format.xml](item-format.xml) — **Отклонить.** Неизвестный формат результата.
 - [item-mixed.xml](item-mixed.xml) — **Отклонить.** Совмещены две формы примера.
-- [item-raw.xml](item-raw.xml) — **Отклонить.** Текст вне text.
+- [item-raw.xml](item-raw.xml) — **Отклонить.** Текст вне элемента `value`.
 - [README.md](README.md) — Описание содержимого этого каталога.

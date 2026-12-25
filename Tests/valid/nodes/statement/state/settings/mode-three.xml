@@ -69,11 +69,11 @@
                 </settings>
                 <content>
                     <item>
-                        <text>London stands on the Thames.</text>
+                        <value>London stands on the Thames.</value>
                         <answer>true</answer>
                     </item>
                     <item>
-                        <text>John visited London last summer.</text>
+                        <value>John visited London last summer.</value>
                         <answer>not-defined</answer>
                     </item>
                 </content>

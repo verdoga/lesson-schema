@@ -69,7 +69,7 @@
                 </settings>
                 <content>
                     <item>
-                        <text>London stands on the Seine.</text>
+                        <value>London stands on the Seine.</value>
                         <answer>false</answer>
                     </item>
                 </content>

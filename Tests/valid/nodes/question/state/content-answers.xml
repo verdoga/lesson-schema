@@ -69,7 +69,7 @@
                     <ignore-extra-spaces>true</ignore-extra-spaces>
                 </settings>
                 <content>
-                    <text format="html"><![CDATA[<p>Как переводится слово «цвет»?</p>]]></text>
+                    <value format="html"><![CDATA[<p>Как переводится слово «цвет»?</p>]]></value>
                     <answer>colour</answer>
                     <answer>color</answer>
                     <hint>Возможны два варианта написания.</hint>

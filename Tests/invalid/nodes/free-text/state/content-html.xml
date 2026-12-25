@@ -66,10 +66,10 @@
                     <max-words>150</max-words>
                 </settings>
                 <content>
-                    <text format="html">My name is ...
+                    <value format="html">My name is ...
 
     I live in ...
-    My favourite hobby is ...</text>
+    My favourite hobby is ...</value>
                     <hint>Используйте настоящее время.</hint>
                 </content>
             </state>

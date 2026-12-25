@@ -53,7 +53,7 @@
                 <title>Образец</title>
                 <content>
                     <item>
-                        <text>She reads.</text>
+                        <value>She reads.</value>
                     </item>
                 </content>
             </state>

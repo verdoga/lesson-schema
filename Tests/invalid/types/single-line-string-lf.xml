@@ -69,7 +69,7 @@
                     <ignore-extra-spaces>true</ignore-extra-spaces>
                 </settings>
                 <content>
-                    <text>Как переводится слово «голубой»?</text>
+                    <value>Как переводится слово «голубой»?</value>
                     <answer>light&#10;blue</answer>
                     <hint>Два слова.</hint>
                 </content>

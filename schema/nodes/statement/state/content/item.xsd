@@ -9,7 +9,7 @@
 
     <xs:complexType name="StatementItemType">
         <xs:sequence>
-            <xs:element name="text" type="FormattedTextType"/>
+            <xs:element name="value" type="FormattedTextType"/>
             <xs:element name="answer" type="StatementAnswerType" minOccurs="0"/>
             <xs:element name="hint" type="FormattedTextType" minOccurs="0"/>
         </xs:sequence>

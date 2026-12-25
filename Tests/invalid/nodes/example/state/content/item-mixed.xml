@@ -44,7 +44,7 @@
                 <order>10</order>
                 <content>
                     <item>
-                        <text>She reads.</text>
+                        <value>She reads.</value>
                         <before>He go.</before>
                         <after>He goes.</after>
                     </item>

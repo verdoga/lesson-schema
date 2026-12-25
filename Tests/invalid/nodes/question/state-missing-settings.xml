@@ -62,7 +62,7 @@
                 <parent>n002</parent>
                 <order>20</order>
                 <content>
-                    <text>Как переводится слово «цвет»?</text>
+                    <value>Как переводится слово «цвет»?</value>
                     <answer>colour</answer>
                     <answer>color</answer>
                     <hint>Возможны два варианта написания.</hint>

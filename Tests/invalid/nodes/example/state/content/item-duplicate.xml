@@ -44,8 +44,8 @@
                 <order>10</order>
                 <content>
                     <item>
-                        <text>She reads.</text>
-                        <text>She reads.</text>
+                        <value>She reads.</value>
+                        <value>She reads.</value>
                     </item>
                 </content>
             </state>

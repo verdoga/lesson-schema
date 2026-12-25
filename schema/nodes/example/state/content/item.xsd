@@ -9,7 +9,7 @@
 
     <xs:complexType name="ExampleItemType">
         <xs:choice>
-            <xs:element name="text" type="FormattedTextType"/>
+            <xs:element name="value" type="FormattedTextType"/>
             <xs:sequence>
                 <xs:element name="before" type="FormattedTextType"/>
                 <xs:element name="after" type="FormattedTextType"/>

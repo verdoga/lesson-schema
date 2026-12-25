@@ -62,10 +62,10 @@
                 <parent>n002</parent>
                 <order>20</order>
                 <content>
-                    <text>My name is ...
+                    <value>My name is ...
 
     I live in ...
-    My favourite hobby is ...</text>
+    My favourite hobby is ...</value>
                 </content>
             </state>
         </free-text>

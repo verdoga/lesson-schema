@@ -114,7 +114,7 @@
                 </settings>
                 <content>
                     <item>
-                        <text>London stands on the Thames.</text>
+                        <value>London stands on the Thames.</value>
                         <answer>true</answer>
                     </item>
                 </content>

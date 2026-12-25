@@ -9,7 +9,7 @@
 
     <xs:complexType name="QuestionContentType">
         <xs:sequence>
-            <xs:element name="text" type="FormattedTextType"/>
+            <xs:element name="value" type="FormattedTextType"/>
             <xs:element name="answer" type="SingleLineStringType" minOccurs="0" maxOccurs="unbounded"/>
             <xs:element name="hint" type="FormattedTextType" minOccurs="0"/>
         </xs:sequence>

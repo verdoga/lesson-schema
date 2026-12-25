@@ -66,7 +66,7 @@
                     <max-words>150</max-words>
                 </settings>
                 <content>
-                    <text>   </text>
+                    <value>   </value>
                     <hint>Используйте настоящее время.</hint>
                 </content>
             </state>

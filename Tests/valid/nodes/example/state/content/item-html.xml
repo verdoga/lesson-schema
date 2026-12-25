@@ -44,7 +44,7 @@
                 <order>10</order>
                 <content>
                     <item>
-                        <text format="html">&lt;b&gt;She reads.&lt;/b&gt;</text>
+                        <value format="html">&lt;b&gt;She reads.&lt;/b&gt;</value>
                     </item>
                     <item>
                         <before format="html">&lt;b&gt;He go.&lt;/b&gt;</before>
