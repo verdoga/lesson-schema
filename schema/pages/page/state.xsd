@@ -3,6 +3,7 @@
 <xs:schema
     xmlns:xs="http://www.w3.org/2001/XMLSchema"
     xmlns="https://github.com/verdoga/lesson-schema"
+    xmlns:ll="https://github.com/verdoga/lesson-schema"
     targetNamespace="https://github.com/verdoga/lesson-schema"
     elementFormDefault="qualified"
     attributeFormDefault="unqualified">
@@ -12,6 +13,12 @@
             <xs:element name="order" type="OrderType"/>
             <xs:element name="short-name" type="NonBlankStringType" minOccurs="0"/>
             <xs:element name="hidden" type="StrictBooleanType" minOccurs="0"/>
+            <xs:element name="tags" type="TagsType" minOccurs="0">
+                <xs:unique name="pageTag">
+                    <xs:selector xpath="ll:tag"/>
+                    <xs:field xpath="."/>
+                </xs:unique>
+            </xs:element>
         </xs:all>
 
         <xs:attribute name="revision" type="RevisionNumberType" use="required"/>

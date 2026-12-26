@@ -14,7 +14,7 @@
 | Оценивание активности | `grading/maximum`, `grading/passing-grade` | Не заданы. В режиме `points` редактор рассчитывает максимум |
 | Завершение активности | `completion/mode` | `none` |
 | Завершение активности | `require-view`, `require-grade`, `require-passing-grade`, `require-end` | `false` |
-| Настройки активности | `tags` | Пустой список |
+| Настройки активности, источники, ноды, страницы и ресурсы | [`tags`](states.md#теги) | Пустой список |
 | [Компетенция](competencies.md) | `outcome` | `evidence` |
 | Компетенция | `override-grade` | `false` |
 | [Упражнение и шаг](exercises.md) | `passing-percent` | `50` для каждого |

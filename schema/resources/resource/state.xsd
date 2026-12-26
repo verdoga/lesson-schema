@@ -25,6 +25,12 @@
                     <xs:field xpath="@role"/>
                 </xs:unique>
             </xs:element>
+            <xs:element name="tags" type="TagsType" minOccurs="0">
+                <xs:unique name="resourceTag">
+                    <xs:selector xpath="ll:tag"/>
+                    <xs:field xpath="."/>
+                </xs:unique>
+            </xs:element>
         </xs:all>
 
         <xs:attribute name="revision" type="RevisionNumberType" use="required"/>

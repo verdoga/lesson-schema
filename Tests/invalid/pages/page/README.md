@@ -10,4 +10,8 @@
 - [state-missing-revision.xml](state-missing-revision.xml) — **Отклонить.** Нет номера ревизии.
 - [state-short-name-duplicate.xml](state-short-name-duplicate.xml) — **Отклонить.** Повтор краткого названия страницы.
 - [state-short-name-empty.xml](state-short-name-empty.xml) — **Отклонить.** Пустое краткое название страницы.
+- [state-tags-blank.xml](state-tags-blank.xml) — **Отклонить.** Тег состоит только из пробелов.
+- [state-tags-duplicate.xml](state-tags-duplicate.xml) — **Отклонить.** Одинаковые теги в одном списке.
+- [state-tags-empty.xml](state-tags-empty.xml) — **Отклонить.** Пустой список тегов.
+- [state-tags-repeated.xml](state-tags-repeated.xml) — **Отклонить.** Два списка тегов в одном состоянии.
 - [README.md](README.md) — Описание содержимого этого каталога.

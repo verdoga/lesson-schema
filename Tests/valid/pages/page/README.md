@@ -5,4 +5,5 @@
 - [state-minimal.xml](state-minimal.xml) — **Принять.** В состоянии указана только позиция.
 - [state-order-independent.xml](state-order-independent.xml) — **Принять.** Видимость указана перед позицией.
 - [state-short-name.xml](state-short-name.xml) — **Принять.** Краткое название страницы.
+- [state-tags.xml](state-tags.xml) — **Принять.** Теги с разным регистром перед остальными полями страницы.
 - [README.md](README.md) — Описание содержимого этого каталога.

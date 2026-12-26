@@ -53,6 +53,11 @@
 - [node-fields-missing-order.xml](node-fields-missing-order.xml) — **Отклонить.** Отсутствует позиция.
 - [node-fields-missing-parent.xml](node-fields-missing-parent.xml) — **Отклонить.** Отсутствует родитель.
 - [node-fields-order.xml](node-fields-order.xml) — **Отклонить.** Позиция стоит перед родителем.
+- [node-fields-tags-blank.xml](node-fields-tags-blank.xml) — **Отклонить.** Тег состоит только из пробелов.
+- [node-fields-tags-duplicate.xml](node-fields-tags-duplicate.xml) — **Отклонить.** Одинаковые теги в одном списке.
+- [node-fields-tags-empty.xml](node-fields-tags-empty.xml) — **Отклонить.** Пустой список тегов.
+- [node-fields-tags-order.xml](node-fields-tags-order.xml) — **Отклонить.** Теги указаны перед ссылкой на источник.
+- [node-fields-tags-repeated.xml](node-fields-tags-repeated.xml) — **Отклонить.** Два списка тегов в одном состоянии.
 - [node-fields-zero.xml](node-fields-zero.xml) — **Отклонить.** Позиция равна нулю.
 - [node-id-leading-zero.xml](node-id-leading-zero.xml) — **Отклонить.** Идентификатор `n0001` нарушает формат номера ноды.
 - [node-id-prefix.xml](node-id-prefix.xml) — **Отклонить.** Идентификатор `r001` нарушает формат номера ноды.

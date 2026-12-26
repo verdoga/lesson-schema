@@ -20,5 +20,9 @@
 - [state-size-empty.xml](state-size-empty.xml) — **Отклонить.** Размер должен быть положительным целым числом байтов.
 - [state-size-negative.xml](state-size-negative.xml) — **Отклонить.** Размер должен быть положительным целым числом байтов.
 - [state-size-zero.xml](state-size-zero.xml) — **Отклонить.** Размер должен быть положительным целым числом байтов.
+- [state-tags-blank.xml](state-tags-blank.xml) — **Отклонить.** Тег состоит только из пробелов.
+- [state-tags-duplicate.xml](state-tags-duplicate.xml) — **Отклонить.** Одинаковые теги в одном списке.
+- [state-tags-empty.xml](state-tags-empty.xml) — **Отклонить.** Пустой список тегов.
+- [state-tags-repeated.xml](state-tags-repeated.xml) — **Отклонить.** Два списка тегов в одном состоянии.
 - [state/](state/) — Категории файлов, пути в ZIP и списки связей.
 - [README.md](README.md) — Описание содержимого этого каталога.
