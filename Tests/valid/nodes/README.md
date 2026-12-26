@@ -31,6 +31,7 @@
 - [multi-choice-history.xml](multi-choice-history.xml) — **Принять.** Удаление во второй ревизии.
 - [multi-choice/](multi-choice/) — Состояние задания с множественным выбором.
 - [node-fields-hidden.xml](node-fields-hidden.xml) — **Принять.** У скрытой ноды заданы родитель и позиция.
+- [node-fields-notes.xml](node-fields-notes.xml) — **Принять.** Обе заметки содержат HTML.
 - [node-fields-tags.xml](node-fields-tags.xml) — **Принять.** Теги ноды после признака видимости.
 - [node-id-large.xml](node-id-large.xml) — **Принять.** Номер ноды может превышать 999.
 - [node-parent-fragment.xml](node-parent-fragment.xml) — **Принять.** Фрагмент в качестве родителя примера.

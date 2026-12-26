@@ -37,6 +37,31 @@
             </state>
         </page>
     </pages>
+    <dialogues>
+        <dialogue id="d001">
+            <state revision="1">
+                <title>At the hotel</title>
+                <roles>
+                    <item id="1">
+                        <value>Customer</value>
+                    </item>
+                    <item id="2">
+                        <value>Receptionist</value>
+                    </item>
+                </roles>
+                <scenario>
+                    <item role-id="1">
+                        <value>Good morning!</value>
+                        <resource ref="r001"/>
+                    </item>
+                    <item role-id="2">
+                        <value>How can I help you?</value>
+                        <resource ref="r001"/>
+                    </item>
+                </scenario>
+            </state>
+        </dialogue>
+    </dialogues>
     <nodes>
         <exercise id="n001">
             <state revision="1">
@@ -72,24 +97,7 @@
                     </cycles>
                 </settings>
                 <content>
-                    <roles>
-                        <item id="1">
-                            <value>Customer</value>
-                        </item>
-                        <item id="2">
-                            <value>Receptionist</value>
-                        </item>
-                    </roles>
-                    <dialogue>
-                        <item role-id="1">
-                            <value>Good morning!</value>
-                            <resource ref="r001"/>
-                        </item>
-                        <item role-id="2">
-                            <value>How can I help you?</value>
-                            <resource ref="r001"/>
-                        </item>
-                    </dialogue>
+                    <dialogue ref="d001"/>
                 </content>
             </state>
         </speaking>

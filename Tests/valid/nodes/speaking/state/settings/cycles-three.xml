@@ -37,6 +37,32 @@
             </state>
         </page>
     </pages>
+    <dialogues>
+        <dialogue id="d001">
+            <state revision="1">
+                <title>At the hotel</title>
+                <roles>
+                    <item id="1">
+                        <value>Customer</value>
+                    </item>
+                    <item id="2">
+                        <value>Receptionist</value>
+                    </item>
+                </roles>
+                <scenario>
+                    <item role-id="1">
+                        <value>Good morning!</value>
+                        <resource ref="r001" from="00:00:00.000" to="00:00:02.350"/>
+                        <hint>Use a polite greeting.</hint>
+                    </item>
+                    <item role-id="2">
+                        <value>How can I help you?</value>
+                        <resource ref="r001" from="00:00:02.350" to="00:00:05.700"/>
+                    </item>
+                </scenario>
+            </state>
+        </dialogue>
+    </dialogues>
     <nodes>
         <exercise id="n001">
             <state revision="1">
@@ -94,25 +120,7 @@
                     </cycles>
                 </settings>
                 <content>
-                    <roles>
-                        <item id="1">
-                            <value>Customer</value>
-                        </item>
-                        <item id="2">
-                            <value>Receptionist</value>
-                        </item>
-                    </roles>
-                    <dialogue>
-                        <item role-id="1">
-                            <value>Good morning!</value>
-                            <resource ref="r001" from="00:00:00.000" to="00:00:02.350"/>
-                            <hint>Use a polite greeting.</hint>
-                        </item>
-                        <item role-id="2">
-                            <value>How can I help you?</value>
-                            <resource ref="r001" from="00:00:02.350" to="00:00:05.700"/>
-                        </item>
-                    </dialogue>
+                    <dialogue ref="d001"/>
                     <hint>Listen to the intonation.</hint>
                 </content>
             </state>

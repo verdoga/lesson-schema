@@ -16,7 +16,8 @@
                 <xs:element name="pages" type="SourceRangeType"/>
                 <xs:element name="time" type="SourceTimeRangeType"/>
             </xs:choice>
-            <xs:element name="comment" type="NonBlankStringType" minOccurs="0"/>
+            <xs:element name="comment" type="FormattedTextType" minOccurs="0"/>
+            <xs:element name="teacher-note" type="FormattedTextType" minOccurs="0"/>
             <xs:element name="tags" type="TagsType" minOccurs="0">
                 <xs:unique name="sourceTag">
                     <xs:selector xpath="ll:tag"/>

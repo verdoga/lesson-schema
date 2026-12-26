@@ -7,10 +7,8 @@
     elementFormDefault="qualified"
     attributeFormDefault="unqualified">
 
-    <xs:complexType name="SpeakingDialogueType">
-        <xs:sequence>
-            <xs:element name="item" type="SpeakingLineType" maxOccurs="unbounded"/>
-        </xs:sequence>
+    <xs:complexType name="DialogueReferenceType">
+        <xs:attribute name="ref" type="DialogueIdType" use="required"/>
     </xs:complexType>
 
 </xs:schema>

@@ -1,7 +1,9 @@
 # Ошибки — Настройки и содержание устной работы
 
 - [content-duplicate-hint.xml](content-duplicate-hint.xml) — **Отклонить.** Повторяется общая подсказка.
-- [content/](content/) — Роли и сценарий диалога.
+- [content-roles.xml](content-roles.xml) — **Отклонить.** Роли заданы внутри задания.
+- [content-scenario.xml](content-scenario.xml) — **Отклонить.** Сценарий задан внутри задания.
+- [content/](content/) — Ссылки на диалоги.
 - [settings-autocheckable.xml](settings-autocheckable.xml) — **Отклонить.** Настройки не допускают `autocheckable`.
 - [settings-missing-mode.xml](settings-missing-mode.xml) — **Отклонить.** Нет режима работы.
 - [settings-missing-swap.xml](settings-missing-swap.xml) — **Отклонить.** Нет признака смены ролей.

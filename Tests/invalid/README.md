@@ -4,6 +4,9 @@
 - [competencies-duplicate-revision.xml](competencies-duplicate-revision.xml) — **Отклонить.** У одной привязки два состояния в одной ревизии.
 - [competencies-empty.xml](competencies-empty.xml) — **Отклонить.** В секции нет ни одной привязки.
 - [competencies/](competencies/) — Привязки компетенций и их независимые истории изменений.
+- [dialogues-duplicate-revision.xml](dialogues-duplicate-revision.xml) — **Отклонить.** Повтор номера ревизии внутри диалога.
+- [dialogues-empty.xml](dialogues-empty.xml) — **Отклонить.** Реестр без диалогов.
+- [dialogues/](dialogues/) — Реестр диалогов.
 - [fragments-duplicate-revision.xml](fragments-duplicate-revision.xml) — **Отклонить.** Номер состояния повторяется.
 - [fragments-empty.xml](fragments-empty.xml) — **Отклонить.** Пустой реестр.
 - [fragments/](fragments/) — Фрагменты урока.
@@ -11,6 +14,10 @@
 - [lesson-competencies-duplicate-order.xml](lesson-competencies-duplicate-order.xml) — **Отклонить.** В одной ревизии две привязки получили одинаковую позицию.
 - [lesson-competencies-duplicate-reference.xml](lesson-competencies-duplicate-reference.xml) — **Отклонить.** В реестре дважды указана одна пара кодов.
 - [lesson-description-under-note.xml](lesson-description-under-note.xml) — **Отклонить.** Заметка не может быть родителем.
+- [lesson-dialogue-duplicate-id.xml](lesson-dialogue-duplicate-id.xml) — **Отклонить.** Два диалога имеют один идентификатор.
+- [lesson-dialogue-resource.xml](lesson-dialogue-resource.xml) — **Отклонить.** У реплики ссылка на неизвестный ресурс.
+- [lesson-dialogue-revision.xml](lesson-dialogue-revision.xml) — **Отклонить.** Нет указанной ревизии документа.
+- [lesson-dialogue-unknown.xml](lesson-dialogue-unknown.xml) — **Отклонить.** Задание ссылается на неизвестный диалог.
 - [lesson-duplicate-competencies.xml](lesson-duplicate-competencies.xml) — **Отклонить.** В уроке повторяется секция `competencies`.
 - [lesson-duplicate-meta.xml](lesson-duplicate-meta.xml) — **Отклонить.** Секция `meta` повторяется, допускается ровно одна.
 - [lesson-duplicate-node-id.xml](lesson-duplicate-node-id.xml) — **Отклонить.** Повтор идентификатора у разных типов нод.
@@ -78,7 +85,6 @@
 - [lesson-settings-after-resources.xml](lesson-settings-after-resources.xml) — **Отклонить.** Настройки расположены после ресурсов и компетенций.
 - [lesson-single-choice-page.xml](lesson-single-choice-page.xml) — **Отклонить.** Страница не может быть родителем задания.
 - [lesson-speaking-parent.xml](lesson-speaking-parent.xml) — **Отклонить.** Страница указана родителем устного задания.
-- [lesson-speaking-resource.xml](lesson-speaking-resource.xml) — **Отклонить.** Нет ресурса с указанным идентификатором.
 - [lesson-statement-page.xml](lesson-statement-page.xml) — **Отклонить.** Страница не может быть родителем задания.
 - [lesson-step-fragment.xml](lesson-step-fragment.xml) — **Отклонить.** Родитель шага — фрагмент.
 - [lesson-step-nested.xml](lesson-step-nested.xml) — **Отклонить.** Один шаг вложен в другой.

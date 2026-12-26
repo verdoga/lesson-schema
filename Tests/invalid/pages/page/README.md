@@ -1,7 +1,11 @@
 # Ошибки — состояние страницы
 
+- [state-blank-comment.xml](state-blank-comment.xml) — **Отклонить.** Комментарий редактора состоит из пробелов.
+- [state-blank-teacher-note.xml](state-blank-teacher-note.xml) — **Отклонить.** Заметка преподавателя состоит из пробелов.
+- [state-duplicate-comment.xml](state-duplicate-comment.xml) — **Отклонить.** Комментарий редактора повторяется.
 - [state-duplicate-hidden.xml](state-duplicate-hidden.xml) — **Отклонить.** Видимость задана дважды.
 - [state-duplicate-order.xml](state-duplicate-order.xml) — **Отклонить.** Позиция задана дважды.
+- [state-duplicate-teacher-note.xml](state-duplicate-teacher-note.xml) — **Отклонить.** Заметка преподавателя повторяется.
 - [state-forbidden-order.xml](state-forbidden-order.xml) — **Отклонить.** Атрибут `order` у состояния запрещён.
 - [state-invalid-deleted.xml](state-invalid-deleted.xml) — **Отклонить.** Флаг удаления задан числом.
 - [state-invalid-hidden.xml](state-invalid-hidden.xml) — **Отклонить.** Видимость задана числом.

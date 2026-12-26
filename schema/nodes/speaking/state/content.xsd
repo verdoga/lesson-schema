@@ -9,8 +9,7 @@
 
     <xs:complexType name="SpeakingContentType">
         <xs:sequence>
-            <xs:element name="roles" type="SpeakingRolesType" minOccurs="0"/>
-            <xs:element name="dialogue" type="SpeakingDialogueType" minOccurs="0"/>
+            <xs:element name="dialogue" type="DialogueReferenceType" minOccurs="0" maxOccurs="unbounded"/>
             <xs:element name="hint" type="FormattedTextType" minOccurs="0"/>
         </xs:sequence>
     </xs:complexType>

@@ -7,7 +7,6 @@
 - [defaults.md](defaults.md) — Начальные значения редактора и правила чтения пропущенных полей.
 - [identifiers.md](identifiers.md) — Выдача и сохранение идентификаторов.
 - [revisions.md](revisions.md) — Создание, редактирование и финализация ревизий.
-- [speaking.md](speaking.md) — Устная работа, роли и тренировка.
 - [states.md](states.md) — Выбор состояния, наследование и удаление.
 - [restoration.md](restoration.md) — Полный и выборочный откат.
 - [ordering.md](ordering.md) — Позиции объектов и проверка конфликтов.
@@ -19,6 +18,8 @@
 - [resources.md](resources.md) — Хранение файлов в ZIP и связи ресурсов.
 - [sources.md](sources.md) — Точные версии источников и границы фрагментов.
 - [competencies.md](competencies.md) — Привязки к справочнику Moodle и действия при завершении.
+- [dialogues.md](dialogues.md) — Общие диалоги, роли, реплики и выбор версии.
+- [speaking.md](speaking.md) — Использование диалогов и настройка тренировки.
 - [exercises.md](exercises.md) — Переход между шагами, пороги успеха, повторные попытки, подсказки и ключи.
 - [free-text.md](free-text.md) — Начальный текст и ограничения объёма ответа.
 - [ordering-node.md](ordering-node.md) — Допустимые позиции и оценивание последовательности.

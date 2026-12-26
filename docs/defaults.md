@@ -32,7 +32,7 @@
 | [Одиночный выбор](single-choice.md), [множественный выбор](multi-choice.md), [сопоставление](matching.md), [группировка](grouping.md), [упорядочивание](ordering-node.md) | `shuffle` | `true` |
 | [Устная работа](speaking.md) | `mode` | `individual` |
 | Устная работа | `swap-roles` | `true` для `pair` и `group` при наличии ролей, иначе `false` |
-| Устная работа с диалогом | `trainer-mode` | `optional`, один цикл |
-| Устная работа без диалога | `trainer-mode` | `disabled`, без `cycles` |
+| Есть хотя бы один диалог со сценарием | `trainer-mode` | `optional`, один цикл |
+| Устная работа без сценариев | `trainer-mode` | `disabled`, без `cycles` |
 | Новый цикл | `show-own-lines`, `show-other-lines`, `allow-cue-replay` | `true` |
 | Новый цикл | `reference-playback` | `unlimited` |

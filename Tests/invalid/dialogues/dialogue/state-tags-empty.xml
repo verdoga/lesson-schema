@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<lesson xmlns="https://github.com/verdoga/lesson-schema" version="2.0">
+    <meta>
+        <document-id>A7F2</document-id>
+        <created-at>2026-03-15T10:30:00Z</created-at>
+        <state revision="1">
+            <title>At the hotel</title>
+            <language>en</language>
+        </state>
+    </meta>
+    <revisions>
+        <revision number="1" finalized="false">
+            <created-at>2026-03-15T10:30:00Z</created-at>
+            <updated-at>2026-03-15T14:25:00Z</updated-at>
+            <generator>Language Lesson Editor</generator>
+            <generator-version>1.2.0</generator-version>
+        </revision>
+    </revisions>
+    <pages>
+        <page id="p001">
+            <state revision="1">
+                <order>10</order>
+            </state>
+        </page>
+    </pages>
+    <dialogues>
+        <dialogue id="d001">
+            <state revision="1">
+                <title>At the hotel</title>
+                <roles>
+                    <item id="1">
+                        <value>Customer</value>
+                    </item>
+                </roles>
+                <tags/>
+            </state>
+        </dialogue>
+    </dialogues>
+    <nodes>
+        <exercise id="n001">
+            <state revision="1">
+                <parent>p001</parent>
+                <order>10</order>
+                <title>Разговор в гостинице</title>
+                <settings>
+                    <passing-percent>50</passing-percent>
+                    <hint-visibility>on-failure</hint-visibility>
+                    <show-correct-answers>true</show-correct-answers>
+                    <show-errors>true</show-errors>
+                    <allow-partial-submission>false</allow-partial-submission>
+                    <retry-mode>preserve</retry-mode>
+                </settings>
+            </state>
+        </exercise>
+        <speaking id="n002">
+            <state revision="1">
+                <parent>n001</parent>
+                <order>20</order>
+                <settings>
+                    <mode>individual</mode>
+                    <swap-roles>false</swap-roles>
+                    <trainer-mode>disabled</trainer-mode>
+                </settings>
+                <content>
+                    <dialogue ref="d001"/>
+                </content>
+            </state>
+        </speaking>
+    </nodes>
+</lesson>

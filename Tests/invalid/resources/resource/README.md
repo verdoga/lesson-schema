@@ -1,10 +1,14 @@
 # Ошибки — состояние ресурса
 
+- [state-blank-comment.xml](state-blank-comment.xml) — **Отклонить.** Комментарий редактора состоит из пробелов.
 - [state-blank-description.xml](state-blank-description.xml) — **Отклонить.** Поле `description` содержит только пробелы.
 - [state-blank-name.xml](state-blank-name.xml) — **Отклонить.** Поле `name` содержит только пробелы.
+- [state-blank-teacher-note.xml](state-blank-teacher-note.xml) — **Отклонить.** Заметка преподавателя состоит из пробелов.
 - [state-deleted-numeric.xml](state-deleted-numeric.xml) — **Отклонить.** У `deleted` недопустимо значение `1`.
+- [state-duplicate-comment.xml](state-duplicate-comment.xml) — **Отклонить.** Комментарий редактора повторяется.
 - [state-duplicate-link.xml](state-duplicate-link.xml) — **Отклонить.** В одном состоянии повторяется пара `ref` и `role`.
 - [state-duplicate-name.xml](state-duplicate-name.xml) — **Отклонить.** Повторяется поле `name`.
+- [state-duplicate-teacher-note.xml](state-duplicate-teacher-note.xml) — **Отклонить.** Заметка преподавателя повторяется.
 - [state-forbidden-extension.xml](state-forbidden-extension.xml) — **Отклонить.** Поле `extension` не входит в состояние ресурса.
 - [state-forbidden-file.xml](state-forbidden-file.xml) — **Отклонить.** Поле `file` не входит в состояние ресурса.
 - [state-forbidden-language.xml](state-forbidden-language.xml) — **Отклонить.** Поле `language` не входит в состояние ресурса.

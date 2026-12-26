@@ -49,6 +49,10 @@
 - [multi-choice-duplicate-revision.xml](multi-choice-duplicate-revision.xml) — **Отклонить.** Два состояния одной ревизии.
 - [multi-choice-missing-state.xml](multi-choice-missing-state.xml) — **Отклонить.** Нет состояния.
 - [multi-choice/](multi-choice/) — Состояние задания с множественным выбором.
+- [node-fields-blank-comment.xml](node-fields-blank-comment.xml) — **Отклонить.** Комментарий редактора состоит из пробелов.
+- [node-fields-blank-teacher-note.xml](node-fields-blank-teacher-note.xml) — **Отклонить.** Заметка преподавателя состоит из пробелов.
+- [node-fields-duplicate-comment.xml](node-fields-duplicate-comment.xml) — **Отклонить.** Комментарий редактора повторяется.
+- [node-fields-duplicate-teacher-note.xml](node-fields-duplicate-teacher-note.xml) — **Отклонить.** Заметка преподавателя повторяется.
 - [node-fields-hidden.xml](node-fields-hidden.xml) — **Отклонить.** Видимость задана числом.
 - [node-fields-missing-order.xml](node-fields-missing-order.xml) — **Отклонить.** Отсутствует позиция.
 - [node-fields-missing-parent.xml](node-fields-missing-parent.xml) — **Отклонить.** Отсутствует родитель.

@@ -1,7 +1,4 @@
-# Примеры — Роли и сценарий диалога
+# Примеры — Ссылки на диалоги
 
-- [dialogue-unassigned.xml](dialogue-unassigned.xml) — **Принять.** Текст реплики без назначения роли.
-- [dialogue/](dialogue/) — Реплики диалога.
-- [roles-single.xml](roles-single.xml) — **Принять.** Одна роль.
-- [roles/](roles/) — Описание роли.
+- [dialogue-reference.xml](dialogue-reference.xml) — **Принять.** Диалог обновлён в ревизии 2, задание сохраняет ссылку из ревизии 1.
 - [README.md](README.md) — Описание содержимого этого каталога.

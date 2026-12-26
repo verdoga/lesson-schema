@@ -19,6 +19,7 @@
                 <xs:element name="competencies" type="CompetenciesType" minOccurs="0"/>
                 <xs:element name="pages" type="PagesType" minOccurs="0"/>
                 <xs:element name="fragments" type="FragmentsType" minOccurs="0"/>
+                <xs:element name="dialogues" type="DialoguesType" minOccurs="0"/>
                 <xs:element name="nodes" type="NodesType" minOccurs="0"/>
             </xs:sequence>
 
@@ -127,6 +128,18 @@
             <xs:selector xpath="ll:nodes/ll:include/ll:state/ll:content/ll:fragment"/>
             <xs:field xpath="@ref"/>
         </xs:keyref>
+        <xs:key name="dialogueId">
+            <xs:selector xpath="ll:dialogues/ll:dialogue"/>
+            <xs:field xpath="@id"/>
+        </xs:key>
+        <xs:keyref name="dialogueStateRevisionRef" refer="ll:revisionNumber">
+            <xs:selector xpath="ll:dialogues/ll:dialogue/ll:state"/>
+            <xs:field xpath="@revision"/>
+        </xs:keyref>
+        <xs:keyref name="speakingDialogueRef" refer="ll:dialogueId">
+            <xs:selector xpath="ll:nodes/ll:speaking/ll:state/ll:content/ll:dialogue"/>
+            <xs:field xpath="@ref"/>
+        </xs:keyref>
 
         <xs:key name="nodeId">
             <xs:selector xpath="ll:nodes/*"/>
@@ -211,7 +224,7 @@
         <xs:keyref name="mediaResourceRef" refer="ll:resourceId">
             <xs:selector xpath="ll:nodes/ll:media/ll:state/ll:content/ll:resource
                 | ll:nodes/ll:material/ll:state/ll:audio
-                | ll:nodes/ll:speaking/ll:state/ll:content/ll:dialogue/ll:item/ll:resource"/>
+                | ll:dialogues/ll:dialogue/ll:state/ll:scenario/ll:item/ll:resource"/>
             <xs:field xpath="@ref"/>
         </xs:keyref>
         <xs:unique name="nodeOrder">

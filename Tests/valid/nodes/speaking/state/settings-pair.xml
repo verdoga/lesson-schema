@@ -24,6 +24,21 @@
             </state>
         </page>
     </pages>
+    <dialogues>
+        <dialogue id="d001">
+            <state revision="1">
+                <title>At the hotel</title>
+                <roles>
+                    <item id="1">
+                        <value>Customer</value>
+                    </item>
+                    <item id="2">
+                        <value>Receptionist</value>
+                    </item>
+                </roles>
+            </state>
+        </dialogue>
+    </dialogues>
     <nodes>
         <exercise id="n001">
             <state revision="1">
@@ -50,14 +65,7 @@
                     <trainer-mode>disabled</trainer-mode>
                 </settings>
                 <content>
-                    <roles>
-                        <item id="1">
-                            <value>Customer</value>
-                        </item>
-                        <item id="2">
-                            <value>Receptionist</value>
-                        </item>
-                    </roles>
+                    <dialogue ref="d001"/>
                 </content>
             </state>
         </speaking>

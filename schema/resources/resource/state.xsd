@@ -25,6 +25,8 @@
                     <xs:field xpath="@role"/>
                 </xs:unique>
             </xs:element>
+            <xs:element name="comment" type="FormattedTextType" minOccurs="0"/>
+            <xs:element name="teacher-note" type="FormattedTextType" minOccurs="0"/>
             <xs:element name="tags" type="TagsType" minOccurs="0">
                 <xs:unique name="resourceTag">
                     <xs:selector xpath="ll:tag"/>

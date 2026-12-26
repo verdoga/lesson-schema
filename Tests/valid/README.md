@@ -4,10 +4,13 @@
 - [competencies-frameworks.xml](competencies-frameworks.xml) — **Принять.** Одинаковые коды компетенций допустимы в разных справочниках.
 - [competencies-history.xml](competencies-history.xml) — **Принять.** Две привязки с разными наборами ревизий и записью об удалении одной из них.
 - [competencies/](competencies/) — Привязки компетенций и их независимые истории изменений.
+- [dialogues-history.xml](dialogues-history.xml) — **Принять.** Редактирование и удаление диалога в разных ревизиях.
+- [dialogues/](dialogues/) — Реестр диалогов.
 - [fragments-multiple.xml](fragments-multiple.xml) — **Принять.** Два фрагмента в одной ревизии.
 - [fragments/](fragments/) — Фрагменты урока.
 - [lesson-competencies.xml](lesson-competencies.xml) — **Принять.** Секция `competencies` следует за реестром ресурсов.
 - [lesson-description-under-exercise.xml](lesson-description-under-exercise.xml) — **Принять.** Описание внутри упражнения.
+- [lesson-dialogues-shared.xml](lesson-dialogues-shared.xml) — **Принять.** Два задания используют общий диалог с разными настройками.
 - [lesson-fragment-content.xml](lesson-fragment-content.xml) — **Принять.** Все информационные ноды внутри фрагмента.
 - [lesson-free-text-exercise.xml](lesson-free-text-exercise.xml) — **Принять.** Задание внутри упражнения без шагов.
 - [lesson-free-text-step.xml](lesson-free-text-step.xml) — **Принять.** Задание внутри шага.

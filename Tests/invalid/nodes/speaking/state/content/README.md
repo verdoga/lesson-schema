@@ -1,7 +1,6 @@
-# Ошибки — Роли и сценарий диалога
+# Ошибки — Ссылки на диалоги
 
-- [dialogue-empty.xml](dialogue-empty.xml) — **Отклонить.** Нет реплик в диалоге.
-- [dialogue/](dialogue/) — Реплики диалога.
-- [roles-empty.xml](roles-empty.xml) — **Отклонить.** Нет ролей в коллекции.
-- [roles/](roles/) — Описание роли.
+- [dialogue-inline.xml](dialogue-inline.xml) — **Отклонить.** В ссылке указана реплика.
+- [dialogue-missing-ref.xml](dialogue-missing-ref.xml) — **Отклонить.** Отсутствует ссылка на диалог.
+- [dialogue-revision.xml](dialogue-revision.xml) — **Отклонить.** Ссылка фиксирует ревизию.
 - [README.md](README.md) — Описание содержимого этого каталога.

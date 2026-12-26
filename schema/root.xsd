@@ -54,6 +54,14 @@
     <xs:include schemaLocation="fragments/fragment.xsd"/>
     <xs:include schemaLocation="fragments/fragment-id.xsd"/>
     <xs:include schemaLocation="fragments/fragment/state.xsd"/>
+    <xs:include schemaLocation="dialogues.xsd"/>
+    <xs:include schemaLocation="dialogues/dialogue.xsd"/>
+    <xs:include schemaLocation="dialogues/dialogue-id.xsd"/>
+    <xs:include schemaLocation="dialogues/dialogue/state.xsd"/>
+    <xs:include schemaLocation="dialogues/dialogue/state/roles.xsd"/>
+    <xs:include schemaLocation="dialogues/dialogue/state/roles/item.xsd"/>
+    <xs:include schemaLocation="dialogues/dialogue/state/scenario.xsd"/>
+    <xs:include schemaLocation="dialogues/dialogue/state/scenario/item.xsd"/>
     <xs:include schemaLocation="nodes.xsd"/>
     <xs:include schemaLocation="nodes/node-id.xsd"/>
     <xs:include schemaLocation="nodes/node.xsd"/>
@@ -92,12 +100,9 @@
     <xs:include schemaLocation="nodes/speaking/state/content.xsd"/>
     <xs:include schemaLocation="nodes/speaking/state/settings.xsd"/>
     <xs:include schemaLocation="nodes/speaking/state/content/dialogue.xsd"/>
-    <xs:include schemaLocation="nodes/speaking/state/content/roles.xsd"/>
     <xs:include schemaLocation="nodes/speaking/state/settings/cycles.xsd"/>
     <xs:include schemaLocation="nodes/speaking/state/settings/mode.xsd"/>
     <xs:include schemaLocation="nodes/speaking/state/settings/trainer-mode.xsd"/>
-    <xs:include schemaLocation="nodes/speaking/state/content/dialogue/item.xsd"/>
-    <xs:include schemaLocation="nodes/speaking/state/content/roles/item.xsd"/>
     <xs:include schemaLocation="nodes/speaking/state/settings/cycles/cycle.xsd"/>
     <xs:include schemaLocation="nodes/speaking/state/settings/cycles/reference-playback.xsd"/>
     <xs:include schemaLocation="nodes/gap-fill.xsd"/>

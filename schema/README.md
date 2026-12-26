@@ -2,6 +2,8 @@
 
 - [competencies.xsd](competencies.xsd) — Привязки компетенций к активности.
 - [competencies/](competencies/) — Привязки компетенций и их независимые истории изменений.
+- [dialogues.xsd](dialogues.xsd) — Реестр диалогов и уникальность номеров состояний.
+- [dialogues/](dialogues/) — Реестр диалогов.
 - [fragments.xsd](fragments.xsd) — Реестр фрагментов.
 - [fragments/](fragments/) — Фрагменты урока.
 - [lesson.xsd](lesson.xsd) — Корневой элемент урока, ключи и ссылки между разделами.

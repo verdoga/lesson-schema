@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns="https://github.com/verdoga/lesson-schema"
+    xmlns:ll="https://github.com/verdoga/lesson-schema"
+    targetNamespace="https://github.com/verdoga/lesson-schema"
+    elementFormDefault="qualified"
+    attributeFormDefault="unqualified">
+
+    <xs:complexType name="DialogueType">
+        <xs:sequence>
+            <xs:element name="state" type="DialogueStateType" maxOccurs="unbounded">
+                <xs:key name="dialogueRoleId">
+                    <xs:selector xpath="ll:roles/ll:item"/>
+                    <xs:field xpath="@id"/>
+                </xs:key>
+                <xs:keyref name="dialogueRoleRef" refer="ll:dialogueRoleId">
+                    <xs:selector xpath="ll:scenario/ll:item"/>
+                    <xs:field xpath="@role-id"/>
+                </xs:keyref>
+            </xs:element>
+        </xs:sequence>
+
+        <xs:attribute name="id" type="DialogueIdType" use="required"/>
+    </xs:complexType>
+
+</xs:schema>
