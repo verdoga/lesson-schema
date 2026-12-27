@@ -12,8 +12,8 @@
             <xs:element name="type" type="GradingType"/>
             <xs:element name="attempt-method" type="AttemptMethodType"/>
             <xs:element name="maximum-mode" type="MaximumModeType"/>
-            <xs:element name="maximum" type="xs:nonNegativeInteger"/>
-            <xs:element name="teacher-maximum" type="xs:positiveInteger" minOccurs="0"/>
+            <xs:element name="maximum" type="GradeValueType"/>
+            <xs:element name="teacher-maximum" type="PositiveGradeValueType" minOccurs="0"/>
             <xs:element name="passing-mode" type="PassingModeType"/>
             <xs:element name="passing-percent" type="PercentType"/>
             <xs:element name="passing-grade" type="GradeValueType"/>

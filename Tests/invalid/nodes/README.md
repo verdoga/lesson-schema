@@ -35,7 +35,6 @@
 - [interactive-settings-invalid-points.xml](interactive-settings-invalid-points.xml) — **Отклонить.** Недопустимое значение points.
 - [interactive-settings-missing-autocheckable.xml](interactive-settings-missing-autocheckable.xml) — **Отклонить.** Пропущен параметр autocheckable.
 - [interactive-settings-missing-points.xml](interactive-settings-missing-points.xml) — **Отклонить.** Пропущен параметр points.
-- [interactive-settings-points-fraction.xml](interactive-settings-points-fraction.xml) — **Отклонить.** Недопустимая стоимость ответа 1.5.
 - [interactive-settings-points-negative.xml](interactive-settings-points-negative.xml) — **Отклонить.** Недопустимая стоимость ответа -1.
 - [matching-duplicate-revision.xml](matching-duplicate-revision.xml) — **Отклонить.** Два состояния одной ревизии.
 - [matching-missing-state.xml](matching-missing-state.xml) — **Отклонить.** Нет состояния.

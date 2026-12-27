@@ -41,10 +41,10 @@
                     <grading>
                         <type>points</type>
                         <maximum-mode>auto</maximum-mode>
-                        <maximum>0</maximum>
+                        <maximum>1.5</maximum>
                         <passing-mode>percent</passing-mode>
                         <passing-percent>50</passing-percent>
-                        <passing-grade>0</passing-grade>
+                        <passing-grade>0.75</passing-grade>
                     </grading>
                     <hint-visibility>on-failure</hint-visibility>
                     <show-correct-answers>true</show-correct-answers>
@@ -63,10 +63,10 @@
                     <grading>
                         <type>points</type>
                         <maximum-mode>auto</maximum-mode>
-                        <maximum>0</maximum>
+                        <maximum>1.5</maximum>
                         <passing-mode>percent</passing-mode>
                         <passing-percent>50</passing-percent>
-                        <passing-grade>0</passing-grade>
+                        <passing-grade>0.75</passing-grade>
                     </grading>
                 </settings>
             </state>

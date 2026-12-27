@@ -4,7 +4,7 @@
 - [exercise-grading.xsd](exercise-grading.xsd) — Оценивание упражнения и шага.
 - [file-name.xsd](file-name.xsd) — Исходное имя файла.
 - [formatted-text.xsd](formatted-text.xsd) — Форматированный текст.
-- [grade-value.xsd](grade-value.xsd) — Неотрицательный проходной балл с поддержкой дробной части.
+- [grade-value.xsd](grade-value.xsd) — Неотрицательное количество баллов с точностью до сотых.
 - [grading-type.xsd](grading-type.xsd) — Участие в оценивании.
 - [manual-grading.xsd](manual-grading.xsd) — Оценивание письменной и устной работы по ошибкам.
 - [maximum-mode.xsd](maximum-mode.xsd) — Выбор расчётного или ручного максимума.
@@ -14,6 +14,7 @@
 - [order.xsd](order.xsd) — Позиция объекта.
 - [passing-mode.xsd](passing-mode.xsd) — Режим проходного порога.
 - [percent.xsd](percent.xsd) — Целый процент.
+- [positive-grade-value.xsd](positive-grade-value.xsd) — Положительная стоимость ответа или максимум преподавателя с точностью до сотых.
 - [sha256.xsd](sha256.xsd) — Хеш SHA-256.
 - [single-line-string.xsd](single-line-string.xsd) — Непустой однострочный текст.
 - [strict-boolean.xsd](strict-boolean.xsd) — Логическое значение.

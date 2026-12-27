@@ -15,9 +15,8 @@
 - [grading-forbidden-decimals.xml](grading-forbidden-decimals.xml) — **Отклонить.** Поле `decimals` не входит в параметры оценивания.
 - [grading-forbidden-method.xml](grading-forbidden-method.xml) — **Отклонить.** Поле `method` не входит в параметры оценивания.
 - [grading-forbidden-scale.xml](grading-forbidden-scale.xml) — **Отклонить.** Поле `scale` не входит в параметры оценивания.
-- [grading-maximum-empty.xml](grading-maximum-empty.xml) — **Отклонить.** Максимум должен быть неотрицательным целым числом.
-- [grading-maximum-fraction.xml](grading-maximum-fraction.xml) — **Отклонить.** Максимум должен быть неотрицательным целым числом.
-- [grading-maximum-negative.xml](grading-maximum-negative.xml) — **Отклонить.** Максимум должен быть неотрицательным целым числом.
+- [grading-maximum-empty.xml](grading-maximum-empty.xml) — **Отклонить.** Максимум должен быть неотрицательным числом.
+- [grading-maximum-negative.xml](grading-maximum-negative.xml) — **Отклонить.** Максимум должен быть неотрицательным числом.
 - [grading-missing-type.xml](grading-missing-type.xml) — **Отклонить.** Нет обязательного поля `type`.
 - [grading-no-attempt-method.xml](grading-no-attempt-method.xml) — **Отклонить.** Не задано поле `attempt-method`.
 - [grading-no-maximum-mode.xml](grading-no-maximum-mode.xml) — **Отклонить.** Не задано поле `maximum-mode`.

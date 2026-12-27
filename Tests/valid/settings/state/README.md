@@ -7,6 +7,7 @@
 - [completion-mode-none.xml](completion-mode-none.xml) — **Принять.** Отслеживание отключено.
 - [completion-unordered.xml](completion-unordered.xml) — **Принять.** Условия могут предшествовать режиму и принимать оба логических значения.
 - [grading-manual.xml](grading-manual.xml) — **Принять.** Масштабирование на уровне шага и урока.
+- [grading-maximum-fraction.xml](grading-maximum-fraction.xml) — **Принять.** Дробный максимум урока равен 7,5 балла.
 - [grading-maximum-zero.xml](grading-maximum-zero.xml) — **Принять.** Нулевой расчётный максимум.
 - [grading-no-pass.xml](grading-no-pass.xml) — **Принять.** Порог отключён при оценивании в баллах.
 - [grading-off.xml](grading-off.xml) — **Принять.** Отключённый порог с сохранёнными значениями.

@@ -10,7 +10,7 @@
     <xs:group name="InteractiveSettings">
         <xs:sequence>
             <xs:element name="autocheckable" type="StrictBooleanType"/>
-            <xs:element name="points" type="xs:positiveInteger"/>
+            <xs:element name="points" type="PositiveGradeValueType"/>
         </xs:sequence>
     </xs:group>
 

@@ -10,8 +10,8 @@
     <xs:complexType name="VariantGradingType">
         <xs:all>
             <xs:element name="maximum-mode" type="MaximumModeType"/>
-            <xs:element name="maximum" type="xs:nonNegativeInteger"/>
-            <xs:element name="teacher-maximum" type="xs:positiveInteger" minOccurs="0"/>
+            <xs:element name="maximum" type="GradeValueType"/>
+            <xs:element name="teacher-maximum" type="PositiveGradeValueType" minOccurs="0"/>
         </xs:all>
     </xs:complexType>
 

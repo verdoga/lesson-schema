@@ -20,7 +20,10 @@
 - [formatted-text-blank.xml](formatted-text-blank.xml) — **Отклонить.** Содержимое состоит из пробелов.
 - [formatted-text-empty.xml](formatted-text-empty.xml) — **Отклонить.** Пустое содержимое.
 - [formatted-text-nested.xml](formatted-text-nested.xml) — **Отклонить.** Переданы дочерние XML-элементы вместо текста.
+- [grade-value-maximum-precision.xml](grade-value-maximum-precision.xml) — **Отклонить.** У расчётного максимума три знака после точки.
 - [grade-value-negative.xml](grade-value-negative.xml) — **Отклонить.** Отрицательный дробный порог.
+- [grade-value-passing-precision.xml](grade-value-passing-precision.xml) — **Отклонить.** У проходного балла три знака после точки.
+- [grade-value-teacher-passing-precision.xml](grade-value-teacher-passing-precision.xml) — **Отклонить.** У ручного порога три знака после точки.
 - [manual-grading-no-maximum.xml](manual-grading-no-maximum.xml) — **Отклонить.** Не задано поле `teacher-maximum`.
 - [manual-grading-no-mistakes.xml](manual-grading-no-mistakes.xml) — **Отклонить.** Не задано поле `maximum-mistakes`.
 - [manual-grading-no-type.xml](manual-grading-no-type.xml) — **Отклонить.** Не задано поле `type`.
@@ -59,6 +62,8 @@
 - [percent-fraction.xml](percent-fraction.xml) — **Отклонить.** Дробный процент.
 - [percent-negative.xml](percent-negative.xml) — **Отклонить.** Отрицательный процент.
 - [percent-overflow.xml](percent-overflow.xml) — **Отклонить.** Процент больше ста.
+- [positive-grade-value-maximum-precision.xml](positive-grade-value-maximum-precision.xml) — **Отклонить.** У максимума письменной работы три знака после точки.
+- [positive-grade-value-points-precision.xml](positive-grade-value-points-precision.xml) — **Отклонить.** У стоимости ответа три знака после точки.
 - [sha256-empty.xml](sha256-empty.xml) — **Отклонить.** Хеш должен содержать ровно 64 символа из диапазона `0–9, a–f`.
 - [sha256-invalid.xml](sha256-invalid.xml) — **Отклонить.** Хеш должен содержать ровно 64 символа из диапазона `0–9, a–f`.
 - [sha256-long.xml](sha256-long.xml) — **Отклонить.** Хеш должен содержать ровно 64 символа из диапазона `0–9, a–f`.

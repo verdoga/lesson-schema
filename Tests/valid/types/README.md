@@ -8,6 +8,7 @@
 - [formatted-text-default.xml](formatted-text-default.xml) — **Принять.** Текст без атрибута формата.
 - [formatted-text-escaped.xml](formatted-text-escaped.xml) — **Принять.** Разметка передана экранированной строкой.
 - [grade-value-decimal.xml](grade-value-decimal.xml) — **Принять.** Проходной балл равен 2,5.
+- [grade-value-hundredths.xml](grade-value-hundredths.xml) — **Принять.** Дробные максимумы письменной работы, шага, упражнения и урока с ручным и расчётным порогами.
 - [manual-grading-disabled.xml](manual-grading-disabled.xml) — **Принять.** Оценивание письменной работы отключено, значения сохранены.
 - [maximum-mode-auto.xml](maximum-mode-auto.xml) — **Принять.** Автоматический расчёт с сохранённым ручным максимумом.
 - [media-type-suffix.xml](media-type-suffix.xml) — **Принять.** Допускается MIME-тип `image/svg+xml`.
@@ -22,6 +23,7 @@
 - [passing-mode-points.xml](passing-mode-points.xml) — **Принять.** Ручной порог равен 3,75 балла.
 - [percent-maximum.xml](percent-maximum.xml) — **Принять.** Верхняя граница.
 - [percent-zero.xml](percent-zero.xml) — **Принять.** Нижняя граница.
+- [positive-grade-value-hundredth.xml](positive-grade-value-hundredth.xml) — **Принять.** Цена ответа и максимум равны 0,01 балла.
 - [sha256.xml](sha256.xml) — **Принять.** Хеш из 64 строчных шестнадцатеричных символов.
 - [single-line-string.xml](single-line-string.xml) — **Принять.** Пробел внутри ответа допустим.
 - [strict-boolean-both.xml](strict-boolean-both.xml) — **Принять.** В разных ревизиях указаны `true` и `false`.

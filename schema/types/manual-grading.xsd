@@ -10,7 +10,7 @@
     <xs:complexType name="ManualGradingType">
         <xs:all>
             <xs:element name="type" type="GradingType"/>
-            <xs:element name="teacher-maximum" type="xs:positiveInteger"/>
+            <xs:element name="teacher-maximum" type="PositiveGradeValueType"/>
             <xs:element name="maximum-mistakes" type="xs:positiveInteger"/>
         </xs:all>
     </xs:complexType>
