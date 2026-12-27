@@ -13,6 +13,7 @@
             <xs:element name="swap-roles" type="StrictBooleanType"/>
             <xs:element name="trainer-mode" type="TrainerModeType"/>
             <xs:element name="cycles" type="SpeakingCyclesType" minOccurs="0"/>
+            <xs:element name="grading" type="ManualGradingType"/>
         </xs:sequence>
     </xs:complexType>
 

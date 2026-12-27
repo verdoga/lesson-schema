@@ -23,6 +23,10 @@
                 <type>points</type>
                 <maximum>10</maximum>
                 <passing-grade/>
+                <attempt-method>highest</attempt-method>
+                <maximum-mode>auto</maximum-mode>
+                <passing-mode>points</passing-mode>
+                <passing-percent>50</passing-percent>
             </grading>
         </state>
     </settings>

@@ -42,6 +42,11 @@
                 <type>points</type>
                 <maximum>100</maximum>
                 <passing-grade>80</passing-grade>
+                <attempt-method>highest</attempt-method>
+                <maximum-mode>auto</maximum-mode>
+                <passing-mode>points</passing-mode>
+                <passing-percent>50</passing-percent>
+                <teacher-passing-grade>80</teacher-passing-grade>
             </grading>
             <completion>
                 <mode>automatic</mode>
@@ -59,6 +64,12 @@
         <state revision="3">
             <grading>
                 <type>none</type>
+                <attempt-method>highest</attempt-method>
+                <maximum-mode>auto</maximum-mode>
+                <maximum>0</maximum>
+                <passing-mode>off</passing-mode>
+                <passing-percent>50</passing-percent>
+                <passing-grade>0</passing-grade>
             </grading>
             <completion>
                 <mode>automatic</mode>

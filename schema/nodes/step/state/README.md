@@ -1,4 +1,4 @@
 # Настройки шага
 
-- [settings.xsd](settings.xsd) — Проходной процент шага.
+- [settings.xsd](settings.xsd) — Максимум и проходной порог шага.
 - [README.md](README.md) — Описание содержимого этого каталога.

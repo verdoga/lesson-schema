@@ -13,6 +13,7 @@
                 <xs:sequence minOccurs="0">
                     <xs:group ref="NodeFields"/>
                     <xs:element name="name" type="SingleLineStringType"/>
+                    <xs:element name="settings" type="VariantSettingsType"/>
                 </xs:sequence>
             </xs:extension>
         </xs:complexContent>

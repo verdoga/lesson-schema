@@ -58,6 +58,12 @@
                 <source ref="s001" revision="1"/>
                 <source ref="s001" revision="1"/>
                 <name>Student A</name>
+                <settings>
+                    <grading>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>0</maximum>
+                    </grading>
+                </settings>
             </state>
         </variant>
         <variant id="n003">
@@ -65,6 +71,12 @@
                 <parent>n001</parent>
                 <order>20</order>
                 <name>Student B</name>
+                <settings>
+                    <grading>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>0</maximum>
+                    </grading>
+                </settings>
             </state>
         </variant>
         <text id="n004">

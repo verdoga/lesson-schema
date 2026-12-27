@@ -82,7 +82,35 @@
                 <title>Глаголы</title>
                 <settings>
                     <step-mode>require-success</step-mode>
-                    <passing-percent>50</passing-percent>
+                    <grading>
+                        <type>points</type>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>0</maximum>
+                        <passing-mode>percent</passing-mode>
+                        <passing-percent>50</passing-percent>
+                        <passing-grade>0</passing-grade>
+                    </grading>
+                    <hint-visibility>on-failure</hint-visibility>
+                    <show-correct-answers>true</show-correct-answers>
+                    <show-errors>true</show-errors>
+                    <allow-partial-submission>false</allow-partial-submission>
+                    <retry-mode>preserve</retry-mode>
+                </settings>
+            </state>
+            <state revision="3">
+                <parent>p001</parent>
+                <order>10</order>
+                <title>Глаголы</title>
+                <settings>
+                    <step-mode>require-success</step-mode>
+                    <grading>
+                        <type>points</type>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>5</maximum>
+                        <passing-mode>percent</passing-mode>
+                        <passing-percent>50</passing-percent>
+                        <passing-grade>2.5</passing-grade>
+                    </grading>
                     <hint-visibility>on-failure</hint-visibility>
                     <show-correct-answers>true</show-correct-answers>
                     <show-errors>true</show-errors>
@@ -97,7 +125,29 @@
                 <order>10</order>
                 <title>Утверждение</title>
                 <settings>
-                    <passing-percent>50</passing-percent>
+                    <grading>
+                        <type>points</type>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>0</maximum>
+                        <passing-mode>percent</passing-mode>
+                        <passing-percent>50</passing-percent>
+                        <passing-grade>0</passing-grade>
+                    </grading>
+                </settings>
+            </state>
+            <state revision="3">
+                <parent>n001</parent>
+                <order>10</order>
+                <title>Утверждение</title>
+                <settings>
+                    <grading>
+                        <type>points</type>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>5</maximum>
+                        <passing-mode>percent</passing-mode>
+                        <passing-percent>50</passing-percent>
+                        <passing-grade>2.5</passing-grade>
+                    </grading>
                 </settings>
             </state>
         </step>
@@ -109,6 +159,11 @@
                 <settings>
                     <min-words>100</min-words>
                     <max-words>150</max-words>
+                    <grading>
+                        <type>points</type>
+                        <teacher-maximum>5</teacher-maximum>
+                        <maximum-mistakes>5</maximum-mistakes>
+                    </grading>
                 </settings>
                 <content>
                     <value>My name is ...

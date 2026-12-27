@@ -2,6 +2,6 @@
 
 - [content.xsd](content.xsd) — Ссылки на диалоги и общая подсказка.
 - [content/](content/) — Ссылки на диалоги.
-- [settings.xsd](settings.xsd) — Организация общения и тренировки.
+- [settings.xsd](settings.xsd) — Организация общения, тренировки и оценивания.
 - [settings/](settings/) — Режимы работы и циклы тренировки.
 - [README.md](README.md) — Описание содержимого этого каталога.

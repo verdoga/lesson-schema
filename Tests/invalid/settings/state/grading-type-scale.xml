@@ -21,6 +21,12 @@
         <state revision="1">
             <grading>
                 <type>scale</type>
+                <attempt-method>highest</attempt-method>
+                <maximum-mode>auto</maximum-mode>
+                <maximum>0</maximum>
+                <passing-mode>off</passing-mode>
+                <passing-percent>50</passing-percent>
+                <passing-grade>0</passing-grade>
             </grading>
         </state>
     </settings>

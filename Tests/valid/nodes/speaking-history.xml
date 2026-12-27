@@ -58,7 +58,35 @@
                 <title>Разговор в гостинице</title>
                 <settings>
                     <step-mode>require-success</step-mode>
-                    <passing-percent>50</passing-percent>
+                    <grading>
+                        <type>points</type>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>10</maximum>
+                        <passing-mode>percent</passing-mode>
+                        <passing-percent>50</passing-percent>
+                        <passing-grade>5</passing-grade>
+                    </grading>
+                    <hint-visibility>on-failure</hint-visibility>
+                    <show-correct-answers>true</show-correct-answers>
+                    <show-errors>true</show-errors>
+                    <allow-partial-submission>false</allow-partial-submission>
+                    <retry-mode>preserve</retry-mode>
+                </settings>
+            </state>
+            <state revision="2">
+                <parent>p001</parent>
+                <order>10</order>
+                <title>Разговор в гостинице</title>
+                <settings>
+                    <step-mode>require-success</step-mode>
+                    <grading>
+                        <type>points</type>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>0</maximum>
+                        <passing-mode>percent</passing-mode>
+                        <passing-percent>50</passing-percent>
+                        <passing-grade>0</passing-grade>
+                    </grading>
                     <hint-visibility>on-failure</hint-visibility>
                     <show-correct-answers>true</show-correct-answers>
                     <show-errors>true</show-errors>
@@ -73,7 +101,29 @@
                 <order>10</order>
                 <title>Заселение</title>
                 <settings>
-                    <passing-percent>50</passing-percent>
+                    <grading>
+                        <type>points</type>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>10</maximum>
+                        <passing-mode>percent</passing-mode>
+                        <passing-percent>50</passing-percent>
+                        <passing-grade>5</passing-grade>
+                    </grading>
+                </settings>
+            </state>
+            <state revision="2">
+                <parent>n001</parent>
+                <order>10</order>
+                <title>Заселение</title>
+                <settings>
+                    <grading>
+                        <type>points</type>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>0</maximum>
+                        <passing-mode>percent</passing-mode>
+                        <passing-percent>50</passing-percent>
+                        <passing-grade>0</passing-grade>
+                    </grading>
                 </settings>
             </state>
         </step>
@@ -86,6 +136,11 @@
                     <mode>group</mode>
                     <swap-roles>false</swap-roles>
                     <trainer-mode>disabled</trainer-mode>
+                    <grading>
+                        <type>points</type>
+                        <teacher-maximum>10</teacher-maximum>
+                        <maximum-mistakes>10</maximum-mistakes>
+                    </grading>
                 </settings>
             </state>
             <state revision="2" deleted="true"/>

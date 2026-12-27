@@ -36,6 +36,12 @@
                 <parent>n001</parent>
                 <order>10</order>
                 <name>Student A</name>
+                <settings>
+                    <grading>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>0</maximum>
+                    </grading>
+                </settings>
             </state>
         </variant>
         <variant id="n003">
@@ -43,6 +49,12 @@
                 <parent>n001</parent>
                 <order>20</order>
                 <name>Student B</name>
+                <settings>
+                    <grading>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>0</maximum>
+                    </grading>
+                </settings>
             </state>
         </variant>
         <text id="n004">
@@ -66,7 +78,14 @@
                 <title>Разговор в гостинице</title>
                 <settings>
                     <step-mode>require-success</step-mode>
-                    <passing-percent>50</passing-percent>
+                    <grading>
+                        <type>points</type>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>0</maximum>
+                        <passing-mode>percent</passing-mode>
+                        <passing-percent>50</passing-percent>
+                        <passing-grade>0</passing-grade>
+                    </grading>
                     <hint-visibility>on-failure</hint-visibility>
                     <show-correct-answers>true</show-correct-answers>
                     <show-errors>true</show-errors>
@@ -81,7 +100,14 @@
                 <order>30</order>
                 <title>Заселение</title>
                 <settings>
-                    <passing-percent>50</passing-percent>
+                    <grading>
+                        <type>points</type>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>0</maximum>
+                        <passing-mode>percent</passing-mode>
+                        <passing-percent>50</passing-percent>
+                        <passing-grade>0</passing-grade>
+                    </grading>
                 </settings>
             </state>
         </step>

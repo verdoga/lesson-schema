@@ -10,7 +10,7 @@
     <xs:complexType name="ExerciseSettingsType">
         <xs:all>
             <xs:element name="step-mode" type="StepModeType" minOccurs="0"/>
-            <xs:element name="passing-percent" type="PercentType"/>
+            <xs:element name="grading" type="ExerciseGradingType"/>
             <xs:element name="hint-visibility" type="HintVisibilityType"/>
             <xs:element name="show-correct-answers" type="StrictBooleanType"/>
             <xs:element name="show-errors" type="StrictBooleanType"/>

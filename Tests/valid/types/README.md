@@ -3,9 +3,13 @@
 - [date-time-timezone-created-at-offset.xml](date-time-timezone-created-at-offset.xml) — **Принять.** Дата создания документа содержит смещение часового пояса.
 - [date-time-timezone-offset.xml](date-time-timezone-offset.xml) — **Принять.** Даты ревизии содержат смещение часового пояса.
 - [date-time-timezone-updated-at-fractional.xml](date-time-timezone-updated-at-fractional.xml) — **Принять.** Время обновления содержит доли секунды.
+- [exercise-grading-none.xml](exercise-grading-none.xml) — **Принять.** Упражнение исключено из оценки урока.
 - [file-name-unicode.xml](file-name-unicode.xml) — **Принять.** Исходное имя содержит кириллицу и пробел.
 - [formatted-text-default.xml](formatted-text-default.xml) — **Принять.** Текст без атрибута формата.
 - [formatted-text-escaped.xml](formatted-text-escaped.xml) — **Принять.** Разметка передана экранированной строкой.
+- [grade-value-decimal.xml](grade-value-decimal.xml) — **Принять.** Проходной балл равен 2,5.
+- [manual-grading-disabled.xml](manual-grading-disabled.xml) — **Принять.** Оценивание письменной работы отключено, значения сохранены.
+- [maximum-mode-auto.xml](maximum-mode-auto.xml) — **Принять.** Автоматический расчёт с сохранённым ручным максимумом.
 - [media-type-suffix.xml](media-type-suffix.xml) — **Принять.** Допускается MIME-тип `image/svg+xml`.
 - [non-blank-string-description-multiline.xml](non-blank-string-description-multiline.xml) — **Принять.** Описание занимает несколько строк.
 - [non-blank-string-generator-unicode.xml](non-blank-string-generator-unicode.xml) — **Принять.** Название программы содержит символы Unicode.
@@ -15,6 +19,7 @@
 - [non-whitespace-string-generator-version-prerelease.xml](non-whitespace-string-generator-version-prerelease.xml) — **Принять.** Версия `2.0.0-beta.1` не содержит пробелов.
 - [non-whitespace-string-version.xml](non-whitespace-string-version.xml) — **Принять.** Версия `2.0.0-rc.1` не содержит пробелов.
 - [order-positive.xml](order-positive.xml) — **Принять.** Позиция может быть любым положительным целым числом.
+- [passing-mode-points.xml](passing-mode-points.xml) — **Принять.** Ручной порог равен 3,75 балла.
 - [percent-maximum.xml](percent-maximum.xml) — **Принять.** Верхняя граница.
 - [percent-zero.xml](percent-zero.xml) — **Принять.** Нижняя граница.
 - [sha256.xml](sha256.xml) — **Принять.** Хеш из 64 строчных шестнадцатеричных символов.
@@ -24,4 +29,5 @@
 - [text-format-html.xml](text-format-html.xml) — **Принять.** HTML передан в CDATA.
 - [text-format-plain.xml](text-format-plain.xml) — **Принять.** Явно выбран обычный текст.
 - [timecode-long.xml](timecode-long.xml) — **Принять.** Часы могут занимать три цифры.
+- [variant-grading-manual.xml](variant-grading-manual.xml) — **Принять.** Две ветви с одинаковым весом после масштабирования.
 - [README.md](README.md) — Описание содержимого этого каталога.

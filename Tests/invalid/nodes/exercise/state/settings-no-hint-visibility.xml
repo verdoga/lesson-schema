@@ -38,7 +38,14 @@
                 <title>Глаголы</title>
                 <settings>
                     <step-mode>require-success</step-mode>
-                    <passing-percent>50</passing-percent>
+                    <grading>
+                        <type>points</type>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>0</maximum>
+                        <passing-mode>percent</passing-mode>
+                        <passing-percent>50</passing-percent>
+                        <passing-grade>0</passing-grade>
+                    </grading>
                     <show-correct-answers>true</show-correct-answers>
                     <show-errors>true</show-errors>
                     <allow-partial-submission>false</allow-partial-submission>
@@ -52,7 +59,14 @@
                 <order>10</order>
                 <title>Утверждение</title>
                 <settings>
-                    <passing-percent>75</passing-percent>
+                    <grading>
+                        <type>points</type>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>0</maximum>
+                        <passing-mode>percent</passing-mode>
+                        <passing-percent>75</passing-percent>
+                        <passing-grade>0</passing-grade>
+                    </grading>
                 </settings>
                 <content>
                     <hint>Проверьте окончание глагола.</hint>

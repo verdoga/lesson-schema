@@ -32,7 +32,14 @@
                 <title>Глаголы</title>
                 <short-name>   </short-name>
                 <settings>
-                    <passing-percent>50</passing-percent>
+                    <grading>
+                        <type>points</type>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>0</maximum>
+                        <passing-mode>percent</passing-mode>
+                        <passing-percent>50</passing-percent>
+                        <passing-grade>0</passing-grade>
+                    </grading>
                     <hint-visibility>on-failure</hint-visibility>
                     <show-correct-answers>true</show-correct-answers>
                     <show-errors>true</show-errors>

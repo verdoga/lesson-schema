@@ -23,7 +23,7 @@
     <xs:include schemaLocation="settings.xsd"/>
     <xs:include schemaLocation="settings/state.xsd"/>
     <xs:include schemaLocation="settings/state/grading.xsd"/>
-    <xs:include schemaLocation="settings/state/grading-type.xsd"/>
+    <xs:include schemaLocation="settings/state/attempt-method.xsd"/>
     <xs:include schemaLocation="settings/state/completion.xsd"/>
     <xs:include schemaLocation="settings/state/completion-mode.xsd"/>
     <xs:include schemaLocation="resources.xsd"/>
@@ -81,6 +81,7 @@
     <xs:include schemaLocation="nodes/variants/state.xsd"/>
     <xs:include schemaLocation="nodes/variant.xsd"/>
     <xs:include schemaLocation="nodes/variant/state.xsd"/>
+    <xs:include schemaLocation="nodes/variant/state/settings.xsd"/>
     <xs:include schemaLocation="nodes/exercise.xsd"/>
     <xs:include schemaLocation="nodes/exercise/state.xsd"/>
     <xs:include schemaLocation="nodes/exercise/state/settings.xsd"/>
@@ -172,6 +173,13 @@
     <xs:include schemaLocation="types/non-whitespace-string.xsd"/>
     <xs:include schemaLocation="types/order.xsd"/>
     <xs:include schemaLocation="types/percent.xsd"/>
+    <xs:include schemaLocation="types/grading-type.xsd"/>
+    <xs:include schemaLocation="types/maximum-mode.xsd"/>
+    <xs:include schemaLocation="types/passing-mode.xsd"/>
+    <xs:include schemaLocation="types/grade-value.xsd"/>
+    <xs:include schemaLocation="types/exercise-grading.xsd"/>
+    <xs:include schemaLocation="types/manual-grading.xsd"/>
+    <xs:include schemaLocation="types/variant-grading.xsd"/>
     <xs:include schemaLocation="types/strict-boolean.xsd"/>
     <xs:include schemaLocation="types/tags.xsd"/>
     <xs:include schemaLocation="types/timecode.xsd"/>

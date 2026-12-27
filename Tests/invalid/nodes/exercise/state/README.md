@@ -9,6 +9,7 @@
 - [settings-empty.xml](settings-empty.xml) — **Отклонить.** В пустом блоке настроек отсутствуют обязательные параметры.
 - [settings-invalid-boolean.xml](settings-invalid-boolean.xml) — **Отклонить.** Числовое значение вместо логического.
 - [settings-no-allow-partial-submission.xml](settings-no-allow-partial-submission.xml) — **Отклонить.** Пропущен обязательный параметр `allow-partial-submission`.
+- [settings-no-grading.xml](settings-no-grading.xml) — **Отклонить.** Не указан блок `grading`.
 - [settings-no-hint-visibility.xml](settings-no-hint-visibility.xml) — **Отклонить.** Пропущен обязательный параметр `hint-visibility`.
 - [settings-no-passing-percent.xml](settings-no-passing-percent.xml) — **Отклонить.** Пропущен обязательный параметр `passing-percent`.
 - [settings-no-retry-mode.xml](settings-no-retry-mode.xml) — **Отклонить.** Пропущен обязательный параметр `retry-mode`.

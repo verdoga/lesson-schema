@@ -10,14 +10,18 @@
 | [Страницы и ноды](nodes.md) | `hidden` | `false` при отсутствии |
 | [Порядок](ordering.md) | `order` | `10`, `20`, `30` и далее |
 | [Форматированный текст](formatted-text.md) | `@format` | `plain` при отсутствии |
-| [Оценивание активности](settings.md) | `grading/type` | `none` |
-| Оценивание активности | `grading/maximum`, `grading/passing-grade` | Не заданы. В режиме `points` редактор рассчитывает максимум |
+| [Урок, упражнение, шаг, письмо и речь](grading.md) | `grading/type` | `points` |
+| Урок | `attempt-method` | `highest` |
+| Урок, вариант, упражнение и шаг | `maximum-mode`, `maximum` | `auto`, сумма действующих максимумов |
+| Урок, упражнение и шаг | `passing-mode`, `passing-percent`, `passing-grade` | `percent`, 50, половина действующего максимума |
+| Уровни с переключением режима | `teacher-maximum`, `teacher-passing-grade` | До первого ручного ввода не заданы |
+| Свободный текст | `teacher-maximum`, `maximum-mistakes` | 5 баллов, 5 ошибок |
+| Устная работа | `teacher-maximum`, `maximum-mistakes` | 10 баллов, 10 ошибок |
 | Завершение активности | `completion/mode` | `none` |
 | Завершение активности | `require-view`, `require-grade`, `require-passing-grade`, `require-end` | `false` |
 | Настройки активности, источники, ноды, страницы и ресурсы | [`tags`](states.md#теги) | Пустой список |
 | [Компетенция](competencies.md) | `outcome` | `evidence` |
 | Компетенция | `override-grade` | `false` |
-| [Упражнение и шаг](exercises.md) | `passing-percent` | `50` для каждого |
 | Упражнение с шагами | `step-mode` | `require-success` |
 | Упражнение | `hint-visibility` | `on-failure` |
 | Упражнение | `show-correct-answers`, `show-errors` | `true` |

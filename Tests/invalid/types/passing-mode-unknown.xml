@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<lesson xmlns="https://github.com/verdoga/lesson-schema" version="2.0">
+    <meta>
+        <document-id>A7F2</document-id>
+        <created-at>2026-03-15T10:30:00Z</created-at>
+        <state revision="1">
+            <title>Present Simple</title>
+            <language>en</language>
+        </state>
+    </meta>
+    <revisions>
+        <revision number="1" finalized="false">
+            <created-at>2026-03-15T10:30:00Z</created-at>
+            <updated-at>2026-03-15T14:25:00Z</updated-at>
+            <generator>Language Lesson Editor</generator>
+            <generator-version>1.2.0</generator-version>
+        </revision>
+        <revision number="2" finalized="false">
+            <created-at>2026-03-15T10:30:00Z</created-at>
+            <updated-at>2026-03-15T14:25:00Z</updated-at>
+            <generator>Language Lesson Editor</generator>
+            <generator-version>1.2.0</generator-version>
+        </revision>
+    </revisions>
+    <settings>
+        <state revision="1">
+            <grading>
+                <type>points</type>
+                <attempt-method>highest</attempt-method>
+                <maximum-mode>auto</maximum-mode>
+                <maximum>5</maximum>
+                <passing-mode>unknown</passing-mode>
+                <passing-percent>50</passing-percent>
+                <passing-grade>2.5</passing-grade>
+            </grading>
+        </state>
+    </settings>
+    <pages>
+        <page id="p001">
+            <state revision="1">
+                <order>10</order>
+            </state>
+        </page>
+    </pages>
+    <nodes>
+        <exercise id="n001">
+            <state revision="1">
+                <parent>p001</parent>
+                <order>10</order>
+                <title>Глаголы</title>
+                <settings>
+                    <step-mode>require-success</step-mode>
+                    <grading>
+                        <type>points</type>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>5</maximum>
+                        <passing-mode>percent</passing-mode>
+                        <passing-percent>50</passing-percent>
+                        <passing-grade>2.5</passing-grade>
+                    </grading>
+                    <hint-visibility>on-failure</hint-visibility>
+                    <show-correct-answers>true</show-correct-answers>
+                    <show-errors>true</show-errors>
+                    <allow-partial-submission>false</allow-partial-submission>
+                    <retry-mode>preserve</retry-mode>
+                </settings>
+            </state>
+        </exercise>
+        <step id="n002">
+            <state revision="1">
+                <parent>n001</parent>
+                <order>10</order>
+                <title>Утверждение</title>
+                <settings>
+                    <grading>
+                        <type>points</type>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>5</maximum>
+                        <passing-mode>percent</passing-mode>
+                        <passing-percent>50</passing-percent>
+                        <passing-grade>2.5</passing-grade>
+                    </grading>
+                </settings>
+            </state>
+        </step>
+        <free-text id="n003">
+            <state revision="1">
+                <parent>n002</parent>
+                <order>20</order>
+                <settings>
+                    <min-words>1</min-words>
+                    <grading>
+                        <type>points</type>
+                        <teacher-maximum>5</teacher-maximum>
+                        <maximum-mistakes>5</maximum-mistakes>
+                    </grading>
+                </settings>
+            </state>
+        </free-text>
+    </nodes>
+</lesson>

@@ -9,7 +9,7 @@
 
     <xs:complexType name="StepSettingsType">
         <xs:all>
-            <xs:element name="passing-percent" type="PercentType"/>
+            <xs:element name="grading" type="ExerciseGradingType"/>
         </xs:all>
     </xs:complexType>
 

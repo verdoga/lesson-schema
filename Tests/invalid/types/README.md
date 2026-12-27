@@ -6,6 +6,12 @@
 - [date-time-timezone-missing.xml](date-time-timezone-missing.xml) — **Отклонить.** Дата создания ревизии не содержит часового пояса.
 - [date-time-timezone-updated-at-invalid-offset.xml](date-time-timezone-updated-at-invalid-offset.xml) — **Отклонить.** Смещение `+15:00` превышает допустимое значение.
 - [date-time-timezone-updated-at-missing-zone.xml](date-time-timezone-updated-at-missing-zone.xml) — **Отклонить.** Дата обновления не содержит часового пояса.
+- [exercise-grading-attempt-method.xml](exercise-grading-attempt-method.xml) — **Отклонить.** Упражнение не задаёт метод выбора попытки.
+- [exercise-grading-negative-teacher-pass.xml](exercise-grading-negative-teacher-pass.xml) — **Отклонить.** Отрицательный ручной порог.
+- [exercise-grading-no-maximum.xml](exercise-grading-no-maximum.xml) — **Отклонить.** Не задано поле `maximum`.
+- [exercise-grading-no-passing-grade.xml](exercise-grading-no-passing-grade.xml) — **Отклонить.** Не задано поле `passing-grade`.
+- [exercise-grading-no-type.xml](exercise-grading-no-type.xml) — **Отклонить.** Не задано поле `type`.
+- [exercise-grading-zero-teacher-maximum.xml](exercise-grading-zero-teacher-maximum.xml) — **Отклонить.** Нулевой максимум преподавателя.
 - [file-name-backslash.xml](file-name-backslash.xml) — **Отклонить.** Ожидается непустое имя файла без пути и обозначений каталогов.
 - [file-name-blank.xml](file-name-blank.xml) — **Отклонить.** Ожидается непустое имя файла без пути и обозначений каталогов.
 - [file-name-directory.xml](file-name-directory.xml) — **Отклонить.** Ожидается непустое имя файла без пути и обозначений каталогов.
@@ -14,6 +20,17 @@
 - [formatted-text-blank.xml](formatted-text-blank.xml) — **Отклонить.** Содержимое состоит из пробелов.
 - [formatted-text-empty.xml](formatted-text-empty.xml) — **Отклонить.** Пустое содержимое.
 - [formatted-text-nested.xml](formatted-text-nested.xml) — **Отклонить.** Переданы дочерние XML-элементы вместо текста.
+- [grade-value-negative.xml](grade-value-negative.xml) — **Отклонить.** Отрицательный дробный порог.
+- [manual-grading-no-maximum.xml](manual-grading-no-maximum.xml) — **Отклонить.** Не задано поле `teacher-maximum`.
+- [manual-grading-no-mistakes.xml](manual-grading-no-mistakes.xml) — **Отклонить.** Не задано поле `maximum-mistakes`.
+- [manual-grading-no-type.xml](manual-grading-no-type.xml) — **Отклонить.** Не задано поле `type`.
+- [manual-grading-passing-grade.xml](manual-grading-passing-grade.xml) — **Отклонить.** При ручной проверке нельзя задать `passing-grade`.
+- [manual-grading-passing-mode.xml](manual-grading-passing-mode.xml) — **Отклонить.** При ручной проверке нельзя задать `passing-mode`.
+- [manual-grading-passing-percent.xml](manual-grading-passing-percent.xml) — **Отклонить.** При ручной проверке нельзя задать `passing-percent`.
+- [manual-grading-teacher-passing-grade.xml](manual-grading-teacher-passing-grade.xml) — **Отклонить.** При ручной проверке нельзя задать `teacher-passing-grade`.
+- [manual-grading-zero-maximum.xml](manual-grading-zero-maximum.xml) — **Отклонить.** Нулевой максимум работы.
+- [manual-grading-zero-mistakes.xml](manual-grading-zero-mistakes.xml) — **Отклонить.** Нулевой лимит ошибок.
+- [maximum-mode-unknown.xml](maximum-mode-unknown.xml) — **Отклонить.** Недопустимое значение `maximum-mode`.
 - [media-type-empty.xml](media-type-empty.xml) — **Отклонить.** Ожидается MIME-тип вида `тип/подтип` без пробелов и параметров.
 - [media-type-missing-subtype.xml](media-type-missing-subtype.xml) — **Отклонить.** Ожидается MIME-тип вида `тип/подтип` без пробелов и параметров.
 - [media-type-parameters.xml](media-type-parameters.xml) — **Отклонить.** Ожидается MIME-тип вида `тип/подтип` без пробелов и параметров.
@@ -38,6 +55,7 @@
 - [order-fraction.xml](order-fraction.xml) — **Отклонить.** Позиция должна быть положительным целым числом.
 - [order-negative.xml](order-negative.xml) — **Отклонить.** Позиция должна быть положительным целым числом.
 - [order-zero.xml](order-zero.xml) — **Отклонить.** Позиция должна быть положительным целым числом.
+- [passing-mode-unknown.xml](passing-mode-unknown.xml) — **Отклонить.** Недопустимое значение `passing-mode`.
 - [percent-fraction.xml](percent-fraction.xml) — **Отклонить.** Дробный процент.
 - [percent-negative.xml](percent-negative.xml) — **Отклонить.** Отрицательный процент.
 - [percent-overflow.xml](percent-overflow.xml) — **Отклонить.** Процент больше ста.
@@ -69,4 +87,7 @@
 - [timecode-no-milliseconds.xml](timecode-no-milliseconds.xml) — **Отклонить.** Отсутствуют миллисекунды.
 - [timecode-seconds.xml](timecode-seconds.xml) — **Отклонить.** Секунды превышают 59.
 - [timecode-separator.xml](timecode-separator.xml) — **Отклонить.** Вместо точки стоит запятая.
+- [variant-grading-no-maximum.xml](variant-grading-no-maximum.xml) — **Отклонить.** Не задано поле `maximum`.
+- [variant-grading-passing-grade.xml](variant-grading-passing-grade.xml) — **Отклонить.** Вариант не задаёт проходной балл.
+- [variant-grading-type.xml](variant-grading-type.xml) — **Отклонить.** У варианта нет поля `type`.
 - [README.md](README.md) — Описание содержимого этого каталога.

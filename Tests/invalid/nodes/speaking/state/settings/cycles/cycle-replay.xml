@@ -69,7 +69,14 @@
                 <order>10</order>
                 <title>Разговор в гостинице</title>
                 <settings>
-                    <passing-percent>50</passing-percent>
+                    <grading>
+                        <type>points</type>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>10</maximum>
+                        <passing-mode>percent</passing-mode>
+                        <passing-percent>50</passing-percent>
+                        <passing-grade>5</passing-grade>
+                    </grading>
                     <hint-visibility>on-failure</hint-visibility>
                     <show-correct-answers>true</show-correct-answers>
                     <show-errors>true</show-errors>
@@ -94,6 +101,11 @@
                             <reference-playback>once</reference-playback>
                         </cycle>
                     </cycles>
+                    <grading>
+                        <type>points</type>
+                        <teacher-maximum>10</teacher-maximum>
+                        <maximum-mistakes>10</maximum-mistakes>
+                    </grading>
                 </settings>
                 <content>
                     <dialogue ref="d001"/>

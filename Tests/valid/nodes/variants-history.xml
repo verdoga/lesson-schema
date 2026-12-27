@@ -64,6 +64,12 @@
                 <parent>n001</parent>
                 <order>10</order>
                 <name>Student A</name>
+                <settings>
+                    <grading>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>0</maximum>
+                    </grading>
+                </settings>
             </state>
             <state revision="2" deleted="true"/>
         </variant>
@@ -72,6 +78,12 @@
                 <parent>n001</parent>
                 <order>20</order>
                 <name>Student B</name>
+                <settings>
+                    <grading>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>0</maximum>
+                    </grading>
+                </settings>
             </state>
             <state revision="2" deleted="true"/>
         </variant>

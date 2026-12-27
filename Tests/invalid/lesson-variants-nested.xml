@@ -36,6 +36,12 @@
                 <parent>n001</parent>
                 <order>10</order>
                 <name>Student A</name>
+                <settings>
+                    <grading>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>0</maximum>
+                    </grading>
+                </settings>
             </state>
         </variant>
         <variant id="n003">
@@ -43,6 +49,12 @@
                 <parent>n001</parent>
                 <order>20</order>
                 <name>Student B</name>
+                <settings>
+                    <grading>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>0</maximum>
+                    </grading>
+                </settings>
             </state>
         </variant>
         <text id="n004">
@@ -70,6 +82,12 @@
                 <parent>n006</parent>
                 <order>10</order>
                 <name>First</name>
+                <settings>
+                    <grading>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>0</maximum>
+                    </grading>
+                </settings>
             </state>
         </variant>
         <variant id="n008">
@@ -77,6 +95,12 @@
                 <parent>n006</parent>
                 <order>20</order>
                 <name>Second</name>
+                <settings>
+                    <grading>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>0</maximum>
+                    </grading>
+                </settings>
             </state>
         </variant>
         <text id="n009">

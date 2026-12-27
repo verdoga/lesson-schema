@@ -23,6 +23,11 @@
                 <type>points</type>
                 <maximum>100</maximum>
                 <passing-grade>80</passing-grade>
+                <attempt-method>highest</attempt-method>
+                <maximum-mode>auto</maximum-mode>
+                <passing-mode>points</passing-mode>
+                <passing-percent>50</passing-percent>
+                <teacher-passing-grade>80</teacher-passing-grade>
             </grading>
             <completion>
                 <mode>automatic</mode>
@@ -81,7 +86,14 @@
                 <source ref="s001" revision="1"/>
                 <title>Глаголы</title>
                 <settings>
-                    <passing-percent>50</passing-percent>
+                    <grading>
+                        <type>points</type>
+                        <maximum-mode>auto</maximum-mode>
+                        <maximum>0</maximum>
+                        <passing-mode>percent</passing-mode>
+                        <passing-percent>50</passing-percent>
+                        <passing-grade>0</passing-grade>
+                    </grading>
                     <hint-visibility>on-failure</hint-visibility>
                     <show-correct-answers>true</show-correct-answers>
                     <show-errors>true</show-errors>
